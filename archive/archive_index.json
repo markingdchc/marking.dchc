@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T11:03:23.089Z",
+  "lastUpdated": "2026-11-29T11:05:49.158Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -7424,9 +7424,17 @@
         "MLN",
         "MSC",
         "HMM",
-        "ALP"
+        "ALP",
+        "ONE"
       ],
       "files": [
+        {
+          "name": "Storage_Report_YM_WHOLESOME_ALP_2026-11-28.pdf",
+          "path": "archive/YM_WHOLESOME_2026-11-28/Storage_Report_YM_WHOLESOME_ALP_2026-11-28.pdf",
+          "size": 45402,
+          "sha": "8968007f716593f544d79eb24c034dddedf88e26",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WHOLESOME_2026-11-28/Storage_Report_YM_WHOLESOME_ALP_2026-11-28.pdf"
+        },
         {
           "name": "Storage_Report_YM_WHOLESOME_HMM_2026-11-28.pdf",
           "path": "archive/YM_WHOLESOME_2026-11-28/Storage_Report_YM_WHOLESOME_HMM_2026-11-28.pdf",
@@ -7484,6 +7492,13 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WHOLESOME_2026-11-28/YM_WHOLESOME_MSC_2026-11-28.xls"
         },
         {
+          "name": "YM_WHOLESOME_ONE_2026-11-28.xls",
+          "path": "archive/YM_WHOLESOME_2026-11-28/YM_WHOLESOME_ONE_2026-11-28.xls",
+          "size": 1336832,
+          "sha": "95d69d1ffbceaf6aa755893ce7acc2f41136ac5b",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WHOLESOME_2026-11-28/YM_WHOLESOME_ONE_2026-11-28.xls"
+        },
+        {
           "name": "YM_WHOLESOME_YML_2026-11-28.xls",
           "path": "archive/YM_WHOLESOME_2026-11-28/YM_WHOLESOME_YML_2026-11-28.xls",
           "size": 930816,
@@ -7491,7 +7506,7 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WHOLESOME_2026-11-28/YM_WHOLESOME_YML_2026-11-28.xls"
         }
       ],
-      "filesCount": 9
+      "filesCount": 11
     },
     {
       "name": "YM_WISDOM_2026-10-22",
