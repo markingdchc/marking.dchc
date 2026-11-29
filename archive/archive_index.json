@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T10:17:45.984Z",
+  "lastUpdated": "2026-11-29T10:18:20.618Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -1943,6 +1943,23 @@
         }
       ],
       "filesCount": 8
+    },
+    {
+      "name": "EGY_SKY_2026-11-29",
+      "path": "archive/EGY_SKY_2026-11-29",
+      "lines": [
+        "MGL"
+      ],
+      "files": [
+        {
+          "name": "EGY_SKY_MGL_2026-11-29.xls",
+          "path": "archive/EGY_SKY_2026-11-29/EGY_SKY_MGL_2026-11-29.xls",
+          "size": 54784,
+          "sha": "dba5a089627c8a6129f4faf08bacd4ef59e8d537",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_SKY_2026-11-29/EGY_SKY_MGL_2026-11-29.xls"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "ELBELLA_2026-10-04",
@@ -7363,6 +7380,13 @@
       ],
       "files": [
         {
+          "name": "Storage_Report_YM_WHOLESOME_YML_2026-11-28.pdf",
+          "path": "archive/YM_WHOLESOME_2026-11-28/Storage_Report_YM_WHOLESOME_YML_2026-11-28.pdf",
+          "size": 184613,
+          "sha": "11b81a3486a71e24d598907e4579c797027af467",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WHOLESOME_2026-11-28/Storage_Report_YM_WHOLESOME_YML_2026-11-28.pdf"
+        },
+        {
           "name": "YM_WHOLESOME_YML_2026-11-28.xls",
           "path": "archive/YM_WHOLESOME_2026-11-28/YM_WHOLESOME_YML_2026-11-28.xls",
           "size": 930816,
@@ -7370,7 +7394,7 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WHOLESOME_2026-11-28/YM_WHOLESOME_YML_2026-11-28.xls"
         }
       ],
-      "filesCount": 1
+      "filesCount": 2
     },
     {
       "name": "YM_WISDOM_2026-10-22",
