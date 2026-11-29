@@ -1,12 +1,13 @@
 {
   "shipName": "YM_WHOLESOME",
   "date": "2026-11-28",
-  "lastUpdate": "2026-11-29T10:58:05.053Z",
+  "lastUpdate": "2026-11-29T11:02:55.487Z",
   "lines": [
     "YML",
     "MLN",
     "MSC",
-    "HMM"
+    "HMM",
+    "ALP"
   ],
   "documents": [],
   "history": {
@@ -62,6 +63,13 @@
     "Storage_Report_YM_WHOLESOME_HMM_2026-11-28.pdf": [
       {
         "t": "2026-11-29T10:58:45.849Z",
+        "a": "add",
+        "u": "motea"
+      }
+    ],
+    "YM_WHOLESOME_ALP_2026-11-28.xls": [
+      {
+        "t": "2026-11-29T11:02:56.076Z",
         "a": "add",
         "u": "motea"
       }
