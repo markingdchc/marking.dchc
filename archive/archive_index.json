@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T07:42:32.903Z",
+  "lastUpdated": "2026-11-29T07:58:31.656Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -2987,6 +2987,13 @@
       ],
       "files": [
         {
+          "name": "DISCH_332.xls",
+          "path": "archive/JONA_SOPHIE_2026-11-28/DISCH_332.xls",
+          "size": 160256,
+          "sha": "044ef24501dad85b947f6c8ea32909207f553e35",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-11-28/DISCH_332.xls"
+        },
+        {
           "name": "JONA_SOPHIE_HLC_2026-11-28.xls",
           "path": "archive/JONA_SOPHIE_2026-11-28/JONA_SOPHIE_HLC_2026-11-28.xls",
           "size": 64512,
@@ -3008,7 +3015,7 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-11-28/Storage_Report_JONA_SOPHIE_ZIM_2026-11-28.pdf"
         }
       ],
-      "filesCount": 3
+      "filesCount": 4
     },
     {
       "name": "LI_DA_XING_2026-11-15",
@@ -5654,9 +5661,16 @@
           "size": 465408,
           "sha": "c71b2b14c61db8e9c8b59ec93f913634ff05f158",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-11-28/SC_HOUSTON_ONE_2026-11-28.xls"
+        },
+        {
+          "name": "Storage_Report_SC_HOUSTON_ONE_2026-11-28.pdf",
+          "path": "archive/SC_HOUSTON_2026-11-28/Storage_Report_SC_HOUSTON_ONE_2026-11-28.pdf",
+          "size": 72425,
+          "sha": "8668f784b5f0c2604ee79d07c27438bfcb8a016f",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-11-28/Storage_Report_SC_HOUSTON_ONE_2026-11-28.pdf"
         }
       ],
-      "filesCount": 1
+      "filesCount": 2
     },
     {
       "name": "SFTALP",
