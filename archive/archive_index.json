@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T10:23:39.861Z",
+  "lastUpdated": "2026-11-29T10:24:59.867Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -1954,6 +1954,13 @@
       ],
       "files": [
         {
+          "name": "DISCH_83.xls",
+          "path": "archive/EGY_SKY_2026-11-29/DISCH_83.xls",
+          "size": 78336,
+          "sha": "eaa4274e74f389deb6553df99e12bf3d037455af",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_SKY_2026-11-29/DISCH_83.xls"
+        },
+        {
           "name": "EGY_SKY_MGL_2026-11-29.xls",
           "path": "archive/EGY_SKY_2026-11-29/EGY_SKY_MGL_2026-11-29.xls",
           "size": 54784,
@@ -1989,7 +1996,7 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_SKY_2026-11-29/Storage_Report_EGY_SKY_MSK_2026-11-29.pdf"
         }
       ],
-      "filesCount": 5
+      "filesCount": 6
     },
     {
       "name": "ELBELLA_2026-10-04",
