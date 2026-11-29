@@ -1,9 +1,10 @@
 {
   "shipName": "EGY_SKY",
   "date": "2026-11-29",
-  "lastUpdate": "2026-11-29T10:18:10.116Z",
+  "lastUpdate": "2026-11-29T10:20:42.009Z",
   "lines": [
-    "MGL"
+    "MGL",
+    "MSK"
   ],
   "documents": [],
   "history": {
@@ -17,6 +18,13 @@
     "Storage_Report_EGY_SKY_MGL_2026-11-29.pdf": [
       {
         "t": "2026-11-29T10:18:58.422Z",
+        "a": "add",
+        "u": "Aya Ali"
+      }
+    ],
+    "EGY_SKY_MSK_2026-11-29.xls": [
+      {
+        "t": "2026-11-29T10:20:42.475Z",
         "a": "add",
         "u": "Aya Ali"
       }
