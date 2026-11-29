@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T08:16:04.604Z",
+  "lastUpdated": "2026-11-29T08:20:08.635Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -215,6 +215,13 @@
       ],
       "files": [
         {
+          "name": "ADELINA.pdf",
+          "path": "archive/ADELINA_2026-11-28/ADELINA.pdf",
+          "size": 299516,
+          "sha": "5c2ea9b0c17fcbb55189916b9d80a804eb725b19",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ADELINA_2026-11-28/ADELINA.pdf"
+        },
+        {
           "name": "ADELINA_ONE_2026-11-28.xls",
           "path": "archive/ADELINA_2026-11-28/ADELINA_ONE_2026-11-28.xls",
           "size": 82944,
@@ -229,7 +236,7 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ADELINA_2026-11-28/ADELINA_YML_2026-11-28.xls"
         }
       ],
-      "filesCount": 2
+      "filesCount": 3
     },
     {
       "name": "AL_SEEF_2026-10-10",
@@ -5710,6 +5717,13 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-11-28/SC_HOUSTON_ONE_2026-11-28.xls"
         },
         {
+          "name": "Storage_Report_SC_HOUSTON_MSK_2026-11-28.pdf",
+          "path": "archive/SC_HOUSTON_2026-11-28/Storage_Report_SC_HOUSTON_MSK_2026-11-28.pdf",
+          "size": 31906,
+          "sha": "78c75c339b1096ddbe1df3bfac4458ba97c1286d",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-11-28/Storage_Report_SC_HOUSTON_MSK_2026-11-28.pdf"
+        },
+        {
           "name": "Storage_Report_SC_HOUSTON_ONE_2026-11-28.pdf",
           "path": "archive/SC_HOUSTON_2026-11-28/Storage_Report_SC_HOUSTON_ONE_2026-11-28.pdf",
           "size": 72425,
@@ -5717,7 +5731,7 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-11-28/Storage_Report_SC_HOUSTON_ONE_2026-11-28.pdf"
         }
       ],
-      "filesCount": 3
+      "filesCount": 4
     },
     {
       "name": "SFTALP",
