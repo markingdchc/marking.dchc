@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T06:48:37.575Z",
+  "lastUpdated": "2026-11-29T06:49:36.999Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -5831,7 +5831,8 @@
       "path": "archive/SIARGAO_2026-11-27",
       "lines": [
         "COS_COE",
-        "MGL"
+        "MGL",
+        "OOCL"
       ],
       "files": [
         {
@@ -5849,14 +5850,35 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SIARGAO_2026-11-27/SIARGAO_MGL_2026-11-27.xls"
         },
         {
+          "name": "SIARGAO_OOCL_2026-11-27.xls",
+          "path": "archive/SIARGAO_2026-11-27/SIARGAO_OOCL_2026-11-27.xls",
+          "size": 68096,
+          "sha": "d412167e8aa54c4b61be91c046b3adc3edde8739",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SIARGAO_2026-11-27/SIARGAO_OOCL_2026-11-27.xls"
+        },
+        {
           "name": "Storage_Report_SIARGAO_COS_COE_2026-11-27.pdf",
           "path": "archive/SIARGAO_2026-11-27/Storage_Report_SIARGAO_COS_COE_2026-11-27.pdf",
           "size": 114163,
           "sha": "023e72eec18fba57675ab058a860453f90a5ef80",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SIARGAO_2026-11-27/Storage_Report_SIARGAO_COS_COE_2026-11-27.pdf"
+        },
+        {
+          "name": "Storage_Report_SIARGAO_MGL_2026-11-27.pdf",
+          "path": "archive/SIARGAO_2026-11-27/Storage_Report_SIARGAO_MGL_2026-11-27.pdf",
+          "size": 25049,
+          "sha": "383daa65d85c00af57aafa4c646c539706fc46c6",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SIARGAO_2026-11-27/Storage_Report_SIARGAO_MGL_2026-11-27.pdf"
+        },
+        {
+          "name": "Storage_Report_SIARGAO_OOCL_2026-11-27.pdf",
+          "path": "archive/SIARGAO_2026-11-27/Storage_Report_SIARGAO_OOCL_2026-11-27.pdf",
+          "size": 31814,
+          "sha": "625e3fc9676a77f8695c56c60c687e06715137da",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SIARGAO_2026-11-27/Storage_Report_SIARGAO_OOCL_2026-11-27.pdf"
         }
       ],
-      "filesCount": 3
+      "filesCount": 6
     },
     {
       "name": "SSF_LILY_2026-10-06",
