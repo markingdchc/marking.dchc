@@ -1,0 +1,18 @@
+{
+  "shipName": "EGY_SKY",
+  "date": "2026-11-29",
+  "lastUpdate": "2026-11-29T10:18:10.116Z",
+  "lines": [
+    "MGL"
+  ],
+  "documents": [],
+  "history": {
+    "EGY_SKY_MGL_2026-11-29.xls": [
+      {
+        "t": "2026-11-29T10:18:10.643Z",
+        "a": "add",
+        "u": "Aya Ali"
+      }
+    ]
+  }
+}
