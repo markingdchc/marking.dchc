@@ -1,9 +1,10 @@
 {
   "shipName": "SIARGAO",
   "date": "2026-11-27",
-  "lastUpdate": "2026-11-29T06:26:34.640Z",
+  "lastUpdate": "2026-11-29T06:47:36.687Z",
   "lines": [
-    "COS_COE"
+    "COS_COE",
+    "MGL"
   ],
   "documents": [],
   "history": {
@@ -17,6 +18,13 @@
     "Storage_Report_SIARGAO_COS_COE_2026-11-27.pdf": [
       {
         "t": "2026-11-29T06:27:08.377Z",
+        "a": "add",
+        "u": "Hazem Eid"
+      }
+    ],
+    "SIARGAO_MGL_2026-11-27.xls": [
+      {
+        "t": "2026-11-29T06:47:37.846Z",
         "a": "add",
         "u": "Hazem Eid"
       }
