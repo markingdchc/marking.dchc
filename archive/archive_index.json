@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T10:48:46.566Z",
+  "lastUpdated": "2026-11-29T10:54:47.924Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -7421,9 +7421,17 @@
       "path": "archive/YM_WHOLESOME_2026-11-28",
       "lines": [
         "YML",
-        "MLN"
+        "MLN",
+        "MSC"
       ],
       "files": [
+        {
+          "name": "Storage_Report_YM_WHOLESOME_MLN_2026-11-28.pdf",
+          "path": "archive/YM_WHOLESOME_2026-11-28/Storage_Report_YM_WHOLESOME_MLN_2026-11-28.pdf",
+          "size": 33618,
+          "sha": "4d6b0d2ebaa7509e6617bdd1d1f728914410b1fa",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WHOLESOME_2026-11-28/Storage_Report_YM_WHOLESOME_MLN_2026-11-28.pdf"
+        },
         {
           "name": "Storage_Report_YM_WHOLESOME_YML_2026-11-28.pdf",
           "path": "archive/YM_WHOLESOME_2026-11-28/Storage_Report_YM_WHOLESOME_YML_2026-11-28.pdf",
@@ -7439,6 +7447,13 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WHOLESOME_2026-11-28/YM_WHOLESOME_MLN_2026-11-28.xls"
         },
         {
+          "name": "YM_WHOLESOME_MSC_2026-11-28.xls",
+          "path": "archive/YM_WHOLESOME_2026-11-28/YM_WHOLESOME_MSC_2026-11-28.xls",
+          "size": 76288,
+          "sha": "602b436e2fb49b7d8f0a17b11c172a3b6bdaf1cf",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WHOLESOME_2026-11-28/YM_WHOLESOME_MSC_2026-11-28.xls"
+        },
+        {
           "name": "YM_WHOLESOME_YML_2026-11-28.xls",
           "path": "archive/YM_WHOLESOME_2026-11-28/YM_WHOLESOME_YML_2026-11-28.xls",
           "size": 930816,
@@ -7446,7 +7461,7 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WHOLESOME_2026-11-28/YM_WHOLESOME_YML_2026-11-28.xls"
         }
       ],
-      "filesCount": 3
+      "filesCount": 5
     },
     {
       "name": "YM_WISDOM_2026-10-22",
