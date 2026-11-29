@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T10:55:01.177Z",
+  "lastUpdated": "2026-11-29T10:58:21.875Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -7422,7 +7422,8 @@
       "lines": [
         "YML",
         "MLN",
-        "MSC"
+        "MSC",
+        "HMM"
       ],
       "files": [
         {
@@ -7433,11 +7434,25 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WHOLESOME_2026-11-28/Storage_Report_YM_WHOLESOME_MLN_2026-11-28.pdf"
         },
         {
+          "name": "Storage_Report_YM_WHOLESOME_MSC_2026-11-28.pdf",
+          "path": "archive/YM_WHOLESOME_2026-11-28/Storage_Report_YM_WHOLESOME_MSC_2026-11-28.pdf",
+          "size": 24228,
+          "sha": "47994bcdb2574503019487b47b940b5e92908597",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WHOLESOME_2026-11-28/Storage_Report_YM_WHOLESOME_MSC_2026-11-28.pdf"
+        },
+        {
           "name": "Storage_Report_YM_WHOLESOME_YML_2026-11-28.pdf",
           "path": "archive/YM_WHOLESOME_2026-11-28/Storage_Report_YM_WHOLESOME_YML_2026-11-28.pdf",
           "size": 184613,
           "sha": "11b81a3486a71e24d598907e4579c797027af467",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WHOLESOME_2026-11-28/Storage_Report_YM_WHOLESOME_YML_2026-11-28.pdf"
+        },
+        {
+          "name": "YM_WHOLESOME_HMM_2026-11-28.xls",
+          "path": "archive/YM_WHOLESOME_2026-11-28/YM_WHOLESOME_HMM_2026-11-28.xls",
+          "size": 55296,
+          "sha": "18475603317942b18419dbc1442fa0978420b37f",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WHOLESOME_2026-11-28/YM_WHOLESOME_HMM_2026-11-28.xls"
         },
         {
           "name": "YM_WHOLESOME_MLN_2026-11-28.xls",
@@ -7461,7 +7476,7 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WHOLESOME_2026-11-28/YM_WHOLESOME_YML_2026-11-28.xls"
         }
       ],
-      "filesCount": 5
+      "filesCount": 7
     },
     {
       "name": "YM_WISDOM_2026-10-22",
