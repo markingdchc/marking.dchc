@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T11:21:58.345Z",
+  "lastUpdated": "2026-11-29T06:26:49.458Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -5825,6 +5825,23 @@
         }
       ],
       "filesCount": 11
+    },
+    {
+      "name": "SIARGAO_2026-11-27",
+      "path": "archive/SIARGAO_2026-11-27",
+      "lines": [
+        "COS_COE"
+      ],
+      "files": [
+        {
+          "name": "SIARGAO_COS_COE_2026-11-27.xls",
+          "path": "archive/SIARGAO_2026-11-27/SIARGAO_COS_COE_2026-11-27.xls",
+          "size": 564736,
+          "sha": "edccce7853796519086d7a6bd9c693b22a2e814e",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SIARGAO_2026-11-27/SIARGAO_COS_COE_2026-11-27.xls"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "SSF_LILY_2026-10-06",
