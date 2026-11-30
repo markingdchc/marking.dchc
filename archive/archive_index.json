@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T06:18:17.653Z",
+  "lastUpdated": "2026-11-30T06:20:31.176Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -4430,14 +4430,28 @@
       ],
       "files": [
         {
+          "name": "DISCH_418.xls",
+          "path": "archive/MSC_NINA_F_2026-11-29/DISCH_418.xls",
+          "size": 189952,
+          "sha": "7afa93280f39927be2dbf3b0d447e43e3d1ebfca",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_NINA_F_2026-11-29/DISCH_418.xls"
+        },
+        {
           "name": "MSC_NINA_F_MSC_2026-11-29.xls",
           "path": "archive/MSC_NINA_F_2026-11-29/MSC_NINA_F_MSC_2026-11-29.xls",
           "size": 623104,
           "sha": "6779e0cd44095142149b7c308d25ff64d8220be4",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_NINA_F_2026-11-29/MSC_NINA_F_MSC_2026-11-29.xls"
+        },
+        {
+          "name": "Storage_Report_MSC_NINA_F_MSC_2026-11-29.pdf",
+          "path": "archive/MSC_NINA_F_2026-11-29/Storage_Report_MSC_NINA_F_MSC_2026-11-29.pdf",
+          "size": 116241,
+          "sha": "841e79728e0cd1962f09103114aa4a23843525ab",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_NINA_F_2026-11-29/Storage_Report_MSC_NINA_F_MSC_2026-11-29.pdf"
         }
       ],
-      "filesCount": 1
+      "filesCount": 3
     },
     {
       "name": "MSC_PIONEER_IV_2026-10-24",
