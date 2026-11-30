@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T06:20:38.196Z",
+  "lastUpdated": "2026-11-30T06:27:02.339Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -1623,6 +1623,23 @@
         }
       ],
       "filesCount": 5
+    },
+    {
+      "name": "EGY_FUTURE_2026-11-28",
+      "path": "archive/EGY_FUTURE_2026-11-28",
+      "lines": [
+        "HLC"
+      ],
+      "files": [
+        {
+          "name": "EGY_FUTURE_HLC_2026-11-28.xls",
+          "path": "archive/EGY_FUTURE_2026-11-28/EGY_FUTURE_HLC_2026-11-28.xls",
+          "size": 67584,
+          "sha": "d9a2d0a1c0a196c90df0c62f40795163ea5ca6ca",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_FUTURE_2026-11-28/EGY_FUTURE_HLC_2026-11-28.xls"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "EGY_SKY_2026-10-13",
@@ -4437,11 +4454,32 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_NINA_F_2026-11-29/DISCH_418.xls"
         },
         {
+          "name": "LOAD_341.xls",
+          "path": "archive/MSC_NINA_F_2026-11-29/LOAD_341.xls",
+          "size": 198656,
+          "sha": "9d37ea25d6985175ff935ce602f78554a40f4470",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_NINA_F_2026-11-29/LOAD_341.xls"
+        },
+        {
+          "name": "MSC_NINA_F.pdf",
+          "path": "archive/MSC_NINA_F_2026-11-29/MSC_NINA_F.pdf",
+          "size": 590899,
+          "sha": "721be3e09de64614be4f67b9d8e9d194042cfd93",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_NINA_F_2026-11-29/MSC_NINA_F.pdf"
+        },
+        {
           "name": "MSC_NINA_F_MSC_2026-11-29.xls",
           "path": "archive/MSC_NINA_F_2026-11-29/MSC_NINA_F_MSC_2026-11-29.xls",
           "size": 623104,
           "sha": "6779e0cd44095142149b7c308d25ff64d8220be4",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_NINA_F_2026-11-29/MSC_NINA_F_MSC_2026-11-29.xls"
+        },
+        {
+          "name": "NEW_MARINE.pdf",
+          "path": "archive/MSC_NINA_F_2026-11-29/NEW_MARINE.pdf",
+          "size": 165413,
+          "sha": "ffebb826aa54b08ba33a98caf3ca4383572911ce",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_NINA_F_2026-11-29/NEW_MARINE.pdf"
         },
         {
           "name": "Storage_Report_MSC_NINA_F_MSC_2026-11-29.pdf",
@@ -4451,7 +4489,7 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_NINA_F_2026-11-29/Storage_Report_MSC_NINA_F_MSC_2026-11-29.pdf"
         }
       ],
-      "filesCount": 3
+      "filesCount": 6
     },
     {
       "name": "MSC_PIONEER_IV_2026-10-24",
