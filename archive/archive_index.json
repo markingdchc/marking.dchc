@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T07:47:11.848Z",
+  "lastUpdated": "2026-12-01T07:55:13.806Z",
   "folders": [
     {
       "name": "1621_د_س_ى_2026-11-25",
@@ -2294,6 +2294,20 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/FINALOUT20261011_CMA.xls"
         },
         {
+          "name": "FINALOUT20261011_COE.xls",
+          "path": "archive/FINALOUT/FINALOUT20261011_COE.xls",
+          "size": 53248,
+          "sha": "b6e23debd1c4116a570ab74ae51541b0d58bced9",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/FINALOUT20261011_COE.xls"
+        },
+        {
+          "name": "FINALOUT20261011_HLC.xls",
+          "path": "archive/FINALOUT/FINALOUT20261011_HLC.xls",
+          "size": 51200,
+          "sha": "db86fab87932c7f77fe0c28a59854eee16def215",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/FINALOUT20261011_HLC.xls"
+        },
+        {
           "name": "FINALOUT202610_CMA.xls",
           "path": "archive/FINALOUT/FINALOUT202610_CMA.xls",
           "size": 112640,
@@ -2490,7 +2504,7 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/خروج_بدون_عودة_غير_صريح_شهر_09-2026_1204.xls"
         }
       ],
-      "filesCount": 33,
+      "filesCount": 35,
       "versions": [
         {
           "n": 2,
@@ -2543,6 +2557,13 @@
               "size": 55296,
               "sha": "7f51135f7cc45c16c9b6145117b79cde244d3a0b",
               "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/_versions/v4/FINALOUT20261011_CMA.xls"
+            },
+            {
+              "name": "Storage_Report_FINALOUT20261011_CMA_.pdf",
+              "path": "archive/FINALOUT/_versions/v4/Storage_Report_FINALOUT20261011_CMA_.pdf",
+              "size": 31632,
+              "sha": "f82692b3723873bd59b9e05d3e4da3d703de581a",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/_versions/v4/Storage_Report_FINALOUT20261011_CMA_.pdf"
             }
           ],
           "t": "2026-12-01T07:46:49.852Z",
