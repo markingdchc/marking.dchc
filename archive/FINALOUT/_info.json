@@ -1,7 +1,7 @@
 {
-  "shipName": "FINALOUT202610",
+  "shipName": "FINALOUT202611",
   "date": "",
-  "lastUpdate": "2026-11-11T12:39:38.689Z",
+  "lastUpdate": "2026-12-01T06:14:18.234Z",
   "lines": [
     "CMA",
     "HLC",
@@ -32,6 +32,13 @@
         "t": "2026-11-11T12:28:44.970Z",
         "a": "replace",
         "u": "المدير العام"
+      }
+    ],
+    "FINALOUT202611_HLC.xls": [
+      {
+        "t": "2026-12-01T06:14:18.847Z",
+        "a": "add",
+        "u": "Mohamed Basiouny"
       }
     ]
   }
