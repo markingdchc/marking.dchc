@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T07:15:39.887Z",
+  "lastUpdated": "2026-12-01T07:23:29.433Z",
   "folders": [
     {
       "name": "1621_د_س_ى_2026-11-25",
@@ -2254,7 +2254,8 @@
         "EMK",
         "TAR",
         "ZIM",
-        "COE"
+        "COE",
+        "SFT"
       ],
       "files": [
         {
@@ -2347,6 +2348,13 @@
           "size": 75264,
           "sha": "25878ff750ae48c84fac3db705c70ae5433b5319",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/FINALOUT202611_ONE.xls"
+        },
+        {
+          "name": "FINALOUT202611_SFT.xls",
+          "path": "archive/FINALOUT/FINALOUT202611_SFT.xls",
+          "size": 380928,
+          "sha": "e9448f3cd7268ee46fcb0afea395c779f9594c09",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/FINALOUT202611_SFT.xls"
         },
         {
           "name": "FINALOUT202611_ZIM.xls",
@@ -2461,7 +2469,7 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/خروج_بدون_عودة_غير_صريح_شهر_09-2026_1204.xls"
         }
       ],
-      "filesCount": 29,
+      "filesCount": 30,
       "versions": [
         {
           "n": 2,
