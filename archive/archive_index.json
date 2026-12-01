@@ -1,6 +1,23 @@
 {
-  "lastUpdated": "2026-11-30T10:50:43.010Z",
+  "lastUpdated": "2026-12-01T06:01:32.871Z",
   "folders": [
+    {
+      "name": "1621_د_س_ى_2026-11-25",
+      "path": "archive/1621_د_س_ى_2026-11-25",
+      "lines": [
+        "CMA"
+      ],
+      "files": [
+        {
+          "name": "1621_د_س_ى_CMA_2026-11-25.xls",
+          "path": "archive/1621_د_س_ى_2026-11-25/1621_د_س_ى_CMA_2026-11-25.xls",
+          "size": 63488,
+          "sha": "eb73a8a7bd62aff84828e4a1de18a5488c28c9c8",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/1621_د_س_ى_2026-11-25/1621_د_س_ى_CMA_2026-11-25.xls"
+        }
+      ],
+      "filesCount": 1
+    },
     {
       "name": "ADELINA_2026-10-05",
       "path": "archive/ADELINA_2026-10-05",
@@ -5709,6 +5726,20 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/REMAH_2026-11-29/DISCH_150.xls"
         },
         {
+          "name": "LOAD_250.xls",
+          "path": "archive/REMAH_2026-11-29/LOAD_250.xls",
+          "size": 152576,
+          "sha": "ef75845a815e247e28a6617fae8e942617a1661c",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/REMAH_2026-11-29/LOAD_250.xls"
+        },
+        {
+          "name": "REMAH.pdf",
+          "path": "archive/REMAH_2026-11-29/REMAH.pdf",
+          "size": 734239,
+          "sha": "098833f0af0585ff4ddb7675e1b90e4d354f6169",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/REMAH_2026-11-29/REMAH.pdf"
+        },
+        {
           "name": "REMAH_ONE_2026-11-29.xls",
           "path": "archive/REMAH_2026-11-29/REMAH_ONE_2026-11-29.xls",
           "size": 260096,
@@ -5723,7 +5754,7 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/REMAH_2026-11-29/Storage_Report_REMAH_ONE_2026-11-29.pdf"
         }
       ],
-      "filesCount": 3
+      "filesCount": 5
     },
     {
       "name": "SAFEEN_PROSPER_2026-11-13",
