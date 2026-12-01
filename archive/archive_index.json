@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T08:02:56.910Z",
+  "lastUpdated": "2026-12-01T08:03:36.364Z",
   "folders": [
     {
       "name": "1621_د_س_ى_2026-11-25",
@@ -2567,6 +2567,20 @@
             }
           ],
           "t": "2026-12-01T07:46:49.852Z",
+          "u": "Hazem Eid"
+        },
+        {
+          "n": 5,
+          "files": [
+            {
+              "name": "FINALOUT20261011_HLC.xls",
+              "path": "archive/FINALOUT/_versions/v5/FINALOUT20261011_HLC.xls",
+              "size": 232960,
+              "sha": "68eb427bcfcbd76ac6e27f95e61c601ca6d457fd",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/_versions/v5/FINALOUT20261011_HLC.xls"
+            }
+          ],
+          "t": "2026-12-01T08:02:47.815Z",
           "u": "Hazem Eid"
         }
       ]
