@@ -1,7 +1,7 @@
 {
   "shipName": "FINALOUT202611",
   "date": "",
-  "lastUpdate": "2026-12-01T07:23:24.034Z",
+  "lastUpdate": "2026-12-01T07:29:38.282Z",
   "lines": [
     "CMA",
     "HLC",
@@ -104,6 +104,13 @@
         "a": "add",
         "u": "Hazem Eid"
       }
+    ],
+    "_versions/v3/FINALOUT202611_ZIM.xls": [
+      {
+        "t": "2026-12-01T07:29:38.940Z",
+        "a": "add",
+        "u": "Hazem Eid"
+      }
     ]
   },
   "versions": [
@@ -114,6 +121,14 @@
       "files": [
         "FINALOUT202611_HLC.xls",
         "Storage_Report_FINALOUT202611_HLC_.pdf"
+      ]
+    },
+    {
+      "n": 3,
+      "t": "2026-12-01T07:29:38.940Z",
+      "u": "Hazem Eid",
+      "files": [
+        "FINALOUT202611_ZIM.xls"
       ]
     }
   ]
