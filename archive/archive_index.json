@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T06:15:22.394Z",
+  "lastUpdated": "2026-12-01T06:16:30.462Z",
   "folders": [
     {
       "name": "1621_د_س_ى_2026-11-25",
@@ -2412,6 +2412,13 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/Storage_Report_FINALOUT202610_ZIM_.pdf"
         },
         {
+          "name": "Storage_Report_FINALOUT202611_HLC_.pdf",
+          "path": "archive/FINALOUT/Storage_Report_FINALOUT202611_HLC_.pdf",
+          "size": 24293,
+          "sha": "0a2b0b5bf2de94c5d8c9f8eefb5d964c6e57e6d7",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/Storage_Report_FINALOUT202611_HLC_.pdf"
+        },
+        {
           "name": "خروج_بدون_عودة_صريح_شهر_10-2026_1203.xls",
           "path": "archive/FINALOUT/خروج_بدون_عودة_صريح_شهر_10-2026_1203.xls",
           "size": 660480,
@@ -2426,7 +2433,7 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/خروج_بدون_عودة_غير_صريح_شهر_09-2026_1204.xls"
         }
       ],
-      "filesCount": 24
+      "filesCount": 25
     },
     {
       "name": "HALO_2026-10-12",
