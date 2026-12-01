@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T06:01:32.871Z",
+  "lastUpdated": "2026-12-01T06:13:18.594Z",
   "folders": [
     {
       "name": "1621_د_س_ى_2026-11-25",
@@ -14,6 +14,23 @@
           "size": 63488,
           "sha": "eb73a8a7bd62aff84828e4a1de18a5488c28c9c8",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/1621_د_س_ى_2026-11-25/1621_د_س_ى_CMA_2026-11-25.xls"
+        }
+      ],
+      "filesCount": 1
+    },
+    {
+      "name": "4237_ج_ى_ا_2026-11-19",
+      "path": "archive/4237_ج_ى_ا_2026-11-19",
+      "lines": [
+        "HLC"
+      ],
+      "files": [
+        {
+          "name": "4237_ج_ى_ا_HLC_2026-11-19.xls",
+          "path": "archive/4237_ج_ى_ا_2026-11-19/4237_ج_ى_ا_HLC_2026-11-19.xls",
+          "size": 53248,
+          "sha": "903d2bdb3882b9b325d86b5c80503b6e4cc23ab2",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/4237_ج_ى_ا_2026-11-19/4237_ج_ى_ا_HLC_2026-11-19.xls"
         }
       ],
       "filesCount": 1
