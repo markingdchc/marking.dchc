@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T08:03:36.364Z",
+  "lastUpdated": "2026-12-01T08:05:52.986Z",
   "folders": [
     {
       "name": "1621_د_س_ى_2026-11-25",
@@ -2578,6 +2578,13 @@
               "size": 232960,
               "sha": "68eb427bcfcbd76ac6e27f95e61c601ca6d457fd",
               "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/_versions/v5/FINALOUT20261011_HLC.xls"
+            },
+            {
+              "name": "Storage_Report_FINALOUT20261011_HLC_.pdf",
+              "path": "archive/FINALOUT/_versions/v5/Storage_Report_FINALOUT20261011_HLC_.pdf",
+              "size": 107660,
+              "sha": "f21219cabc77c10e25c85ee8406de975197f4f4a",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/_versions/v5/Storage_Report_FINALOUT20261011_HLC_.pdf"
             }
           ],
           "t": "2026-12-01T08:02:47.815Z",
