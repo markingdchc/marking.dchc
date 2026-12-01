@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T06:16:30.462Z",
+  "lastUpdated": "2026-12-01T06:57:35.536Z",
   "folders": [
     {
       "name": "1621_د_س_ى_2026-11-25",
@@ -2328,6 +2328,13 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/FINALOUT202610_ZIM.xls"
         },
         {
+          "name": "FINALOUT202611_CMA.xls",
+          "path": "archive/FINALOUT/FINALOUT202611_CMA.xls",
+          "size": 63488,
+          "sha": "fddd3f09a23080fb8156008f1bbe7a931b0f0c4a",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/FINALOUT202611_CMA.xls"
+        },
+        {
           "name": "FINALOUT202611_HLC.xls",
           "path": "archive/FINALOUT/FINALOUT202611_HLC.xls",
           "size": 51200,
@@ -2433,7 +2440,7 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/خروج_بدون_عودة_غير_صريح_شهر_09-2026_1204.xls"
         }
       ],
-      "filesCount": 25
+      "filesCount": 26
     },
     {
       "name": "HALO_2026-10-12",
