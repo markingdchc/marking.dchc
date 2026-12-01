@@ -1,5 +1,7 @@
 {
-  "lines": [],
+  "lines": [
+    "HLC"
+  ],
   "documents": [],
   "history": {
     "Storage_Report_JAMAICA_ZIM_2026-11-30.pdf": [
@@ -8,6 +10,16 @@
         "a": "add",
         "u": "Ahmed Dawoud"
       }
+    ],
+    "JAMAICA_HLC_2026-11-30.xls": [
+      {
+        "t": "2026-12-01T07:10:47.177Z",
+        "a": "add",
+        "u": "Ahmed Dawoud"
+      }
     ]
-  }
+  },
+  "shipName": "JAMAICA",
+  "date": "2026-11-30",
+  "lastUpdate": "2026-12-01T07:10:46.337Z"
 }
