@@ -1,7 +1,7 @@
 {
   "shipName": "FINALOUT20261011",
   "date": "",
-  "lastUpdate": "2026-12-01T07:46:48.611Z",
+  "lastUpdate": "2026-12-01T07:51:11.087Z",
   "lines": [
     "CMA",
     "HLC",
@@ -143,6 +143,13 @@
     "_versions/v4/Storage_Report_FINALOUT20261011_CMA_.pdf": [
       {
         "t": "2026-12-01T07:47:39.328Z",
+        "a": "add",
+        "u": "Hazem Eid"
+      }
+    ],
+    "FINALOUT20261011_COE.xls": [
+      {
+        "t": "2026-12-01T07:51:11.900Z",
         "a": "add",
         "u": "Hazem Eid"
       }
