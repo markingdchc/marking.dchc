@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T06:57:53.525Z",
+  "lastUpdated": "2026-12-01T07:00:13.365Z",
   "folders": [
     {
       "name": "1621_د_س_ى_2026-11-25",
@@ -2419,6 +2419,13 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/Storage_Report_FINALOUT202610_ZIM_.pdf"
         },
         {
+          "name": "Storage_Report_FINALOUT202611_CMA_.pdf",
+          "path": "archive/FINALOUT/Storage_Report_FINALOUT202611_CMA_.pdf",
+          "size": 35429,
+          "sha": "07a2d647e9067bea0edf836c1b7a2bc3add84aee",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/Storage_Report_FINALOUT202611_CMA_.pdf"
+        },
+        {
           "name": "Storage_Report_FINALOUT202611_HLC_.pdf",
           "path": "archive/FINALOUT/Storage_Report_FINALOUT202611_HLC_.pdf",
           "size": 24293,
@@ -2440,7 +2447,7 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/خروج_بدون_عودة_غير_صريح_شهر_09-2026_1204.xls"
         }
       ],
-      "filesCount": 26
+      "filesCount": 27
     },
     {
       "name": "HALO_2026-10-12",
@@ -2649,6 +2656,30 @@
         }
       ],
       "filesCount": 5
+    },
+    {
+      "name": "JAMAICA_2026-11-30",
+      "path": "archive/JAMAICA_2026-11-30",
+      "lines": [
+        "ZIM"
+      ],
+      "files": [
+        {
+          "name": "JAMAICA_ZIM_2026-11-30.xls",
+          "path": "archive/JAMAICA_2026-11-30/JAMAICA_ZIM_2026-11-30.xls",
+          "size": 362496,
+          "sha": "941d468a3611786e9e2f2e30ad992b03170b22a9",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JAMAICA_2026-11-30/JAMAICA_ZIM_2026-11-30.xls"
+        },
+        {
+          "name": "Storage_Report_JAMAICA_ZIM_2026-11-30.pdf",
+          "path": "archive/JAMAICA_2026-11-30/Storage_Report_JAMAICA_ZIM_2026-11-30.pdf",
+          "size": 87858,
+          "sha": "6a6e172619b0cdd02ebce92c50b623b3d307b47d",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JAMAICA_2026-11-30/Storage_Report_JAMAICA_ZIM_2026-11-30.pdf"
+        }
+      ],
+      "filesCount": 2
     },
     {
       "name": "JOHANNES_MAERSK_2026-10-06",
