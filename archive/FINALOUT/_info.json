@@ -1,7 +1,7 @@
 {
   "shipName": "FINALOUT202611",
   "date": "",
-  "lastUpdate": "2026-12-01T06:14:18.234Z",
+  "lastUpdate": "2026-12-01T06:57:26.436Z",
   "lines": [
     "CMA",
     "HLC",
@@ -46,6 +46,13 @@
         "t": "2026-12-01T06:15:05.783Z",
         "a": "add",
         "u": "Mohamed Basiouny"
+      }
+    ],
+    "FINALOUT202611_CMA.xls": [
+      {
+        "t": "2026-12-01T06:57:27.396Z",
+        "a": "add",
+        "u": "Hazem Eid"
       }
     ]
   }
