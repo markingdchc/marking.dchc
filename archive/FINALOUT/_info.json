@@ -167,6 +167,13 @@
         "a": "add",
         "u": "Hazem Eid"
       }
+    ],
+    "_versions/v5/Storage_Report_FINALOUT20261011_HLC_.pdf": [
+      {
+        "t": "2026-12-01T08:03:32.032Z",
+        "a": "add",
+        "u": "Hazem Eid"
+      }
     ]
   },
   "versions": [
@@ -202,7 +209,8 @@
       "t": "2026-12-01T08:02:47.815Z",
       "u": "Hazem Eid",
       "files": [
-        "FINALOUT20261011_HLC.xls"
+        "FINALOUT20261011_HLC.xls",
+        "Storage_Report_FINALOUT20261011_HLC_.pdf"
       ]
     }
   ]
