@@ -1,7 +1,7 @@
 {
   "shipName": "FINALOUT202611",
   "date": "",
-  "lastUpdate": "2026-12-01T07:14:18.110Z",
+  "lastUpdate": "2026-12-01T07:23:24.034Z",
   "lines": [
     "CMA",
     "HLC",
@@ -10,7 +10,8 @@
     "EMK",
     "TAR",
     "ZIM",
-    "COE"
+    "COE",
+    "SFT"
   ],
   "documents": [],
   "scanLog": [
@@ -86,6 +87,13 @@
     "Storage_Report_FINALOUT202611_ONE_.pdf": [
       {
         "t": "2026-12-01T07:14:33.336Z",
+        "a": "add",
+        "u": "Hazem Eid"
+      }
+    ],
+    "FINALOUT202611_SFT.xls": [
+      {
+        "t": "2026-12-01T07:23:24.475Z",
         "a": "add",
         "u": "Hazem Eid"
       }
