@@ -78,6 +78,13 @@
         "a": "add",
         "u": "المدير العام"
       }
+    ],
+    "_versions/v2/Storage_Report_SIARGAO_COS_COE_2026-11-27.pdf": [
+      {
+        "t": "2026-12-02T06:18:06.803Z",
+        "a": "add",
+        "u": "المدير العام"
+      }
     ]
   },
   "versions": [
@@ -86,7 +93,8 @@
       "t": "2026-12-02T06:17:56.441Z",
       "u": "المدير العام",
       "files": [
-        "SIARGAO_COS_COE_2026-11-27.xls"
+        "SIARGAO_COS_COE_2026-11-27.xls",
+        "Storage_Report_SIARGAO_COS_COE_2026-11-27.pdf"
       ]
     }
   ]
