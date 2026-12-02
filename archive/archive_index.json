@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T06:18:08.886Z",
+  "lastUpdated": "2026-12-02T06:33:38.707Z",
   "folders": [
     {
       "name": "1621_د_س_ى_2026-11-25",
@@ -6663,6 +6663,13 @@
               "size": 522752,
               "sha": "c69fd934447aae23234c3f0872035972de650a53",
               "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SIARGAO_2026-11-27/_versions/v2/SIARGAO_COS_COE_2026-11-27.xls"
+            },
+            {
+              "name": "Storage_Report_SIARGAO_COS_COE_2026-11-27.pdf",
+              "path": "archive/SIARGAO_2026-11-27/_versions/v2/Storage_Report_SIARGAO_COS_COE_2026-11-27.pdf",
+              "size": 114232,
+              "sha": "16de53e47b9d6507d8d57d33424ea6649387b7e2",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SIARGAO_2026-11-27/_versions/v2/Storage_Report_SIARGAO_COS_COE_2026-11-27.pdf"
             }
           ],
           "t": "2026-12-02T06:17:56.441Z",
