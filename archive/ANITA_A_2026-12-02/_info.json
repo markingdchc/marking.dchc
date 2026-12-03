@@ -1,0 +1,18 @@
+{
+  "shipName": "ANITA_A",
+  "date": "2026-12-02",
+  "lastUpdate": "2026-12-03T07:32:45.888Z",
+  "lines": [
+    "WSHI"
+  ],
+  "documents": [],
+  "history": {
+    "ANITA_A_WSHI_2026-12-02.xls": [
+      {
+        "t": "2026-12-03T07:32:46.281Z",
+        "a": "add",
+        "u": "المدير العام"
+      }
+    ]
+  }
+}
