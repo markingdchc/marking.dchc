@@ -1,7 +1,7 @@
 {
   "shipName": "MSC_BRUNELLA",
   "date": "2026-11-26",
-  "lastUpdate": "2026-11-28T10:10:20.085Z",
+  "lastUpdate": "2026-12-03T12:10:15.686Z",
   "lines": [
     "MSC",
     "ZIM"
@@ -56,6 +56,23 @@
         "a": "add",
         "u": "motea"
       }
+    ],
+    "_versions/v2/MSC_BRUNELLA_MSC_2026-11-26.xls": [
+      {
+        "t": "2026-12-03T12:10:16.181Z",
+        "a": "add",
+        "u": "المدير العام"
+      }
     ]
-  }
+  },
+  "versions": [
+    {
+      "n": 2,
+      "t": "2026-12-03T12:10:16.180Z",
+      "u": "المدير العام",
+      "files": [
+        "MSC_BRUNELLA_MSC_2026-11-26.xls"
+      ]
+    }
+  ]
 }
