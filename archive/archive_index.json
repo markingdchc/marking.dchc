@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T10:55:00.640Z",
+  "lastUpdated": "2026-12-05T10:58:38.798Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -9152,28 +9152,13 @@
           "sha": "7715fab653b6f44f2cc4bd167578dc2c05cf089b",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WITNESS_2026-12-03/YM_WITNESS_ONE_2026-12-03.xls",
           "added": "2026-12-05T08:51:57.676Z"
-        },
-        {
-          "name": "YM_WITNESS_YML_2026-12-03.xls",
-          "path": "archive/YM_WITNESS_2026-12-03/YM_WITNESS_YML_2026-12-03.xls",
-          "size": 841728,
-          "sha": "896e4afdac7334cdcface92b89d0aeb46522293c",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WITNESS_2026-12-03/YM_WITNESS_YML_2026-12-03.xls",
-          "added": "2026-12-05T08:21:13.032Z"
         }
       ],
-      "filesCount": 11,
+      "filesCount": 10,
       "versions": [
         {
           "n": 2,
           "files": [
-            {
-              "name": "Storage_Report_YM_WITNESS_YML_2026-12-03.pdf",
-              "path": "archive/YM_WITNESS_2026-12-03/_versions/v2/Storage_Report_YM_WITNESS_YML_2026-12-03.pdf",
-              "size": 62463,
-              "sha": "fb78a8e025654763ab6199d76e50e4655b1189c6",
-              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WITNESS_2026-12-03/_versions/v2/Storage_Report_YM_WITNESS_YML_2026-12-03.pdf"
-            },
             {
               "name": "YM_WITNESS_YML_2026-12-03.xls",
               "path": "archive/YM_WITNESS_2026-12-03/_versions/v2/YM_WITNESS_YML_2026-12-03.xls",
