@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T09:02:20.033Z",
+  "lastUpdated": "2026-12-05T10:55:00.640Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -7838,6 +7838,14 @@
           "added": "2026-12-05T08:54:52.272Z"
         },
         {
+          "name": "Storage_Report_YM_TRUTH_ONE_2026-12-04.pdf",
+          "path": "archive/YM_TRUTH_2026-12-04/Storage_Report_YM_TRUTH_ONE_2026-12-04.pdf",
+          "size": 70618,
+          "sha": "42b3ab117934a07fd30e383f4ccf61dbf6b5f681",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRUTH_2026-12-04/Storage_Report_YM_TRUTH_ONE_2026-12-04.pdf",
+          "added": "2026-12-05T09:02:18.011Z"
+        },
+        {
           "name": "Storage_Report_YM_TRUTH_YML_2026-12-04.pdf",
           "path": "archive/YM_TRUTH_2026-12-04/Storage_Report_YM_TRUTH_YML_2026-12-04.pdf",
           "size": 66596,
@@ -7870,7 +7878,7 @@
           "added": "2026-12-05T08:45:17.584Z"
         }
       ],
-      "filesCount": 5
+      "filesCount": 6
     },
     {
       "name": "YM_WARMTH_2026-10-14",
@@ -9106,14 +9114,6 @@
           "added": "2026-12-05T08:52:14.158Z"
         },
         {
-          "name": "Storage_Report_YM_WITNESS_YML_2026-12-03.pdf",
-          "path": "archive/YM_WITNESS_2026-12-03/Storage_Report_YM_WITNESS_YML_2026-12-03.pdf",
-          "size": 182182,
-          "sha": "d5b1b39530217f334775d2d6790d60d2c4c602f4",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WITNESS_2026-12-03/Storage_Report_YM_WITNESS_YML_2026-12-03.pdf",
-          "added": "2026-12-05T08:22:36.588Z"
-        },
-        {
           "name": "YM_WITNESS_ALP_2026-12-03.xls",
           "path": "archive/YM_WITNESS_2026-12-03/YM_WITNESS_ALP_2026-12-03.xls",
           "size": 76800,
@@ -9162,7 +9162,7 @@
           "added": "2026-12-05T08:21:13.032Z"
         }
       ],
-      "filesCount": 12,
+      "filesCount": 11,
       "versions": [
         {
           "n": 2,
