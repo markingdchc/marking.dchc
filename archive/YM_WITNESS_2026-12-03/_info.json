@@ -73,6 +73,11 @@
         "t": "2026-12-05T08:21:13.032Z",
         "a": "add",
         "u": "motea"
+      },
+      {
+        "t": "2026-12-05T11:09:31.228Z",
+        "a": "delete",
+        "u": "motea"
       }
     ],
     "Storage_Report_YM_WITNESS_YML_2026-12-03.pdf": [
@@ -121,14 +126,5 @@
       }
     ]
   },
-  "versions": [
-    {
-      "n": 2,
-      "t": "2026-12-05T08:59:26.803Z",
-      "u": "motea",
-      "files": [
-        "YM_WITNESS_YML_2026-12-03.xls"
-      ]
-    }
-  ]
+  "versions": []
 }
