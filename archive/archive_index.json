@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T11:22:20.012Z",
+  "lastUpdated": "2026-12-05T11:22:41.085Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -9035,14 +9035,6 @@
           "added": "2026-11-14T10:29:26.530Z"
         },
         {
-          "name": "YML_.pdf",
-          "path": "archive/YM_WITNESS_2026-11-13/YML_.pdf",
-          "size": 195639,
-          "sha": "36ebad9680bb887328f03b34612aaeb8e9650f5a",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WITNESS_2026-11-13/YML_.pdf",
-          "added": "2026-12-05T11:03:44.078Z"
-        },
-        {
           "name": "YM_WITNESS_HMM_2026-11-13.xls",
           "path": "archive/YM_WITNESS_2026-11-13/YM_WITNESS_HMM_2026-11-13.xls",
           "size": 116736,
@@ -9067,7 +9059,7 @@
           "added": "2026-11-14T10:28:58.650Z"
         }
       ],
-      "filesCount": 11
+      "filesCount": 10
     },
     {
       "name": "YM_WITNESS_2026-12-03",
