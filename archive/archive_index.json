@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T08:23:00.399Z",
+  "lastUpdated": "2026-12-05T08:45:20.956Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -7819,6 +7819,24 @@
         }
       ],
       "filesCount": 2
+    },
+    {
+      "name": "YM_TRUTH_2026-12-04",
+      "path": "archive/YM_TRUTH_2026-12-04",
+      "lines": [
+        "YML"
+      ],
+      "files": [
+        {
+          "name": "YM_TRUTH_YML_2026-12-04.xls",
+          "path": "archive/YM_TRUTH_2026-12-04/YM_TRUTH_YML_2026-12-04.xls",
+          "size": 416768,
+          "sha": "1228a4d3956024ca6e897fc9698d0c09c938a100",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRUTH_2026-12-04/YM_TRUTH_YML_2026-12-04.xls",
+          "added": "2026-12-05T08:45:17.584Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "YM_WARMTH_2026-10-14",
