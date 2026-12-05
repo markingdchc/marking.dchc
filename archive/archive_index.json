@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T08:54:54.426Z",
+  "lastUpdated": "2026-12-05T08:59:30.585Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -7829,6 +7829,14 @@
       ],
       "files": [
         {
+          "name": "Storage_Report_YM_TRUTH_HMM_2026-12-04.pdf",
+          "path": "archive/YM_TRUTH_2026-12-04/Storage_Report_YM_TRUTH_HMM_2026-12-04.pdf",
+          "size": 45452,
+          "sha": "52b7f8dd2c15a44ebb14a04e1d773b05a3b4b8e1",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRUTH_2026-12-04/Storage_Report_YM_TRUTH_HMM_2026-12-04.pdf",
+          "added": "2026-12-05T08:54:52.272Z"
+        },
+        {
           "name": "Storage_Report_YM_TRUTH_YML_2026-12-04.pdf",
           "path": "archive/YM_TRUTH_2026-12-04/Storage_Report_YM_TRUTH_YML_2026-12-04.pdf",
           "size": 66596,
@@ -7853,7 +7861,7 @@
           "added": "2026-12-05T08:45:17.584Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 4
     },
     {
       "name": "YM_WARMTH_2026-10-14",
@@ -9145,7 +9153,23 @@
           "added": "2026-12-05T08:21:13.032Z"
         }
       ],
-      "filesCount": 12
+      "filesCount": 12,
+      "versions": [
+        {
+          "n": 2,
+          "files": [
+            {
+              "name": "YM_WITNESS_YML_2026-12-03.xls",
+              "path": "archive/YM_WITNESS_2026-12-03/_versions/v2/YM_WITNESS_YML_2026-12-03.xls",
+              "size": 841728,
+              "sha": "d393165f75bdf4d4443278a784786810f4ccac95",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WITNESS_2026-12-03/_versions/v2/YM_WITNESS_YML_2026-12-03.xls"
+            }
+          ],
+          "t": "2026-12-05T08:59:26.803Z",
+          "u": "motea"
+        }
+      ]
     },
     {
       "name": "YM_WONDROUS_2026-10-16",
