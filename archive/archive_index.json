@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T06:53:08.469Z",
+  "lastUpdated": "2026-12-05T06:54:28.442Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -634,6 +634,22 @@
           "added": "2026-12-05T06:48:23.397Z"
         },
         {
+          "name": "DISCH_279.xls",
+          "path": "archive/APL_SAIPAN_2026-12-03/DISCH_279.xls",
+          "size": 146944,
+          "sha": "de48e36b21c81676c460be3e042bed2de4b7b67c",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/APL_SAIPAN_2026-12-03/DISCH_279.xls",
+          "added": "2026-12-05T06:52:45.138Z"
+        },
+        {
+          "name": "LOAD_88.xls",
+          "path": "archive/APL_SAIPAN_2026-12-03/LOAD_88.xls",
+          "size": 90112,
+          "sha": "b1e2683409e280b028c22fdfabb7f0efaf28df3d",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/APL_SAIPAN_2026-12-03/LOAD_88.xls",
+          "added": "2026-12-05T06:53:27.467Z"
+        },
+        {
           "name": "Storage_Report_APL_SAIPAN_CMA_2026-12-03.pdf",
           "path": "archive/APL_SAIPAN_2026-12-03/Storage_Report_APL_SAIPAN_CMA_2026-12-03.pdf",
           "size": 58929,
@@ -642,7 +658,7 @@
           "added": "2026-12-05T06:49:35.082Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 5
     },
     {
       "name": "AS_SARA_2026-10-05",
