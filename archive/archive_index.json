@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T07:19:32.248Z",
+  "lastUpdated": "2026-12-05T07:20:53.059Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -3793,6 +3793,14 @@
       ],
       "files": [
         {
+          "name": "DISCH_447.xls",
+          "path": "archive/JONA_SOPHIE_2026-12-04/DISCH_447.xls",
+          "size": 198656,
+          "sha": "1cb2ebd0b929dc6229636aebd24c3b7cfd5b3404",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-04/DISCH_447.xls",
+          "added": "2026-12-05T07:20:25.561Z"
+        },
+        {
           "name": "JONA_SOPHIE_HLC_2026-12-04.xls",
           "path": "archive/JONA_SOPHIE_2026-12-04/JONA_SOPHIE_HLC_2026-12-04.xls",
           "size": 74240,
@@ -3807,9 +3815,17 @@
           "sha": "e5d6c6e5bbce7350c579df5af581586993f229f0",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-04/JONA_SOPHIE_ZIM_2026-12-04.xls",
           "added": "2026-12-05T07:18:25.138Z"
+        },
+        {
+          "name": "Storage_Report_JONA_SOPHIE_ZIM_2026-12-04.pdf",
+          "path": "archive/JONA_SOPHIE_2026-12-04/Storage_Report_JONA_SOPHIE_ZIM_2026-12-04.pdf",
+          "size": 32292,
+          "sha": "6b1646e0eab05fcdf928be77fd123d76f2fdd17f",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-04/Storage_Report_JONA_SOPHIE_ZIM_2026-12-04.pdf",
+          "added": "2026-12-05T07:19:24.836Z"
         }
       ],
-      "filesCount": 2
+      "filesCount": 4
     },
     {
       "name": "LI_DA_XING_2026-11-15",
