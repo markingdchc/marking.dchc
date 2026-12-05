@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T08:45:32.556Z",
+  "lastUpdated": "2026-12-05T08:52:02.052Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -7828,6 +7828,14 @@
       ],
       "files": [
         {
+          "name": "Storage_Report_YM_TRUTH_YML_2026-12-04.pdf",
+          "path": "archive/YM_TRUTH_2026-12-04/Storage_Report_YM_TRUTH_YML_2026-12-04.pdf",
+          "size": 66596,
+          "sha": "99ebdf841f738c01d2fedc8b708b44b04d727aea",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRUTH_2026-12-04/Storage_Report_YM_TRUTH_YML_2026-12-04.pdf",
+          "added": "2026-12-05T08:45:30.328Z"
+        },
+        {
           "name": "YM_TRUTH_YML_2026-12-04.xls",
           "path": "archive/YM_TRUTH_2026-12-04/YM_TRUTH_YML_2026-12-04.xls",
           "size": 416768,
@@ -7836,7 +7844,7 @@
           "added": "2026-12-05T08:45:17.584Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 2
     },
     {
       "name": "YM_WARMTH_2026-10-14",
@@ -9027,7 +9035,8 @@
         "MLN",
         "HMM",
         "ALP",
-        "YML"
+        "YML",
+        "ONE"
       ],
       "files": [
         {
@@ -9103,6 +9112,14 @@
           "added": "2026-12-05T07:29:11.098Z"
         },
         {
+          "name": "YM_WITNESS_ONE_2026-12-03.xls",
+          "path": "archive/YM_WITNESS_2026-12-03/YM_WITNESS_ONE_2026-12-03.xls",
+          "size": 1341952,
+          "sha": "7715fab653b6f44f2cc4bd167578dc2c05cf089b",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WITNESS_2026-12-03/YM_WITNESS_ONE_2026-12-03.xls",
+          "added": "2026-12-05T08:51:57.676Z"
+        },
+        {
           "name": "YM_WITNESS_YML_2026-12-03.xls",
           "path": "archive/YM_WITNESS_2026-12-03/YM_WITNESS_YML_2026-12-03.xls",
           "size": 841728,
@@ -9111,7 +9128,7 @@
           "added": "2026-12-05T08:21:13.032Z"
         }
       ],
-      "filesCount": 10
+      "filesCount": 11
     },
     {
       "name": "YM_WONDROUS_2026-10-16",
