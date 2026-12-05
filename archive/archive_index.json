@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T07:43:33.209Z",
+  "lastUpdated": "2026-12-05T07:48:53.388Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -9006,9 +9006,18 @@
       "path": "archive/YM_WITNESS_2026-12-03",
       "lines": [
         "MSC",
-        "MLN"
+        "MLN",
+        "HMM"
       ],
       "files": [
+        {
+          "name": "Storage_Report_YM_WITNESS_MLN_2026-12-03.pdf",
+          "path": "archive/YM_WITNESS_2026-12-03/Storage_Report_YM_WITNESS_MLN_2026-12-03.pdf",
+          "size": 27846,
+          "sha": "f2b31f4ce35f7cb7282b95e162532dcb98bd9992",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WITNESS_2026-12-03/Storage_Report_YM_WITNESS_MLN_2026-12-03.pdf",
+          "added": "2026-12-05T07:43:31.255Z"
+        },
         {
           "name": "Storage_Report_YM_WITNESS_MSC_2026-12-03.pdf",
           "path": "archive/YM_WITNESS_2026-12-03/Storage_Report_YM_WITNESS_MSC_2026-12-03.pdf",
@@ -9016,6 +9025,14 @@
           "sha": "0031172dc87dc9e8339039103437fe75e9aa7c72",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WITNESS_2026-12-03/Storage_Report_YM_WITNESS_MSC_2026-12-03.pdf",
           "added": "2026-12-05T07:30:03.601Z"
+        },
+        {
+          "name": "YM_WITNESS_HMM_2026-12-03.xls",
+          "path": "archive/YM_WITNESS_2026-12-03/YM_WITNESS_HMM_2026-12-03.xls",
+          "size": 54272,
+          "sha": "2738865c262f65b7ab8c680fc4bb0b590e26fbaf",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WITNESS_2026-12-03/YM_WITNESS_HMM_2026-12-03.xls",
+          "added": "2026-12-05T07:48:13.274Z"
         },
         {
           "name": "YM_WITNESS_MLN_2026-12-03.xls",
@@ -9034,7 +9051,7 @@
           "added": "2026-12-05T07:29:11.098Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 5
     },
     {
       "name": "YM_WONDROUS_2026-10-16",
