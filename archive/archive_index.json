@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T07:20:53.059Z",
+  "lastUpdated": "2026-12-05T07:30:13.167Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -3801,6 +3801,14 @@
           "added": "2026-12-05T07:20:25.561Z"
         },
         {
+          "name": "JONA_SOPHIE.pdf",
+          "path": "archive/JONA_SOPHIE_2026-12-04/JONA_SOPHIE.pdf",
+          "size": 271057,
+          "sha": "b619c57a9d404475399dcaa33e88945d953986c4",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-04/JONA_SOPHIE.pdf",
+          "added": "2026-12-05T07:20:39.864Z"
+        },
+        {
           "name": "JONA_SOPHIE_HLC_2026-12-04.xls",
           "path": "archive/JONA_SOPHIE_2026-12-04/JONA_SOPHIE_HLC_2026-12-04.xls",
           "size": 74240,
@@ -3817,6 +3825,14 @@
           "added": "2026-12-05T07:18:25.138Z"
         },
         {
+          "name": "LOAD_248.xls",
+          "path": "archive/JONA_SOPHIE_2026-12-04/LOAD_248.xls",
+          "size": 152064,
+          "sha": "56917db42ff329865dffd5f6f0b54ce6075c4839",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-04/LOAD_248.xls",
+          "added": "2026-12-05T07:21:27.578Z"
+        },
+        {
           "name": "Storage_Report_JONA_SOPHIE_ZIM_2026-12-04.pdf",
           "path": "archive/JONA_SOPHIE_2026-12-04/Storage_Report_JONA_SOPHIE_ZIM_2026-12-04.pdf",
           "size": 32292,
@@ -3825,7 +3841,7 @@
           "added": "2026-12-05T07:19:24.836Z"
         }
       ],
-      "filesCount": 4
+      "filesCount": 6
     },
     {
       "name": "LI_DA_XING_2026-11-15",
@@ -8984,6 +9000,24 @@
         }
       ],
       "filesCount": 10
+    },
+    {
+      "name": "YM_WITNESS_2026-12-03",
+      "path": "archive/YM_WITNESS_2026-12-03",
+      "lines": [
+        "MSC"
+      ],
+      "files": [
+        {
+          "name": "YM_WITNESS_MSC_2026-12-03.xls",
+          "path": "archive/YM_WITNESS_2026-12-03/YM_WITNESS_MSC_2026-12-03.xls",
+          "size": 197120,
+          "sha": "b06d3d4f578196edfdbb5b51f5f52c66c179aaaa",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WITNESS_2026-12-03/YM_WITNESS_MSC_2026-12-03.xls",
+          "added": "2026-12-05T07:29:11.098Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "YM_WONDROUS_2026-10-16",
