@@ -1,15 +1,23 @@
 {
   "shipName": "JONA_SOPHIE",
   "date": "2026-12-04",
-  "lastUpdate": "2026-12-05T07:09:37.814Z",
+  "lastUpdate": "2026-12-05T07:18:24.601Z",
   "lines": [
-    "HLC"
+    "HLC",
+    "ZIM"
   ],
   "documents": [],
   "history": {
     "JONA_SOPHIE_HLC_2026-12-04.xls": [
       {
         "t": "2026-12-05T07:09:38.341Z",
+        "a": "add",
+        "u": "Ahmed Dawoud"
+      }
+    ],
+    "JONA_SOPHIE_ZIM_2026-12-04.xls": [
+      {
+        "t": "2026-12-05T07:18:25.138Z",
         "a": "add",
         "u": "Ahmed Dawoud"
       }
