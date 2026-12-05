@@ -1,0 +1,18 @@
+{
+  "shipName": "YM_TRUTH",
+  "date": "2026-12-04",
+  "lastUpdate": "2026-12-05T08:45:17.173Z",
+  "lines": [
+    "YML"
+  ],
+  "documents": [],
+  "history": {
+    "YM_TRUTH_YML_2026-12-04.xls": [
+      {
+        "t": "2026-12-05T08:45:17.584Z",
+        "a": "add",
+        "u": "Aya Ali"
+      }
+    ]
+  }
+}
