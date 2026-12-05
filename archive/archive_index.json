@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T06:49:41.701Z",
+  "lastUpdated": "2026-12-05T06:52:45.069Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -618,6 +618,14 @@
       ],
       "files": [
         {
+          "name": "APL_SAIPAN.pdf",
+          "path": "archive/APL_SAIPAN_2026-12-03/APL_SAIPAN.pdf",
+          "size": 254686,
+          "sha": "02cf10b666d34a4b3496f17fb52b3561b1674587",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/APL_SAIPAN_2026-12-03/APL_SAIPAN.pdf",
+          "added": "2026-12-05T06:52:30.439Z"
+        },
+        {
           "name": "APL_SAIPAN_CMA_2026-12-03.xls",
           "path": "archive/APL_SAIPAN_2026-12-03/APL_SAIPAN_CMA_2026-12-03.xls",
           "size": 206848,
@@ -634,7 +642,7 @@
           "added": "2026-12-05T06:49:35.082Z"
         }
       ],
-      "filesCount": 2
+      "filesCount": 3
     },
     {
       "name": "AS_SARA_2026-10-05",
