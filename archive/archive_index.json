@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T08:21:34.559Z",
+  "lastUpdated": "2026-12-05T08:23:00.399Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -9045,6 +9045,14 @@
           "added": "2026-12-05T07:30:03.601Z"
         },
         {
+          "name": "Storage_Report_YM_WITNESS_YML_2026-12-03.pdf",
+          "path": "archive/YM_WITNESS_2026-12-03/Storage_Report_YM_WITNESS_YML_2026-12-03.pdf",
+          "size": 182182,
+          "sha": "d5b1b39530217f334775d2d6790d60d2c4c602f4",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WITNESS_2026-12-03/Storage_Report_YM_WITNESS_YML_2026-12-03.pdf",
+          "added": "2026-12-05T08:22:36.588Z"
+        },
+        {
           "name": "YM_WITNESS_ALP_2026-12-03.xls",
           "path": "archive/YM_WITNESS_2026-12-03/YM_WITNESS_ALP_2026-12-03.xls",
           "size": 76800,
@@ -9085,7 +9093,7 @@
           "added": "2026-12-05T08:21:13.032Z"
         }
       ],
-      "filesCount": 9
+      "filesCount": 10
     },
     {
       "name": "YM_WONDROUS_2026-10-16",
