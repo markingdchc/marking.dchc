@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T08:52:16.432Z",
+  "lastUpdated": "2026-12-05T08:54:41.181Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -7824,7 +7824,8 @@
       "name": "YM_TRUTH_2026-12-04",
       "path": "archive/YM_TRUTH_2026-12-04",
       "lines": [
-        "YML"
+        "YML",
+        "HMM"
       ],
       "files": [
         {
@@ -7836,6 +7837,14 @@
           "added": "2026-12-05T08:45:30.328Z"
         },
         {
+          "name": "YM_TRUTH_HMM_2026-12-04.xls",
+          "path": "archive/YM_TRUTH_2026-12-04/YM_TRUTH_HMM_2026-12-04.xls",
+          "size": 152064,
+          "sha": "20178eb9ab0eb97f6e5cf56a4b3ab34f41e850d3",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRUTH_2026-12-04/YM_TRUTH_HMM_2026-12-04.xls",
+          "added": "2026-12-05T08:54:37.712Z"
+        },
+        {
           "name": "YM_TRUTH_YML_2026-12-04.xls",
           "path": "archive/YM_TRUTH_2026-12-04/YM_TRUTH_YML_2026-12-04.xls",
           "size": 416768,
@@ -7844,7 +7853,7 @@
           "added": "2026-12-05T08:45:17.584Z"
         }
       ],
-      "filesCount": 2
+      "filesCount": 3
     },
     {
       "name": "YM_WARMTH_2026-10-14",
@@ -9072,6 +9081,14 @@
           "added": "2026-12-05T07:30:03.601Z"
         },
         {
+          "name": "Storage_Report_YM_WITNESS_ONE_2026-12-03.pdf",
+          "path": "archive/YM_WITNESS_2026-12-03/Storage_Report_YM_WITNESS_ONE_2026-12-03.pdf",
+          "size": 141788,
+          "sha": "d1996a1153202396a56cba8e63e0276ee97c6d26",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WITNESS_2026-12-03/Storage_Report_YM_WITNESS_ONE_2026-12-03.pdf",
+          "added": "2026-12-05T08:52:14.158Z"
+        },
+        {
           "name": "Storage_Report_YM_WITNESS_YML_2026-12-03.pdf",
           "path": "archive/YM_WITNESS_2026-12-03/Storage_Report_YM_WITNESS_YML_2026-12-03.pdf",
           "size": 182182,
@@ -9128,7 +9145,7 @@
           "added": "2026-12-05T08:21:13.032Z"
         }
       ],
-      "filesCount": 11
+      "filesCount": 12
     },
     {
       "name": "YM_WONDROUS_2026-10-16",
