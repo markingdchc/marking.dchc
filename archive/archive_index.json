@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T12:10:28.680Z",
+  "lastUpdated": "2026-12-05T06:48:59.344Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -609,6 +609,24 @@
         }
       ],
       "filesCount": 6
+    },
+    {
+      "name": "APL_SAIPAN_2026-12-03",
+      "path": "archive/APL_SAIPAN_2026-12-03",
+      "lines": [
+        "CMA"
+      ],
+      "files": [
+        {
+          "name": "APL_SAIPAN_CMA_2026-12-03.xls",
+          "path": "archive/APL_SAIPAN_2026-12-03/APL_SAIPAN_CMA_2026-12-03.xls",
+          "size": 206848,
+          "sha": "5a5f4f761a78e8628d3953a29e23a2ad7b3a4f0b",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/APL_SAIPAN_2026-12-03/APL_SAIPAN_CMA_2026-12-03.xls",
+          "added": "2026-12-05T06:48:23.397Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "AS_SARA_2026-10-05",
@@ -4389,6 +4407,13 @@
               "size": 1697792,
               "sha": "5a1afc1695d93a723eba897ae6a82070ebc66dac",
               "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_BRUNELLA_2026-11-26/_versions/v2/MSC_BRUNELLA_MSC_2026-11-26.xls"
+            },
+            {
+              "name": "Storage_Report_MSC_BRUNELLA_MSC_2026-11-26.pdf",
+              "path": "archive/MSC_BRUNELLA_2026-11-26/_versions/v2/Storage_Report_MSC_BRUNELLA_MSC_2026-11-26.pdf",
+              "size": 32430,
+              "sha": "0e2d8fbcd545db64434a9ce4619a510ca70ecd45",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_BRUNELLA_2026-11-26/_versions/v2/Storage_Report_MSC_BRUNELLA_MSC_2026-11-26.pdf"
             }
           ],
           "t": "2026-12-03T12:10:16.180Z",
