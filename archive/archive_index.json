@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T06:53:26.049Z",
+  "lastUpdated": "2026-12-06T07:25:43.832Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -5501,6 +5501,24 @@
         }
       ],
       "filesCount": 6
+    },
+    {
+      "name": "MSC_TEXAS_2026-12-05",
+      "path": "archive/MSC_TEXAS_2026-12-05",
+      "lines": [
+        "MSC"
+      ],
+      "files": [
+        {
+          "name": "MSC_TEXAS_MSC_2026-12-05.xls",
+          "path": "archive/MSC_TEXAS_2026-12-05/MSC_TEXAS_MSC_2026-12-05.xls",
+          "size": 1417216,
+          "sha": "8ea7bf6bee672a720033f6315690b59513f8c4ea",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_TEXAS_2026-12-05/MSC_TEXAS_MSC_2026-12-05.xls",
+          "added": "2026-12-06T07:25:40.023Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "MSC_VIRGINIA_2026-10-06",
