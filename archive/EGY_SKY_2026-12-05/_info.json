@@ -1,0 +1,18 @@
+{
+  "shipName": "EGY_SKY",
+  "date": "2026-12-05",
+  "lastUpdate": "2026-12-06T06:39:43.014Z",
+  "lines": [
+    "HMM"
+  ],
+  "documents": [],
+  "history": {
+    "EGY_SKY_HMM_2026-12-05.xls": [
+      {
+        "t": "2026-12-06T06:39:43.460Z",
+        "a": "add",
+        "u": "Ahmed Dawoud"
+      }
+    ]
+  }
+}
