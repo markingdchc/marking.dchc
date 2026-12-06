@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T11:26:19.059Z",
+  "lastUpdated": "2026-12-06T06:43:38.719Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -2313,6 +2313,33 @@
         }
       ],
       "filesCount": 7
+    },
+    {
+      "name": "EGY_SKY_2026-12-05",
+      "path": "archive/EGY_SKY_2026-12-05",
+      "lines": [
+        "HMM",
+        "ONE"
+      ],
+      "files": [
+        {
+          "name": "EGY_SKY_HMM_2026-12-05.xls",
+          "path": "archive/EGY_SKY_2026-12-05/EGY_SKY_HMM_2026-12-05.xls",
+          "size": 53248,
+          "sha": "c56124ea394b61786fc57e336cfcfa2261cc32b9",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_SKY_2026-12-05/EGY_SKY_HMM_2026-12-05.xls",
+          "added": "2026-12-06T06:39:43.460Z"
+        },
+        {
+          "name": "EGY_SKY_ONE_2026-12-05.xls",
+          "path": "archive/EGY_SKY_2026-12-05/EGY_SKY_ONE_2026-12-05.xls",
+          "size": 294912,
+          "sha": "08e83b07e71f1ec02677cc4f346b6f380aa6c53e",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_SKY_2026-12-05/EGY_SKY_ONE_2026-12-05.xls",
+          "added": "2026-12-06T06:43:22.663Z"
+        }
+      ],
+      "filesCount": 2
     },
     {
       "name": "ELBELLA_2026-10-04",
