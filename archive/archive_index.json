@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T10:36:52.838Z",
+  "lastUpdated": "2026-12-06T10:47:15.948Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -1925,7 +1925,8 @@
       "name": "EGY_FUTURE_2026-12-05",
       "path": "archive/EGY_FUTURE_2026-12-05",
       "lines": [
-        "ONE"
+        "ONE",
+        "YML"
       ],
       "files": [
         {
@@ -1935,9 +1936,25 @@
           "sha": "e8dd6452b2076c3dc3f2559ffa8d88a9f5a7a117",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_FUTURE_2026-12-05/EGY_FUTURE_ONE_2026-12-05.xls",
           "added": "2026-12-06T10:36:36.479Z"
+        },
+        {
+          "name": "EGY_FUTURE_YML_2026-12-05.xls",
+          "path": "archive/EGY_FUTURE_2026-12-05/EGY_FUTURE_YML_2026-12-05.xls",
+          "size": 320512,
+          "sha": "7fd6fd57b8029e5711148895a2bdcad4c1ad5db0",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_FUTURE_2026-12-05/EGY_FUTURE_YML_2026-12-05.xls",
+          "added": "2026-12-06T10:47:12.421Z"
+        },
+        {
+          "name": "Storage_Report_EGY_FUTURE_ONE_2026-12-05.pdf",
+          "path": "archive/EGY_FUTURE_2026-12-05/Storage_Report_EGY_FUTURE_ONE_2026-12-05.pdf",
+          "size": 24997,
+          "sha": "ca8d4ebaba97bd35e05450128987b46a60f15876",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_FUTURE_2026-12-05/Storage_Report_EGY_FUTURE_ONE_2026-12-05.pdf",
+          "added": "2026-12-06T10:36:50.633Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 3
     },
     {
       "name": "EGY_SKY_2026-10-13",
