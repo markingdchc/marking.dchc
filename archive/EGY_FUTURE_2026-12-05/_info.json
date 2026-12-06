@@ -1,11 +1,12 @@
 {
   "shipName": "EGY_FUTURE",
   "date": "2026-12-05",
-  "lastUpdate": "2026-12-06T10:52:22.835Z",
+  "lastUpdate": "2026-12-06T10:53:20.893Z",
   "lines": [
     "ONE",
     "YML",
-    "HMM"
+    "HMM",
+    "HLC"
   ],
   "documents": [],
   "history": {
@@ -40,6 +41,13 @@
     "EGY_FUTURE_HMM_2026-12-05.xls": [
       {
         "t": "2026-12-06T10:52:23.422Z",
+        "a": "add",
+        "u": "motea"
+      }
+    ],
+    "EGY_FUTURE_HLC_2026-12-05.xls": [
+      {
+        "t": "2026-12-06T10:53:21.582Z",
         "a": "add",
         "u": "motea"
       }
