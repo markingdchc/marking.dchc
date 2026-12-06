@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T07:26:00.719Z",
+  "lastUpdated": "2026-12-06T07:37:55.220Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -2324,6 +2324,14 @@
       ],
       "files": [
         {
+          "name": "EGY_SKY.pdf",
+          "path": "archive/EGY_SKY_2026-12-05/EGY_SKY.pdf",
+          "size": 281544,
+          "sha": "df067eb24facdfef15142dfb08f1df35273cfd3f",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_SKY_2026-12-05/EGY_SKY.pdf",
+          "added": "2026-12-06T07:37:49.360Z"
+        },
+        {
           "name": "EGY_SKY_HMM_2026-12-05.xls",
           "path": "archive/EGY_SKY_2026-12-05/EGY_SKY_HMM_2026-12-05.xls",
           "size": 53248,
@@ -2356,7 +2364,7 @@
           "added": "2026-12-06T06:44:25.103Z"
         }
       ],
-      "filesCount": 4
+      "filesCount": 5
     },
     {
       "name": "ELBELLA_2026-10-04",
@@ -5516,9 +5524,17 @@
           "sha": "8ea7bf6bee672a720033f6315690b59513f8c4ea",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_TEXAS_2026-12-05/MSC_TEXAS_MSC_2026-12-05.xls",
           "added": "2026-12-06T07:25:40.023Z"
+        },
+        {
+          "name": "Storage_Report_MSC_TEXAS_MSC_2026-12-05.pdf",
+          "path": "archive/MSC_TEXAS_2026-12-05/Storage_Report_MSC_TEXAS_MSC_2026-12-05.pdf",
+          "size": 233213,
+          "sha": "6c58c270418a5106ff2c351db202d7f999dc76a3",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_TEXAS_2026-12-05/Storage_Report_MSC_TEXAS_MSC_2026-12-05.pdf",
+          "added": "2026-12-06T07:25:56.506Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 2
     },
     {
       "name": "MSC_VIRGINIA_2026-10-06",
