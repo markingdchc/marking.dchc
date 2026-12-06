@@ -1,9 +1,10 @@
 {
   "shipName": "EGY_FUTURE",
   "date": "2026-12-05",
-  "lastUpdate": "2026-12-06T10:36:36.005Z",
+  "lastUpdate": "2026-12-06T10:47:11.973Z",
   "lines": [
-    "ONE"
+    "ONE",
+    "YML"
   ],
   "documents": [],
   "history": {
@@ -17,6 +18,13 @@
     "Storage_Report_EGY_FUTURE_ONE_2026-12-05.pdf": [
       {
         "t": "2026-12-06T10:36:50.633Z",
+        "a": "add",
+        "u": "motea"
+      }
+    ],
+    "EGY_FUTURE_YML_2026-12-05.xls": [
+      {
+        "t": "2026-12-06T10:47:12.421Z",
         "a": "add",
         "u": "motea"
       }
