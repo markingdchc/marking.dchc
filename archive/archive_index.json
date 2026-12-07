@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T08:44:02.089Z",
+  "lastUpdated": "2026-12-07T09:11:43.344Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -9837,6 +9837,14 @@
       ],
       "files": [
         {
+          "name": "LOAD_14.xls",
+          "path": "archive/ZAGOR_2026-12-07/LOAD_14.xls",
+          "size": 56320,
+          "sha": "0ca132c85bfdd1c0c347c44cf6460dd2a1b5c41f",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZAGOR_2026-12-07/LOAD_14.xls",
+          "added": "2026-12-07T09:11:38.214Z"
+        },
+        {
           "name": "ZAGOR_GCS_2026-12-07.xls",
           "path": "archive/ZAGOR_2026-12-07/ZAGOR_GCS_2026-12-07.xls",
           "size": 64000,
@@ -9845,11 +9853,18 @@
           "added": "2026-12-07T07:59:47.808Z"
         }
       ],
-      "filesCount": 1,
+      "filesCount": 2,
       "versions": [
         {
           "n": 2,
           "files": [
+            {
+              "name": "Storage_Report_ZAGOR_GCS_2026-12-07.pdf",
+              "path": "archive/ZAGOR_2026-12-07/_versions/v2/Storage_Report_ZAGOR_GCS_2026-12-07.pdf",
+              "size": 28460,
+              "sha": "0a3e16e2d5ad191a95d6dbdd228d089d41eb5ae5",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZAGOR_2026-12-07/_versions/v2/Storage_Report_ZAGOR_GCS_2026-12-07.pdf"
+            },
             {
               "name": "ZAGOR_GCS_2026-12-07.xls",
               "path": "archive/ZAGOR_2026-12-07/_versions/v2/ZAGOR_GCS_2026-12-07.xls",
