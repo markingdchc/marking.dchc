@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T07:59:56.396Z",
+  "lastUpdated": "2026-12-07T08:33:42.719Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -6569,6 +6569,24 @@
         }
       ],
       "filesCount": 12
+    },
+    {
+      "name": "PAN_GG_2026-12-06",
+      "path": "archive/PAN_GG_2026-12-06",
+      "lines": [
+        "MSK"
+      ],
+      "files": [
+        {
+          "name": "PAN_GG_MSK_2026-12-06.xls",
+          "path": "archive/PAN_GG_2026-12-06/PAN_GG_MSK_2026-12-06.xls",
+          "size": 212480,
+          "sha": "a840c0309909de8d40a301274bb9d45c038b4c2b",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/PAN_GG_2026-12-06/PAN_GG_MSK_2026-12-06.xls",
+          "added": "2026-12-07T08:33:37.405Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "REMAH_2026-10-14",
