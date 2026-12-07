@@ -1,11 +1,12 @@
 {
   "shipName": "PAN_GG",
   "date": "2026-12-06",
-  "lastUpdate": "2026-12-07T08:35:20.024Z",
+  "lastUpdate": "2026-12-07T08:36:25.577Z",
   "lines": [
     "MSK",
     "ONE",
-    "OWV"
+    "OWV",
+    "YML"
   ],
   "documents": [],
   "history": {
@@ -40,6 +41,13 @@
     "Storage_Report_PAN_GG_OWV_2026-12-06.pdf": [
       {
         "t": "2026-12-07T08:35:42.701Z",
+        "a": "add",
+        "u": "Hazem Eid"
+      }
+    ],
+    "PAN_GG_YML_2026-12-06.xls": [
+      {
+        "t": "2026-12-07T08:36:29.629Z",
         "a": "add",
         "u": "Hazem Eid"
       }
