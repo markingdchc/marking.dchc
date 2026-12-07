@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T08:35:51.366Z",
+  "lastUpdated": "2026-12-07T08:36:41.748Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -6575,7 +6575,9 @@
       "path": "archive/PAN_GG_2026-12-06",
       "lines": [
         "MSK",
-        "ONE"
+        "ONE",
+        "OWV",
+        "YML"
       ],
       "files": [
         {
@@ -6595,15 +6597,39 @@
           "added": "2026-12-07T08:34:48.783Z"
         },
         {
+          "name": "PAN_GG_OWV_2026-12-06.xls",
+          "path": "archive/PAN_GG_2026-12-06/PAN_GG_OWV_2026-12-06.xls",
+          "size": 55808,
+          "sha": "e83138aa12b7c8129baa19ea3b35950b18bb3600",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/PAN_GG_2026-12-06/PAN_GG_OWV_2026-12-06.xls",
+          "added": "2026-12-07T08:35:20.566Z"
+        },
+        {
+          "name": "PAN_GG_YML_2026-12-06.xls",
+          "path": "archive/PAN_GG_2026-12-06/PAN_GG_YML_2026-12-06.xls",
+          "size": 165376,
+          "sha": "f421b82ff8126de0a12c4a02c49db4b4a4870d0d",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/PAN_GG_2026-12-06/PAN_GG_YML_2026-12-06.xls",
+          "added": "2026-12-07T08:36:29.629Z"
+        },
+        {
           "name": "Storage_Report_PAN_GG_MSK_2026-12-06.pdf",
           "path": "archive/PAN_GG_2026-12-06/Storage_Report_PAN_GG_MSK_2026-12-06.pdf",
           "size": 58711,
           "sha": "7b34f176a4ccfd33e3443bdc6ac3f3c4c7ad4651",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/PAN_GG_2026-12-06/Storage_Report_PAN_GG_MSK_2026-12-06.pdf",
           "added": "2026-12-07T08:34:02.305Z"
+        },
+        {
+          "name": "Storage_Report_PAN_GG_OWV_2026-12-06.pdf",
+          "path": "archive/PAN_GG_2026-12-06/Storage_Report_PAN_GG_OWV_2026-12-06.pdf",
+          "size": 26220,
+          "sha": "5f15fd3dd41e3698d5b1a0c8e120671f1a6fc5fe",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/PAN_GG_2026-12-06/Storage_Report_PAN_GG_OWV_2026-12-06.pdf",
+          "added": "2026-12-07T08:35:42.701Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 6
     },
     {
       "name": "REMAH_2026-10-14",
