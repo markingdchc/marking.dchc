@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T06:35:46.968Z",
+  "lastUpdated": "2026-12-07T06:36:58.793Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -3183,15 +3183,31 @@
       ],
       "files": [
         {
+          "name": "DISCH_30.xls",
+          "path": "archive/HALO_2026-12-06/DISCH_30.xls",
+          "size": 60416,
+          "sha": "d411e4d25665d736e87281afe5287d65bcf8f0aa",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/HALO_2026-12-06/DISCH_30.xls",
+          "added": "2026-12-07T06:36:48.508Z"
+        },
+        {
           "name": "HALO_TCS_2026-12-06.xls",
           "path": "archive/HALO_2026-12-06/HALO_TCS_2026-12-06.xls",
           "size": 101376,
           "sha": "63b57775901443d795e5ab37db22b290de1f5f52",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/HALO_2026-12-06/HALO_TCS_2026-12-06.xls",
           "added": "2026-12-07T06:35:23.859Z"
+        },
+        {
+          "name": "Storage_Report_HALO_TCS_2026-12-06.pdf",
+          "path": "archive/HALO_2026-12-06/Storage_Report_HALO_TCS_2026-12-06.pdf",
+          "size": 33727,
+          "sha": "7828119310e52192f0aa27110eb0efae412244a0",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/HALO_2026-12-06/Storage_Report_HALO_TCS_2026-12-06.pdf",
+          "added": "2026-12-07T06:35:44.789Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 3
     },
     {
       "name": "INCHON_TRADER_2026-11-15",
