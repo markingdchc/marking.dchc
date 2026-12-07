@@ -1,9 +1,10 @@
 {
   "shipName": "MAERSK_IZMIR",
   "date": "2026-12-06",
-  "lastUpdate": "2026-12-07T07:31:28.899Z",
+  "lastUpdate": "2026-12-07T07:33:11.426Z",
   "lines": [
-    "MSK"
+    "MSK",
+    "ONE"
   ],
   "documents": [],
   "history": {
@@ -17,6 +18,13 @@
     "Storage_Report_MAERSK_IZMIR_MSK_2026-12-06.pdf": [
       {
         "t": "2026-12-07T07:32:32.240Z",
+        "a": "add",
+        "u": "Hazem Eid"
+      }
+    ],
+    "MAERSK_IZMIR_ONE_2026-12-06.xls": [
+      {
+        "t": "2026-12-07T07:33:12.005Z",
         "a": "add",
         "u": "Hazem Eid"
       }
