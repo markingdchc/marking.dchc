@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T10:56:02.467Z",
+  "lastUpdated": "2026-12-07T06:35:27.643Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -1940,6 +1940,14 @@
           "added": "2026-12-06T10:55:08.393Z"
         },
         {
+          "name": "EGY_FUTURE.pdf",
+          "path": "archive/EGY_FUTURE_2026-12-05/EGY_FUTURE.pdf",
+          "size": 1401102,
+          "sha": "b7f805bf51d191a27f8c04ef3a011eb46c0d7763",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_FUTURE_2026-12-05/EGY_FUTURE.pdf",
+          "added": "2026-12-06T10:55:31.654Z"
+        },
+        {
           "name": "EGY_FUTURE_HLC_2026-12-05.xls",
           "path": "archive/EGY_FUTURE_2026-12-05/EGY_FUTURE_HLC_2026-12-05.xls",
           "size": 63488,
@@ -1972,6 +1980,14 @@
           "added": "2026-12-06T10:47:12.421Z"
         },
         {
+          "name": "LOAD_342.xls",
+          "path": "archive/EGY_FUTURE_2026-12-05/LOAD_342.xls",
+          "size": 188928,
+          "sha": "0da9cd0f9e6adf25ce7eb92f483786921dea3866",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_FUTURE_2026-12-05/LOAD_342.xls",
+          "added": "2026-12-06T10:55:57.879Z"
+        },
+        {
           "name": "Storage_Report_EGY_FUTURE_ONE_2026-12-05.pdf",
           "path": "archive/EGY_FUTURE_2026-12-05/Storage_Report_EGY_FUTURE_ONE_2026-12-05.pdf",
           "size": 24997,
@@ -1988,7 +2004,7 @@
           "added": "2026-12-06T10:47:25.607Z"
         }
       ],
-      "filesCount": 7
+      "filesCount": 9
     },
     {
       "name": "EGY_SKY_2026-10-13",
@@ -3158,6 +3174,24 @@
         }
       ],
       "filesCount": 6
+    },
+    {
+      "name": "HALO_2026-12-06",
+      "path": "archive/HALO_2026-12-06",
+      "lines": [
+        "TCS"
+      ],
+      "files": [
+        {
+          "name": "HALO_TCS_2026-12-06.xls",
+          "path": "archive/HALO_2026-12-06/HALO_TCS_2026-12-06.xls",
+          "size": 101376,
+          "sha": "63b57775901443d795e5ab37db22b290de1f5f52",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/HALO_2026-12-06/HALO_TCS_2026-12-06.xls",
+          "added": "2026-12-07T06:35:23.859Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "INCHON_TRADER_2026-11-15",
