@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T06:37:08.157Z",
+  "lastUpdated": "2026-12-07T07:24:11.881Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -3191,12 +3191,36 @@
           "added": "2026-12-07T06:36:48.508Z"
         },
         {
+          "name": "HALO.pdf",
+          "path": "archive/HALO_2026-12-06/HALO.pdf",
+          "size": 254255,
+          "sha": "a069476ee4d8864784142f9ae7c3d1541e26cbd1",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/HALO_2026-12-06/HALO.pdf",
+          "added": "2026-12-07T06:36:55.698Z"
+        },
+        {
+          "name": "HALO_TCS.pdf",
+          "path": "archive/HALO_2026-12-06/HALO_TCS.pdf",
+          "size": 169452,
+          "sha": "c011f449eb3c31238b8928899a3c8f06540a078d",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/HALO_2026-12-06/HALO_TCS.pdf",
+          "added": "2026-12-07T07:24:04.693Z"
+        },
+        {
           "name": "HALO_TCS_2026-12-06.xls",
           "path": "archive/HALO_2026-12-06/HALO_TCS_2026-12-06.xls",
           "size": 101376,
           "sha": "63b57775901443d795e5ab37db22b290de1f5f52",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/HALO_2026-12-06/HALO_TCS_2026-12-06.xls",
           "added": "2026-12-07T06:35:23.859Z"
+        },
+        {
+          "name": "LOAD_30.xls",
+          "path": "archive/HALO_2026-12-06/LOAD_30.xls",
+          "size": 62976,
+          "sha": "3e84f2779dc2464e1d051c1e61d5fe3aaaa9c273",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/HALO_2026-12-06/LOAD_30.xls",
+          "added": "2026-12-07T06:37:06.116Z"
         },
         {
           "name": "Storage_Report_HALO_TCS_2026-12-06.pdf",
@@ -3207,7 +3231,7 @@
           "added": "2026-12-07T06:35:44.789Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 6
     },
     {
       "name": "INCHON_TRADER_2026-11-15",
