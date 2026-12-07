@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T07:24:31.783Z",
+  "lastUpdated": "2026-12-07T07:31:34.444Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -4164,6 +4164,24 @@
         }
       ],
       "filesCount": 8
+    },
+    {
+      "name": "MAERSK_IZMIR_2026-12-06",
+      "path": "archive/MAERSK_IZMIR_2026-12-06",
+      "lines": [
+        "MSK"
+      ],
+      "files": [
+        {
+          "name": "MAERSK_IZMIR_MSK_2026-12-06.xls",
+          "path": "archive/MAERSK_IZMIR_2026-12-06/MAERSK_IZMIR_MSK_2026-12-06.xls",
+          "size": 112640,
+          "sha": "3480a121867f01744777517fbb63659d946a7aa1",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MAERSK_IZMIR_2026-12-06/MAERSK_IZMIR_MSK_2026-12-06.xls",
+          "added": "2026-12-07T07:31:29.361Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "MARLA_TIGER_2026-10-27",
