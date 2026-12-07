@@ -1,0 +1,18 @@
+{
+  "shipName": "ZAGOR",
+  "date": "2026-12-07",
+  "lastUpdate": "2026-12-07T07:59:47.337Z",
+  "lines": [
+    "GCS"
+  ],
+  "documents": [],
+  "history": {
+    "ZAGOR_GCS_2026-12-07.xls": [
+      {
+        "t": "2026-12-07T07:59:47.808Z",
+        "a": "add",
+        "u": "Ahmed Dawoud"
+      }
+    ]
+  }
+}
