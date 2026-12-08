@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T09:17:11.089Z",
+  "lastUpdated": "2026-12-08T10:18:33.562Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -10027,6 +10027,14 @@
       ],
       "files": [
         {
+          "name": "DISCH_1284.xls",
+          "path": "archive/ZIM_AMERICA_2026-12-08/DISCH_1284.xls",
+          "size": 456192,
+          "sha": "cdcc930de55d90249939a5893e5f03dcaf80fa63",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_AMERICA_2026-12-08/DISCH_1284.xls",
+          "added": "2026-12-08T10:18:26.189Z"
+        },
+        {
           "name": "Storage_Report_ZIM_AMERICA_MSC_2026-12-08.pdf",
           "path": "archive/ZIM_AMERICA_2026-12-08/Storage_Report_ZIM_AMERICA_MSC_2026-12-08.pdf",
           "size": 216884,
@@ -10059,7 +10067,7 @@
           "added": "2026-12-08T08:43:53.068Z"
         }
       ],
-      "filesCount": 4
+      "filesCount": 5
     },
     {
       "name": "ZIM_ASIA_2026-11-17",
