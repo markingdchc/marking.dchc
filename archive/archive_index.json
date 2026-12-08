@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T07:14:25.490Z",
+  "lastUpdated": "2026-12-08T08:43:56.527Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -5746,6 +5746,14 @@
           "added": "2026-12-08T07:13:36.298Z"
         },
         {
+          "name": "MSC_ULSAN_III.pdf",
+          "path": "archive/MSC_ULSAN_III_2026-12-07/MSC_ULSAN_III.pdf",
+          "size": 262603,
+          "sha": "67a6adbd4e98a884298f23ccd93e8f1bf4982025",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_ULSAN_III_2026-12-07/MSC_ULSAN_III.pdf",
+          "added": "2026-12-08T07:14:19.990Z"
+        },
+        {
           "name": "MSC_ULSAN_III_MSC_2026-12-07.xls",
           "path": "archive/MSC_ULSAN_III_2026-12-07/MSC_ULSAN_III_MSC_2026-12-07.xls",
           "size": 70144,
@@ -5762,7 +5770,7 @@
           "added": "2026-12-08T07:11:57.336Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 4
     },
     {
       "name": "MSC_VIRGINIA_2026-10-06",
@@ -10024,6 +10032,24 @@
         }
       ],
       "filesCount": 7
+    },
+    {
+      "name": "ZIM_AMERICA_2026-12-08",
+      "path": "archive/ZIM_AMERICA_2026-12-08",
+      "lines": [
+        "ZIM"
+      ],
+      "files": [
+        {
+          "name": "ZIM_AMERICA_ZIM_2026-12-08.xls",
+          "path": "archive/ZIM_AMERICA_2026-12-08/ZIM_AMERICA_ZIM_2026-12-08.xls",
+          "size": 735232,
+          "sha": "48a40aa179b60553bee08024bc1fec4d442e3ff9",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_AMERICA_2026-12-08/ZIM_AMERICA_ZIM_2026-12-08.xls",
+          "added": "2026-12-08T08:43:53.068Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "ZIM_ASIA_2026-11-17",
