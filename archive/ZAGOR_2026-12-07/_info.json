@@ -1,7 +1,7 @@
 {
   "shipName": "ZAGOR",
   "date": "2026-12-07",
-  "lastUpdate": "2026-12-07T08:43:41.909Z",
+  "lastUpdate": "2026-12-08T09:13:34.769Z",
   "lines": [
     "GCS"
   ],
@@ -26,6 +26,11 @@
       {
         "t": "2026-12-08T09:10:43.056Z",
         "a": "delete",
+        "u": "Ahmed Dawoud"
+      },
+      {
+        "t": "2026-12-08T09:13:35.500Z",
+        "a": "add",
         "u": "Ahmed Dawoud"
       }
     ],
