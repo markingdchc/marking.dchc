@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T08:53:41.801Z",
+  "lastUpdated": "2026-12-08T09:02:09.419Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -9909,13 +9909,6 @@
           "n": 2,
           "files": [
             {
-              "name": "Storage_Report_ZAGOR_GCS_2026-12-07.pdf",
-              "path": "archive/ZAGOR_2026-12-07/_versions/v2/Storage_Report_ZAGOR_GCS_2026-12-07.pdf",
-              "size": 28460,
-              "sha": "0a3e16e2d5ad191a95d6dbdd228d089d41eb5ae5",
-              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZAGOR_2026-12-07/_versions/v2/Storage_Report_ZAGOR_GCS_2026-12-07.pdf"
-            },
-            {
               "name": "ZAGOR_GCS_2026-12-07.xls",
               "path": "archive/ZAGOR_2026-12-07/_versions/v2/ZAGOR_GCS_2026-12-07.xls",
               "size": 64000,
@@ -10042,6 +10035,14 @@
       ],
       "files": [
         {
+          "name": "Storage_Report_ZIM_AMERICA_MSC_2026-12-08.pdf",
+          "path": "archive/ZIM_AMERICA_2026-12-08/Storage_Report_ZIM_AMERICA_MSC_2026-12-08.pdf",
+          "size": 216884,
+          "sha": "bf98d84c05f6c0d23ba6f529b3498ad5e4b1ffc3",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_AMERICA_2026-12-08/Storage_Report_ZIM_AMERICA_MSC_2026-12-08.pdf",
+          "added": "2026-12-08T08:53:39.277Z"
+        },
+        {
           "name": "Storage_Report_ZIM_AMERICA_ZIM_2026-12-08.pdf",
           "path": "archive/ZIM_AMERICA_2026-12-08/Storage_Report_ZIM_AMERICA_ZIM_2026-12-08.pdf",
           "size": 116438,
@@ -10066,7 +10067,7 @@
           "added": "2026-12-08T08:43:53.068Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 4
     },
     {
       "name": "ZIM_ASIA_2026-11-17",
