@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T09:02:35.426Z",
+  "lastUpdated": "2026-12-08T09:11:08.087Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -9879,47 +9879,15 @@
       ],
       "files": [
         {
-          "name": "LOAD_14.xls",
-          "path": "archive/ZAGOR_2026-12-07/LOAD_14.xls",
-          "size": 56320,
-          "sha": "0ca132c85bfdd1c0c347c44cf6460dd2a1b5c41f",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZAGOR_2026-12-07/LOAD_14.xls",
-          "added": "2026-12-07T09:11:38.214Z"
-        },
-        {
           "name": "ZAGOR.pdf",
           "path": "archive/ZAGOR_2026-12-07/ZAGOR.pdf",
           "size": 238402,
           "sha": "80775a19bbb48c9ff25993e1c3cf782415253056",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZAGOR_2026-12-07/ZAGOR.pdf",
           "added": "2026-12-07T09:11:44.071Z"
-        },
-        {
-          "name": "ZAGOR_GCS_2026-12-07.xls",
-          "path": "archive/ZAGOR_2026-12-07/ZAGOR_GCS_2026-12-07.xls",
-          "size": 64000,
-          "sha": "52a6d5423a9c7cff03a4fad9429e173bc3e38d9a",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZAGOR_2026-12-07/ZAGOR_GCS_2026-12-07.xls",
-          "added": "2026-12-07T07:59:47.808Z"
         }
       ],
-      "filesCount": 3,
-      "versions": [
-        {
-          "n": 2,
-          "files": [
-            {
-              "name": "ZAGOR_GCS_2026-12-07.xls",
-              "path": "archive/ZAGOR_2026-12-07/_versions/v2/ZAGOR_GCS_2026-12-07.xls",
-              "size": 64000,
-              "sha": "2967a7938412cddda72798dc0203808dd2f5d4de",
-              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZAGOR_2026-12-07/_versions/v2/ZAGOR_GCS_2026-12-07.xls"
-            }
-          ],
-          "t": "2026-12-07T08:43:42.470Z",
-          "u": "Ahmed Dawoud"
-        }
-      ]
+      "filesCount": 1
     },
     {
       "name": "ZHONG_CHENG_CHANG_LING_2026-11-02",
