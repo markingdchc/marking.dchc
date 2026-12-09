@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T10:30:51.500Z",
+  "lastUpdated": "2026-12-09T07:13:51.553Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -557,6 +557,24 @@
         }
       ],
       "filesCount": 6
+    },
+    {
+      "name": "ANITA_A_2026-12-08",
+      "path": "archive/ANITA_A_2026-12-08",
+      "lines": [
+        "WSHI"
+      ],
+      "files": [
+        {
+          "name": "ANITA_A_WSHI_2026-12-08.xls",
+          "path": "archive/ANITA_A_2026-12-08/ANITA_A_WSHI_2026-12-08.xls",
+          "size": 69120,
+          "sha": "8e338cd57e67a56215db06482467c9295c580628",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ANITA_A_2026-12-08/ANITA_A_WSHI_2026-12-08.xls",
+          "added": "2026-12-09T07:13:42.520Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "APL_SAIPAN_2026-11-04",
