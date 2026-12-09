@@ -80,6 +80,11 @@
         "t": "2026-12-07T09:11:44.071Z",
         "a": "add",
         "u": "Ahmed Dawoud"
+      },
+      {
+        "t": "2026-12-09T07:15:19.233Z",
+        "a": "delete",
+        "u": "Hazem Eid"
       }
     ],
     "Storage_Report_ZAGOR_GCS_2026-12-07.pdf": [
