@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T07:17:06.181Z",
+  "lastUpdated": "2026-12-09T07:18:19.447Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -566,12 +566,36 @@
       ],
       "files": [
         {
+          "name": "ANITA_A.pdf",
+          "path": "archive/ANITA_A_2026-12-08/ANITA_A.pdf",
+          "size": 241525,
+          "sha": "199de7c57485b1f0ed4c7869a87ecf18ffb40ff8",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ANITA_A_2026-12-08/ANITA_A.pdf",
+          "added": "2026-12-09T07:17:14.946Z"
+        },
+        {
           "name": "ANITA_A_WSHI_2026-12-08.xls",
           "path": "archive/ANITA_A_2026-12-08/ANITA_A_WSHI_2026-12-08.xls",
           "size": 69120,
           "sha": "8e338cd57e67a56215db06482467c9295c580628",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ANITA_A_2026-12-08/ANITA_A_WSHI_2026-12-08.xls",
           "added": "2026-12-09T07:13:42.520Z"
+        },
+        {
+          "name": "DISCH_50.xls",
+          "path": "archive/ANITA_A_2026-12-08/DISCH_50.xls",
+          "size": 67584,
+          "sha": "2dddcef34e25b6b22c69ec6908b0655d66928aa8",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ANITA_A_2026-12-08/DISCH_50.xls",
+          "added": "2026-12-09T07:17:27.311Z"
+        },
+        {
+          "name": "LOAD_13.xls",
+          "path": "archive/ANITA_A_2026-12-08/LOAD_13.xls",
+          "size": 55808,
+          "sha": "911bb3e0a8738cdb9ad27bf941292e2bd16099f6",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ANITA_A_2026-12-08/LOAD_13.xls",
+          "added": "2026-12-09T07:17:42.045Z"
         },
         {
           "name": "Storage_Report_ANITA_A_WSHI_2026-12-08.pdf",
@@ -581,7 +605,7 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ANITA_A_2026-12-08/Storage_Report_ANITA_A_WSHI_2026-12-08.pdf"
         }
       ],
-      "filesCount": 2
+      "filesCount": 5
     },
     {
       "name": "APL_SAIPAN_2026-11-04",
@@ -9913,6 +9937,14 @@
       ],
       "files": [
         {
+          "name": "Storage_Report_ZAGOR_GCS_2026-12-08.pdf",
+          "path": "archive/ZAGOR_2026-12-08/Storage_Report_ZAGOR_GCS_2026-12-08.pdf",
+          "size": 28463,
+          "sha": "bb9ca02ab8acb1d0104543c066999b0284031071",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZAGOR_2026-12-08/Storage_Report_ZAGOR_GCS_2026-12-08.pdf",
+          "added": "2026-12-09T07:17:54.037Z"
+        },
+        {
           "name": "ZAGOR_GCS_2026-12-08.xls",
           "path": "archive/ZAGOR_2026-12-08/ZAGOR_GCS_2026-12-08.xls",
           "size": 74240,
@@ -9921,7 +9953,7 @@
           "added": "2026-12-09T07:16:48.638Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 2
     },
     {
       "name": "ZHONG_CHENG_CHANG_LING_2026-11-02",
