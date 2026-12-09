@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T07:37:58.237Z",
+  "lastUpdated": "2026-12-09T07:39:45.758Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -7234,8 +7234,8 @@
       "name": "SHI_SHANG_18_2026-10-06",
       "path": "archive/SHI_SHANG_18_2026-10-06",
       "lines": [
-        "471",
-        "SHANG"
+        "SFT",
+        "SLG"
       ],
       "files": [
         {
@@ -7259,12 +7259,8 @@
       "name": "SIARGAO_2026-10-10",
       "path": "archive/SIARGAO_2026-10-10",
       "lines": [
-        "298",
-        "325",
-        "8-10-2026.PDF",
         "COE",
-        "COS",
-        "OOCL"
+        "COS"
       ],
       "files": [
         {
@@ -9939,8 +9935,17 @@
       "lines": [
         "GCS"
       ],
-      "files": [],
-      "filesCount": 0
+      "files": [
+        {
+          "name": "ZAGOR_GCS_2026-12-08.xls",
+          "path": "archive/ZAGOR_2026-12-08/ZAGOR_GCS_2026-12-08.xls",
+          "size": 74240,
+          "sha": "e3e9435bab290e20cd5033ac3eb19d22f1a5abf2",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZAGOR_2026-12-08/ZAGOR_GCS_2026-12-08.xls",
+          "added": "2026-12-09T07:16:48.638Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "ZHONG_CHENG_CHANG_LING_2026-11-02",
