@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T07:47:07.750Z",
+  "lastUpdated": "2026-12-09T07:53:42.113Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -9937,6 +9937,22 @@
       ],
       "files": [
         {
+          "name": "LOAD_27.xls",
+          "path": "archive/ZAGOR_2026-12-08/LOAD_27.xls",
+          "size": 61440,
+          "sha": "a3f21d0bafbc9cf0388d4bec0a56e57c6b36fa1d",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZAGOR_2026-12-08/LOAD_27.xls",
+          "added": "2026-12-09T07:53:32.022Z"
+        },
+        {
+          "name": "Storage_Report_ZAGOR_GCS_2026-12-08.pdf",
+          "path": "archive/ZAGOR_2026-12-08/Storage_Report_ZAGOR_GCS_2026-12-08.pdf",
+          "size": 30652,
+          "sha": "a639c48b4e68cb08abf3ec4014fe7e87f4590b88",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZAGOR_2026-12-08/Storage_Report_ZAGOR_GCS_2026-12-08.pdf",
+          "added": "2026-12-09T07:17:54.037Z"
+        },
+        {
           "name": "ZAGOR_GCS_2026-12-08.xls",
           "path": "archive/ZAGOR_2026-12-08/ZAGOR_GCS_2026-12-08.xls",
           "size": 74240,
@@ -9945,7 +9961,7 @@
           "added": "2026-12-09T07:16:48.638Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 3
     },
     {
       "name": "ZHONG_CHENG_CHANG_LING_2026-11-02",
