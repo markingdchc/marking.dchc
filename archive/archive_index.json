@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T08:52:58.554Z",
+  "lastUpdated": "2026-12-10T08:53:49.220Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -956,9 +956,17 @@
           "sha": "f087018f241992aeb6bd0d62e8dae737d144d45b",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/AS_SARA_2026-12-09/Storage_Report_AS_SARA_MSK_2026-12-09.pdf",
           "added": "2026-12-10T08:51:08.528Z"
+        },
+        {
+          "name": "Storage_Report_AS_SARA_ONE_2026-12-09.pdf",
+          "path": "archive/AS_SARA_2026-12-09/Storage_Report_AS_SARA_ONE_2026-12-09.pdf",
+          "size": 77650,
+          "sha": "170c824f2d181dba73b6d0558fad87a32a6ecf77",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/AS_SARA_2026-12-09/Storage_Report_AS_SARA_ONE_2026-12-09.pdf",
+          "added": "2026-12-10T08:52:56.404Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 4
     },
     {
       "name": "AS_SELINA_2026-10-11",
@@ -1420,6 +1428,24 @@
         }
       ],
       "filesCount": 5
+    },
+    {
+      "name": "CARMEL_I_2026-12-09",
+      "path": "archive/CARMEL_I_2026-12-09",
+      "lines": [
+        "ZIM"
+      ],
+      "files": [
+        {
+          "name": "CARMEL_I_ZIM_2026-12-09.xls",
+          "path": "archive/CARMEL_I_2026-12-09/CARMEL_I_ZIM_2026-12-09.xls",
+          "size": 548352,
+          "sha": "89cf4efdd2b972b6d5afcfa7562858f4926f06c8",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/CARMEL_I_2026-12-09/CARMEL_I_ZIM_2026-12-09.xls",
+          "added": "2026-12-10T08:53:44.980Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "DOJUN_BRAVE_2026-10-23",
