@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T10:28:44.019Z",
+  "lastUpdated": "2026-12-10T10:30:05.842Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -8124,6 +8124,14 @@
       ],
       "files": [
         {
+          "name": "DISCH_270.xls",
+          "path": "archive/VENTO_DI_BORA_2026-12-10/DISCH_270.xls",
+          "size": 143872,
+          "sha": "b4e8ca381975eb4d3a3ab1d3f7920d34c4d27fb3",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VENTO_DI_BORA_2026-12-10/DISCH_270.xls",
+          "added": "2026-12-10T10:30:01.339Z"
+        },
+        {
           "name": "Storage_Report_VENTO_DI_BORA_CMA_2026-12-10.pdf",
           "path": "archive/VENTO_DI_BORA_2026-12-10/Storage_Report_VENTO_DI_BORA_CMA_2026-12-10.pdf",
           "size": 66277,
@@ -8140,7 +8148,7 @@
           "added": "2026-12-10T10:10:57.820Z"
         }
       ],
-      "filesCount": 2
+      "filesCount": 3
     },
     {
       "name": "VIKING_ORCA_2026-10-21",
