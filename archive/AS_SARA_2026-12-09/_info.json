@@ -1,9 +1,10 @@
 {
   "shipName": "AS_SARA",
   "date": "2026-12-09",
-  "lastUpdate": "2026-12-10T08:50:53.824Z",
+  "lastUpdate": "2026-12-10T08:52:42.115Z",
   "lines": [
-    "MSK"
+    "MSK",
+    "ONE"
   ],
   "documents": [],
   "history": {
@@ -17,6 +18,13 @@
     "Storage_Report_AS_SARA_MSK_2026-12-09.pdf": [
       {
         "t": "2026-12-10T08:51:08.528Z",
+        "a": "add",
+        "u": "Hazem Eid"
+      }
+    ],
+    "AS_SARA_ONE_2026-12-09.xls": [
+      {
+        "t": "2026-12-10T08:52:42.617Z",
         "a": "add",
         "u": "Hazem Eid"
       }
