@@ -1,0 +1,18 @@
+{
+  "shipName": "CARMEL_I",
+  "date": "2026-12-09",
+  "lastUpdate": "2026-12-10T08:53:44.544Z",
+  "lines": [
+    "ZIM"
+  ],
+  "documents": [],
+  "history": {
+    "CARMEL_I_ZIM_2026-12-09.xls": [
+      {
+        "t": "2026-12-10T08:53:44.980Z",
+        "a": "add",
+        "u": "motea"
+      }
+    ]
+  }
+}
