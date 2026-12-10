@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T09:08:59.670Z",
+  "lastUpdated": "2026-12-10T09:34:27.502Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -1438,6 +1438,14 @@
       ],
       "files": [
         {
+          "name": "CARMEL_I.pdf",
+          "path": "archive/CARMEL_I_2026-12-09/CARMEL_I.pdf",
+          "size": 796598,
+          "sha": "9b0e7b42bba6c1b96c81010b6002a42631ae177a",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/CARMEL_I_2026-12-09/CARMEL_I.pdf",
+          "added": "2026-12-10T09:34:21.992Z"
+        },
+        {
           "name": "CARMEL_I_HLC_2026-12-09.xls",
           "path": "archive/CARMEL_I_2026-12-09/CARMEL_I_HLC_2026-12-09.xls",
           "size": 266752,
@@ -1454,6 +1462,14 @@
           "added": "2026-12-10T08:53:44.980Z"
         },
         {
+          "name": "Storage_Report_CARMEL_I_HLC_2026-12-09.pdf",
+          "path": "archive/CARMEL_I_2026-12-09/Storage_Report_CARMEL_I_HLC_2026-12-09.pdf",
+          "size": 75776,
+          "sha": "4cf9d20fa7930c30a2b5df3cd7324c2edf3724cb",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/CARMEL_I_2026-12-09/Storage_Report_CARMEL_I_HLC_2026-12-09.pdf",
+          "added": "2026-12-10T09:08:55.474Z"
+        },
+        {
           "name": "Storage_Report_CARMEL_I_ZIM_2026-12-09.pdf",
           "path": "archive/CARMEL_I_2026-12-09/Storage_Report_CARMEL_I_ZIM_2026-12-09.pdf",
           "size": 108677,
@@ -1462,7 +1478,7 @@
           "added": "2026-12-10T08:54:05.376Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 5
     },
     {
       "name": "DOJUN_BRAVE_2026-10-23",
