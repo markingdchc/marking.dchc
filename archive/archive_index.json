@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T08:51:10.876Z",
+  "lastUpdated": "2026-12-10T08:52:45.737Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -929,7 +929,8 @@
       "name": "AS_SARA_2026-12-09",
       "path": "archive/AS_SARA_2026-12-09",
       "lines": [
-        "MSK"
+        "MSK",
+        "ONE"
       ],
       "files": [
         {
@@ -939,9 +940,25 @@
           "sha": "c47020bfece126060a7a826d329687ffe0e24ddb",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/AS_SARA_2026-12-09/AS_SARA_MSK_2026-12-09.xls",
           "added": "2026-12-10T08:50:54.493Z"
+        },
+        {
+          "name": "AS_SARA_ONE_2026-12-09.xls",
+          "path": "archive/AS_SARA_2026-12-09/AS_SARA_ONE_2026-12-09.xls",
+          "size": 372736,
+          "sha": "1ac46f5df32234c90664416d46c5af28f2282b64",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/AS_SARA_2026-12-09/AS_SARA_ONE_2026-12-09.xls",
+          "added": "2026-12-10T08:52:42.617Z"
+        },
+        {
+          "name": "Storage_Report_AS_SARA_MSK_2026-12-09.pdf",
+          "path": "archive/AS_SARA_2026-12-09/Storage_Report_AS_SARA_MSK_2026-12-09.pdf",
+          "size": 33424,
+          "sha": "f087018f241992aeb6bd0d62e8dae737d144d45b",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/AS_SARA_2026-12-09/Storage_Report_AS_SARA_MSK_2026-12-09.pdf",
+          "added": "2026-12-10T08:51:08.528Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 3
     },
     {
       "name": "AS_SELINA_2026-10-11",
