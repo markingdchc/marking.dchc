@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T09:34:42.719Z",
+  "lastUpdated": "2026-12-10T09:36:09.397Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -1462,6 +1462,22 @@
           "added": "2026-12-10T08:53:44.980Z"
         },
         {
+          "name": "DISCH_409.xls",
+          "path": "archive/CARMEL_I_2026-12-09/DISCH_409.xls",
+          "size": 184320,
+          "sha": "2509fec69abc65c019ea6b33c5e21821af87b2a6",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/CARMEL_I_2026-12-09/DISCH_409.xls",
+          "added": "2026-12-10T09:34:28.053Z"
+        },
+        {
+          "name": "LOAD_526.xls",
+          "path": "archive/CARMEL_I_2026-12-09/LOAD_526.xls",
+          "size": 273920,
+          "sha": "5bf460602c46091ab9698a86d5fd1a95831f6b22",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/CARMEL_I_2026-12-09/LOAD_526.xls",
+          "added": "2026-12-10T09:34:39.994Z"
+        },
+        {
           "name": "Storage_Report_CARMEL_I_HLC_2026-12-09.pdf",
           "path": "archive/CARMEL_I_2026-12-09/Storage_Report_CARMEL_I_HLC_2026-12-09.pdf",
           "size": 75776,
@@ -1478,7 +1494,7 @@
           "added": "2026-12-10T08:54:05.376Z"
         }
       ],
-      "filesCount": 5
+      "filesCount": 7
     },
     {
       "name": "DOJUN_BRAVE_2026-10-23",
