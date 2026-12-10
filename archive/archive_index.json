@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T09:28:12.843Z",
+  "lastUpdated": "2026-12-10T08:50:58.660Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -924,6 +924,24 @@
           "u": "المدير العام"
         }
       ]
+    },
+    {
+      "name": "AS_SARA_2026-12-09",
+      "path": "archive/AS_SARA_2026-12-09",
+      "lines": [
+        "MSK"
+      ],
+      "files": [
+        {
+          "name": "AS_SARA_MSK_2026-12-09.xls",
+          "path": "archive/AS_SARA_2026-12-09/AS_SARA_MSK_2026-12-09.xls",
+          "size": 69632,
+          "sha": "c47020bfece126060a7a826d329687ffe0e24ddb",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/AS_SARA_2026-12-09/AS_SARA_MSK_2026-12-09.xls",
+          "added": "2026-12-10T08:50:54.493Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "AS_SELINA_2026-10-11",
