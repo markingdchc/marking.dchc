@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T09:36:09.397Z",
+  "lastUpdated": "2026-12-10T10:04:13.021Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -934,6 +934,14 @@
       ],
       "files": [
         {
+          "name": "AS_SARA.pdf",
+          "path": "archive/AS_SARA_2026-12-09/AS_SARA.pdf",
+          "size": 272648,
+          "sha": "4e47a3debc692938faa55c14dc567d3df60b187f",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/AS_SARA_2026-12-09/AS_SARA.pdf",
+          "added": "2026-12-10T10:03:49.742Z"
+        },
+        {
           "name": "AS_SARA_MSK_2026-12-09.xls",
           "path": "archive/AS_SARA_2026-12-09/AS_SARA_MSK_2026-12-09.xls",
           "size": 69632,
@@ -966,7 +974,7 @@
           "added": "2026-12-10T08:52:56.404Z"
         }
       ],
-      "filesCount": 4
+      "filesCount": 5
     },
     {
       "name": "AS_SELINA_2026-10-11",
