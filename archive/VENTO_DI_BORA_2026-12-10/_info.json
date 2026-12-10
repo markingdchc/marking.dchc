@@ -1,0 +1,18 @@
+{
+  "shipName": "VENTO_DI_BORA",
+  "date": "2026-12-10",
+  "lastUpdate": "2026-12-10T10:10:57.192Z",
+  "lines": [
+    "CMA"
+  ],
+  "documents": [],
+  "history": {
+    "VENTO_DI_BORA_CMA_2026-12-10.xls": [
+      {
+        "t": "2026-12-10T10:10:57.820Z",
+        "a": "add",
+        "u": "Ahmed Dawoud"
+      }
+    ]
+  }
+}
