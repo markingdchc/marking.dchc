@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T08:02:38.719Z",
+  "lastUpdated": "2026-12-12T08:04:52.431Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -275,6 +275,14 @@
       ],
       "files": [
         {
+          "name": "ADELINA.pdf",
+          "path": "archive/ADELINA_2026-12-12/ADELINA.pdf",
+          "size": 282256,
+          "sha": "19d235090b7cf2e649f282fb3a325529e5cbed2f",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ADELINA_2026-12-12/ADELINA.pdf",
+          "added": "2026-12-12T08:04:47.834Z"
+        },
+        {
           "name": "ADELINA_ONE_2026-12-12.xls",
           "path": "archive/ADELINA_2026-12-12/ADELINA_ONE_2026-12-12.xls",
           "size": 165376,
@@ -299,7 +307,7 @@
           "added": "2026-12-12T07:58:28.722Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 4
     },
     {
       "name": "AL_SEEF_2026-10-10",
