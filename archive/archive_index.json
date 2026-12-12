@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T08:40:55.116Z",
+  "lastUpdated": "2026-12-12T08:46:04.295Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -8576,9 +8576,26 @@
       "name": "YM_TRIUMPH_2026-12-10",
       "path": "archive/YM_TRIUMPH_2026-12-10",
       "lines": [
-        "YML"
+        "YML",
+        "HMM"
       ],
       "files": [
+        {
+          "name": "Storage_Report_YM_TRIUMPH_YML_2026-12-10.pdf",
+          "path": "archive/YM_TRIUMPH_2026-12-10/Storage_Report_YM_TRIUMPH_YML_2026-12-10.pdf",
+          "size": 34906,
+          "sha": "8be740eee9010ffbd2bd1514e0e729c4b4dcae89",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRIUMPH_2026-12-10/Storage_Report_YM_TRIUMPH_YML_2026-12-10.pdf",
+          "added": "2026-12-12T08:40:52.533Z"
+        },
+        {
+          "name": "YM_TRIUMPH_HMM_2026-12-10.xls",
+          "path": "archive/YM_TRIUMPH_2026-12-10/YM_TRIUMPH_HMM_2026-12-10.xls",
+          "size": 155136,
+          "sha": "160733f4854dc9c1fbebf34a832951b78a0803ee",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRIUMPH_2026-12-10/YM_TRIUMPH_HMM_2026-12-10.xls",
+          "added": "2026-12-12T08:45:59.798Z"
+        },
         {
           "name": "YM_TRIUMPH_YML_2026-12-10.xls",
           "path": "archive/YM_TRIUMPH_2026-12-10/YM_TRIUMPH_YML_2026-12-10.xls",
@@ -8588,7 +8605,7 @@
           "added": "2026-12-12T08:40:21.977Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 3
     },
     {
       "name": "YM_TRUTH_2026-12-04",
