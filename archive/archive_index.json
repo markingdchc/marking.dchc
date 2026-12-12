@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T10:30:31.132Z",
+  "lastUpdated": "2026-12-12T07:05:00.453Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -4222,6 +4222,24 @@
       "filesCount": 6
     },
     {
+      "name": "JONA_SOPHIE_2026-12-12",
+      "path": "archive/JONA_SOPHIE_2026-12-12",
+      "lines": [
+        "HLC"
+      ],
+      "files": [
+        {
+          "name": "JONA_SOPHIE_HLC_2026-12-12.xls",
+          "path": "archive/JONA_SOPHIE_2026-12-12/JONA_SOPHIE_HLC_2026-12-12.xls",
+          "size": 91136,
+          "sha": "62715502b92914cc8ec77488e456501dafa386b1",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-12/JONA_SOPHIE_HLC_2026-12-12.xls",
+          "added": "2026-12-12T07:04:47.506Z"
+        }
+      ],
+      "filesCount": 1
+    },
+    {
       "name": "LI_DA_XING_2026-11-15",
       "path": "archive/LI_DA_XING_2026-11-15",
       "lines": [
@@ -8132,12 +8150,28 @@
           "added": "2026-12-10T10:30:01.339Z"
         },
         {
+          "name": "LOAD_116.xls",
+          "path": "archive/VENTO_DI_BORA_2026-12-10/LOAD_116.xls",
+          "size": 102912,
+          "sha": "b89339f79ebf63d81cdaa0ff1f5a21ad619291c8",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VENTO_DI_BORA_2026-12-10/LOAD_116.xls",
+          "added": "2026-12-10T10:30:06.757Z"
+        },
+        {
           "name": "Storage_Report_VENTO_DI_BORA_CMA_2026-12-10.pdf",
           "path": "archive/VENTO_DI_BORA_2026-12-10/Storage_Report_VENTO_DI_BORA_CMA_2026-12-10.pdf",
           "size": 66277,
           "sha": "54b16f7065fc2c92ab741e374c30e08033fdf60c",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VENTO_DI_BORA_2026-12-10/Storage_Report_VENTO_DI_BORA_CMA_2026-12-10.pdf",
           "added": "2026-12-10T10:11:43.928Z"
+        },
+        {
+          "name": "VENTO_DI_BORA.pdf",
+          "path": "archive/VENTO_DI_BORA_2026-12-10/VENTO_DI_BORA.pdf",
+          "size": 256534,
+          "sha": "f8d9de8991c9c03aba853e3818a18704b5aa0fef",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VENTO_DI_BORA_2026-12-10/VENTO_DI_BORA.pdf",
+          "added": "2026-12-10T10:30:21.377Z"
         },
         {
           "name": "VENTO_DI_BORA_CMA_2026-12-10.xls",
@@ -8148,7 +8182,7 @@
           "added": "2026-12-10T10:10:57.820Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 5
     },
     {
       "name": "VIKING_ORCA_2026-10-21",
