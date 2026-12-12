@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T07:10:26.253Z",
+  "lastUpdated": "2026-12-12T07:11:34.330Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -4244,9 +4244,16 @@
           "sha": "1951ee36be40f61950b28aa07e3c239ae2c31e5e",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-12/JONA_SOPHIE_ZIM_2026-12-12.xls",
           "added": "2026-12-12T07:10:02.325Z"
+        },
+        {
+          "name": "Storage_Report_JONA_SOPHIE_ZIM_2026-12-12.pdf",
+          "path": "archive/JONA_SOPHIE_2026-12-12/Storage_Report_JONA_SOPHIE_ZIM_2026-12-12.pdf",
+          "size": 26736,
+          "sha": "81f8fceafd18b2d523d7a7aa18f494085390947e",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-12/Storage_Report_JONA_SOPHIE_ZIM_2026-12-12.pdf"
         }
       ],
-      "filesCount": 2
+      "filesCount": 3
     },
     {
       "name": "LI_DA_XING_2026-11-15",
