@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T08:39:48.796Z",
+  "lastUpdated": "2026-12-12T08:40:33.587Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -7171,9 +7171,17 @@
           "sha": "fc69ac9fbff201fc9e8b6678908625c25071c35f",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/REMAH_2026-12-12/REMAH_ONE_2026-12-12.xls",
           "added": "2026-12-12T08:39:08.855Z"
+        },
+        {
+          "name": "Storage_Report_REMAH_ONE_2026-12-12.pdf",
+          "path": "archive/REMAH_2026-12-12/Storage_Report_REMAH_ONE_2026-12-12.pdf",
+          "size": 26152,
+          "sha": "d5af8c4fefec29c9f08b1256aa281e9a1b6b27f7",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/REMAH_2026-12-12/Storage_Report_REMAH_ONE_2026-12-12.pdf",
+          "added": "2026-12-12T08:39:42.555Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 2
     },
     {
       "name": "SAFEEN_PROSPER_2026-11-13",
@@ -8563,6 +8571,24 @@
         }
       ],
       "filesCount": 2
+    },
+    {
+      "name": "YM_TRIUMPH_2026-12-10",
+      "path": "archive/YM_TRIUMPH_2026-12-10",
+      "lines": [
+        "YML"
+      ],
+      "files": [
+        {
+          "name": "YM_TRIUMPH_YML_2026-12-10.xls",
+          "path": "archive/YM_TRIUMPH_2026-12-10/YM_TRIUMPH_YML_2026-12-10.xls",
+          "size": 70144,
+          "sha": "e9b25f5ede4fb72a0e19f82c1d2f65bccb30c450",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRIUMPH_2026-12-10/YM_TRIUMPH_YML_2026-12-10.xls",
+          "added": "2026-12-12T08:40:21.977Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "YM_TRUTH_2026-12-04",
