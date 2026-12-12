@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T07:51:34.171Z",
+  "lastUpdated": "2026-12-12T07:58:03.917Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -265,6 +265,24 @@
         }
       ],
       "filesCount": 5
+    },
+    {
+      "name": "ADELINA_2026-12-12",
+      "path": "archive/ADELINA_2026-12-12",
+      "lines": [
+        "ONE"
+      ],
+      "files": [
+        {
+          "name": "ADELINA_ONE_2026-12-12.xls",
+          "path": "archive/ADELINA_2026-12-12/ADELINA_ONE_2026-12-12.xls",
+          "size": 165376,
+          "sha": "69420d178700d6f8eed77aa6f01ca78b0240cb00",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ADELINA_2026-12-12/ADELINA_ONE_2026-12-12.xls",
+          "added": "2026-12-12T07:57:54.284Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "AL_SEEF_2026-10-10",
@@ -4238,6 +4256,14 @@
           "added": "2026-12-12T07:50:59.712Z"
         },
         {
+          "name": "JONA_SOPHIE.pdf",
+          "path": "archive/JONA_SOPHIE_2026-12-12/JONA_SOPHIE.pdf",
+          "size": 269020,
+          "sha": "ef9aae66d4166108fafafe4bf2698c0f42c21bb4",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-12/JONA_SOPHIE.pdf",
+          "added": "2026-12-12T07:51:13.314Z"
+        },
+        {
           "name": "JONA_SOPHIE_HLC_2026-12-12.xls",
           "path": "archive/JONA_SOPHIE_2026-12-12/JONA_SOPHIE_HLC_2026-12-12.xls",
           "size": 91136,
@@ -4254,6 +4280,14 @@
           "added": "2026-12-12T07:10:02.325Z"
         },
         {
+          "name": "LOAD_78.xls",
+          "path": "archive/JONA_SOPHIE_2026-12-12/LOAD_78.xls",
+          "size": 82944,
+          "sha": "ea41d7ca0c93da9dc9596e8e1f5f0e40cbbd3167",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-12/LOAD_78.xls",
+          "added": "2026-12-12T07:51:28.167Z"
+        },
+        {
           "name": "Storage_Report_JONA_SOPHIE_ZIM_2026-12-12.pdf",
           "path": "archive/JONA_SOPHIE_2026-12-12/Storage_Report_JONA_SOPHIE_ZIM_2026-12-12.pdf",
           "size": 26736,
@@ -4262,7 +4296,7 @@
           "added": "2026-12-12T07:11:13.099Z"
         }
       ],
-      "filesCount": 4
+      "filesCount": 6
     },
     {
       "name": "LI_DA_XING_2026-11-15",
