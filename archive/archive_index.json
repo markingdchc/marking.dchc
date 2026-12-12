@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T09:06:52.694Z",
+  "lastUpdated": "2026-12-12T09:11:18.794Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -7173,6 +7173,14 @@
           "added": "2026-12-12T09:06:32.457Z"
         },
         {
+          "name": "REMAH.pdf",
+          "path": "archive/REMAH_2026-12-12/REMAH.pdf",
+          "size": 252414,
+          "sha": "17966470296b7a2e5b7520276e93f7ada2522537",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/REMAH_2026-12-12/REMAH.pdf",
+          "added": "2026-12-12T09:06:50.013Z"
+        },
+        {
           "name": "REMAH_ONE_2026-12-12.xls",
           "path": "archive/REMAH_2026-12-12/REMAH_ONE_2026-12-12.xls",
           "size": 156160,
@@ -7187,9 +7195,17 @@
           "sha": "d5af8c4fefec29c9f08b1256aa281e9a1b6b27f7",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/REMAH_2026-12-12/Storage_Report_REMAH_ONE_2026-12-12.pdf",
           "added": "2026-12-12T08:39:42.555Z"
+        },
+        {
+          "name": "lOAD_122.xls",
+          "path": "archive/REMAH_2026-12-12/lOAD_122.xls",
+          "size": 100352,
+          "sha": "0a322dfaed922bd7043f07242677341e1623359e",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/REMAH_2026-12-12/lOAD_122.xls",
+          "added": "2026-12-12T09:06:39.013Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 5
     },
     {
       "name": "SAFEEN_PROSPER_2026-11-13",
@@ -8317,6 +8333,24 @@
         }
       ],
       "filesCount": 5
+    },
+    {
+      "name": "VERSA_SPIRIT_2026-12-10",
+      "path": "archive/VERSA_SPIRIT_2026-12-10",
+      "lines": [
+        "MOH"
+      ],
+      "files": [
+        {
+          "name": "VERSA_SPIRIT_MOH_2026-12-10.xls",
+          "path": "archive/VERSA_SPIRIT_2026-12-10/VERSA_SPIRIT_MOH_2026-12-10.xls",
+          "size": 582656,
+          "sha": "1a6e7318d8e0c344371a381989d09efde088e815",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VERSA_SPIRIT_2026-12-10/VERSA_SPIRIT_MOH_2026-12-10.xls",
+          "added": "2026-12-12T09:11:09.520Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "VIKING_ORCA_2026-10-21",
