@@ -1,0 +1,18 @@
+{
+  "shipName": "ADELINA",
+  "date": "2026-12-12",
+  "lastUpdate": "2026-12-12T07:57:53.643Z",
+  "lines": [
+    "ONE"
+  ],
+  "documents": [],
+  "history": {
+    "ADELINA_ONE_2026-12-12.xls": [
+      {
+        "t": "2026-12-12T07:57:54.284Z",
+        "a": "add",
+        "u": "Ahmed Dawoud"
+      }
+    ]
+  }
+}
