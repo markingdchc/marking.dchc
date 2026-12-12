@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T07:05:00.453Z",
+  "lastUpdated": "2026-12-12T07:10:26.253Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -4225,7 +4225,8 @@
       "name": "JONA_SOPHIE_2026-12-12",
       "path": "archive/JONA_SOPHIE_2026-12-12",
       "lines": [
-        "HLC"
+        "HLC",
+        "ZIM"
       ],
       "files": [
         {
@@ -4235,9 +4236,17 @@
           "sha": "62715502b92914cc8ec77488e456501dafa386b1",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-12/JONA_SOPHIE_HLC_2026-12-12.xls",
           "added": "2026-12-12T07:04:47.506Z"
+        },
+        {
+          "name": "JONA_SOPHIE_ZIM_2026-12-12.xls",
+          "path": "archive/JONA_SOPHIE_2026-12-12/JONA_SOPHIE_ZIM_2026-12-12.xls",
+          "size": 79872,
+          "sha": "1951ee36be40f61950b28aa07e3c239ae2c31e5e",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-12/JONA_SOPHIE_ZIM_2026-12-12.xls",
+          "added": "2026-12-12T07:10:02.325Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 2
     },
     {
       "name": "LI_DA_XING_2026-11-15",
