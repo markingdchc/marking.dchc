@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T07:58:32.864Z",
+  "lastUpdated": "2026-12-12T08:02:38.719Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -270,7 +270,8 @@
       "name": "ADELINA_2026-12-12",
       "path": "archive/ADELINA_2026-12-12",
       "lines": [
-        "ONE"
+        "ONE",
+        "YML"
       ],
       "files": [
         {
@@ -280,9 +281,25 @@
           "sha": "69420d178700d6f8eed77aa6f01ca78b0240cb00",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ADELINA_2026-12-12/ADELINA_ONE_2026-12-12.xls",
           "added": "2026-12-12T07:57:54.284Z"
+        },
+        {
+          "name": "ADELINA_YML_2026-12-12.xls",
+          "path": "archive/ADELINA_2026-12-12/ADELINA_YML_2026-12-12.xls",
+          "size": 75264,
+          "sha": "5ffdd5265839c70331cfe4adf8ae2904dd99f8cc",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ADELINA_2026-12-12/ADELINA_YML_2026-12-12.xls",
+          "added": "2026-12-12T08:02:31.307Z"
+        },
+        {
+          "name": "Storage_Report_ADELINA_ONE_2026-12-12.pdf",
+          "path": "archive/ADELINA_2026-12-12/Storage_Report_ADELINA_ONE_2026-12-12.pdf",
+          "size": 25141,
+          "sha": "4c24f7692e7bfbcff36f54e9e6846ba16937aa05",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ADELINA_2026-12-12/Storage_Report_ADELINA_ONE_2026-12-12.pdf",
+          "added": "2026-12-12T07:58:28.722Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 3
     },
     {
       "name": "AL_SEEF_2026-10-10",
