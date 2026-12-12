@@ -1,9 +1,10 @@
 {
   "shipName": "YM_TRIUMPH",
   "date": "2026-12-10",
-  "lastUpdate": "2026-12-12T08:40:21.076Z",
+  "lastUpdate": "2026-12-12T08:45:59.370Z",
   "lines": [
-    "YML"
+    "YML",
+    "HMM"
   ],
   "documents": [],
   "history": {
@@ -17,6 +18,13 @@
     "Storage_Report_YM_TRIUMPH_YML_2026-12-10.pdf": [
       {
         "t": "2026-12-12T08:40:52.533Z",
+        "a": "add",
+        "u": "Aya Ali"
+      }
+    ],
+    "YM_TRIUMPH_HMM_2026-12-10.xls": [
+      {
+        "t": "2026-12-12T08:45:59.798Z",
         "a": "add",
         "u": "Aya Ali"
       }
