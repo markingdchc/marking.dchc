@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T09:11:18.794Z",
+  "lastUpdated": "2026-12-12T09:12:41.429Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -8342,6 +8342,14 @@
       ],
       "files": [
         {
+          "name": "Storage_Report_VERSA_SPIRIT_MOH_2026-12-10.pdf",
+          "path": "archive/VERSA_SPIRIT_2026-12-10/Storage_Report_VERSA_SPIRIT_MOH_2026-12-10.pdf",
+          "size": 99431,
+          "sha": "6c9309d9611f8d0effa906eda04393a33af31711",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VERSA_SPIRIT_2026-12-10/Storage_Report_VERSA_SPIRIT_MOH_2026-12-10.pdf",
+          "added": "2026-12-12T09:12:35.519Z"
+        },
+        {
           "name": "VERSA_SPIRIT_MOH_2026-12-10.xls",
           "path": "archive/VERSA_SPIRIT_2026-12-10/VERSA_SPIRIT_MOH_2026-12-10.xls",
           "size": 582656,
@@ -8350,7 +8358,7 @@
           "added": "2026-12-12T09:11:09.520Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 2
     },
     {
       "name": "VIKING_ORCA_2026-10-21",
