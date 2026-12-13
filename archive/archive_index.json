@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T07:30:53.384Z",
+  "lastUpdated": "2026-12-13T08:05:09.402Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -1222,15 +1222,31 @@
       ],
       "files": [
         {
+          "name": "ATETI.pdf",
+          "path": "archive/ATETI_2026-12-13/ATETI.pdf",
+          "size": 255767,
+          "sha": "66a6b57a6f6be6857990c8e9de96389571e508c1",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ATETI_2026-12-13/ATETI.pdf",
+          "added": "2026-12-13T08:05:04.704Z"
+        },
+        {
           "name": "ATETI_MSC_2026-12-13.xls",
           "path": "archive/ATETI_2026-12-13/ATETI_MSC_2026-12-13.xls",
           "size": 942592,
           "sha": "cbcf45cc3d7c6fb99e2fb1f7f0986d0affa5ee8e",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ATETI_2026-12-13/ATETI_MSC_2026-12-13.xls",
           "added": "2026-12-13T07:30:34.416Z"
+        },
+        {
+          "name": "Storage_Report_ATETI_MSC_2026-12-13.pdf",
+          "path": "archive/ATETI_2026-12-13/Storage_Report_ATETI_MSC_2026-12-13.pdf",
+          "size": 161723,
+          "sha": "c25c1b7d4d1cb3d36ef04ce797e3be42d928af94",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ATETI_2026-12-13/Storage_Report_ATETI_MSC_2026-12-13.pdf",
+          "added": "2026-12-13T07:30:50.552Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 3
     },
     {
       "name": "ATHENA_2026-10-08",
