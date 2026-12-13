@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T09:09:39.980Z",
+  "lastUpdated": "2026-12-13T09:10:51.466Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -3600,6 +3600,14 @@
           "added": "2026-12-13T09:09:06.187Z"
         },
         {
+          "name": "HALO.pdf",
+          "path": "archive/HALO_2026-12-12/HALO.pdf",
+          "size": 237525,
+          "sha": "8146c6b5a75d9c7954fae10a2b4b33118a90554d",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/HALO_2026-12-12/HALO.pdf",
+          "added": "2026-12-13T09:09:36.044Z"
+        },
+        {
           "name": "HALO_TCS.pdf",
           "path": "archive/HALO_2026-12-12/HALO_TCS.pdf",
           "size": 157030,
@@ -3608,7 +3616,7 @@
           "added": "2026-12-13T09:09:25.911Z"
         }
       ],
-      "filesCount": 2
+      "filesCount": 3
     },
     {
       "name": "INCHON_TRADER_2026-11-15",
@@ -5549,6 +5557,15 @@
         }
       ],
       "filesCount": 5
+    },
+    {
+      "name": "MSC_LUNA_F_2026-12-12",
+      "path": "archive/MSC_LUNA_F_2026-12-12",
+      "lines": [
+        "MSC"
+      ],
+      "files": [],
+      "filesCount": 0
     },
     {
       "name": "MSC_MATTINA_2026-10-04",
