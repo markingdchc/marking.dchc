@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T09:09:15.676Z",
+  "lastUpdated": "2026-12-13T09:09:39.980Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -366,6 +366,14 @@
           "added": "2026-12-13T09:08:16.649Z"
         },
         {
+          "name": "LOAD_463.xls",
+          "path": "archive/ADMIRAL_SUN_2026-12-13/LOAD_463.xls",
+          "size": 239616,
+          "sha": "529dd599d0f2d8efb6062ce1c3f9f58c576f39d7",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ADMIRAL_SUN_2026-12-13/LOAD_463.xls",
+          "added": "2026-12-13T09:08:22.096Z"
+        },
+        {
           "name": "Storage_Report_ADMIRAL_SUN_ONE_2026-12-13.pdf",
           "path": "archive/ADMIRAL_SUN_2026-12-13/Storage_Report_ADMIRAL_SUN_ONE_2026-12-13.pdf",
           "size": 30003,
@@ -382,7 +390,7 @@
           "added": "2026-12-13T09:04:58.289Z"
         }
       ],
-      "filesCount": 6
+      "filesCount": 7
     },
     {
       "name": "AL_SEEF_2026-10-10",
@@ -3582,8 +3590,25 @@
       "lines": [
         "TCS"
       ],
-      "files": [],
-      "filesCount": 0
+      "files": [
+        {
+          "name": "DISCH_30.xls",
+          "path": "archive/HALO_2026-12-12/DISCH_30.xls",
+          "size": 60416,
+          "sha": "642fd9221772fafd4f0b09bfdbb1675552408f90",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/HALO_2026-12-12/DISCH_30.xls",
+          "added": "2026-12-13T09:09:06.187Z"
+        },
+        {
+          "name": "HALO_TCS.pdf",
+          "path": "archive/HALO_2026-12-12/HALO_TCS.pdf",
+          "size": 157030,
+          "sha": "9c2c36a4d71673e14deb9b8c9bc72b27af2ab7f9",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/HALO_2026-12-12/HALO_TCS.pdf",
+          "added": "2026-12-13T09:09:25.911Z"
+        }
+      ],
+      "filesCount": 2
     },
     {
       "name": "INCHON_TRADER_2026-11-15",
