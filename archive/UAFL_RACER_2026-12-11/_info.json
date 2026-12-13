@@ -1,9 +1,10 @@
 {
   "shipName": "UAFL_RACER",
   "date": "2026-12-11",
-  "lastUpdate": "2026-12-13T10:22:13.438Z",
+  "lastUpdate": "2026-12-13T10:28:13.896Z",
   "lines": [
-    "OOCL"
+    "OOCL",
+    "COS_COE"
   ],
   "documents": [],
   "history": {
@@ -17,6 +18,13 @@
     "Storage_Report_UAFL_RACER_OOCL_2026-12-11.pdf": [
       {
         "t": "2026-12-13T10:22:58.302Z",
+        "a": "add",
+        "u": "motea"
+      }
+    ],
+    "UAFL_RACER_COS_COE_2026-12-11.xls": [
+      {
+        "t": "2026-12-13T10:28:14.356Z",
         "a": "add",
         "u": "motea"
       }
