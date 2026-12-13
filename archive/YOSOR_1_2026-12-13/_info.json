@@ -1,0 +1,18 @@
+{
+  "shipName": "YOSOR_1",
+  "date": "2026-12-13",
+  "lastUpdate": "2026-12-13T08:58:29.130Z",
+  "lines": [
+    "ALP"
+  ],
+  "documents": [],
+  "history": {
+    "YOSOR_1_ALP_2026-12-13.xls": [
+      {
+        "t": "2026-12-13T08:58:29.548Z",
+        "a": "add",
+        "u": "Hazem Eid"
+      }
+    ]
+  }
+}
