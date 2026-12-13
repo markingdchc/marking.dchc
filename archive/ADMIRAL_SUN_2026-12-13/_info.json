@@ -1,9 +1,10 @@
 {
   "shipName": "ADMIRAL_SUN",
   "date": "2026-12-13",
-  "lastUpdate": "2026-12-13T09:03:57.526Z",
+  "lastUpdate": "2026-12-13T09:04:43.773Z",
   "lines": [
-    "ONE"
+    "ONE",
+    "YML"
   ],
   "documents": [],
   "history": {
@@ -17,6 +18,13 @@
     "Storage_Report_ADMIRAL_SUN_ONE_2026-12-13.pdf": [
       {
         "t": "2026-12-13T09:04:13.571Z",
+        "a": "add",
+        "u": "Hazem Eid"
+      }
+    ],
+    "ADMIRAL_SUN_YML_2026-12-13.xls": [
+      {
+        "t": "2026-12-13T09:04:44.199Z",
         "a": "add",
         "u": "Hazem Eid"
       }
