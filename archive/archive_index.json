@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T08:59:26.784Z",
+  "lastUpdated": "2026-12-13T08:59:43.508Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -2074,7 +2074,10 @@
       "name": "EGY_FUTURE_2026-11-20",
       "path": "archive/EGY_FUTURE_2026-11-20",
       "lines": [
-        "HLC"
+        "88",
+        "FUTURE.PDF",
+        "HLC",
+        "22"
       ],
       "files": [
         {
@@ -2082,40 +2085,35 @@
           "path": "archive/EGY_FUTURE_2026-11-20/DISCH_88.xls",
           "size": 80384,
           "sha": "2bb2a2c8eb7028d3b644623c74dd1ac13a417030",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_FUTURE_2026-11-20/DISCH_88.xls",
-          "added": "2026-11-21T11:16:18.323Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_FUTURE_2026-11-20/DISCH_88.xls"
         },
         {
           "name": "EGY_FUTURE.pdf",
           "path": "archive/EGY_FUTURE_2026-11-20/EGY_FUTURE.pdf",
           "size": 311338,
           "sha": "1148f9e38e9f1195bd28d9d8a9ebaa24222cfcbe",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_FUTURE_2026-11-20/EGY_FUTURE.pdf",
-          "added": "2026-11-21T11:16:30.950Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_FUTURE_2026-11-20/EGY_FUTURE.pdf"
         },
         {
           "name": "EGY_FUTURE_HLC_2026-11-20.xls",
           "path": "archive/EGY_FUTURE_2026-11-20/EGY_FUTURE_HLC_2026-11-20.xls",
           "size": 71168,
           "sha": "09ecaf1a9d7197a7941203123d2efa5091523771",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_FUTURE_2026-11-20/EGY_FUTURE_HLC_2026-11-20.xls",
-          "added": "2026-11-21T11:08:33.610Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_FUTURE_2026-11-20/EGY_FUTURE_HLC_2026-11-20.xls"
         },
         {
           "name": "LOAD_22.xls",
           "path": "archive/EGY_FUTURE_2026-11-20/LOAD_22.xls",
           "size": 59392,
           "sha": "40b47742cd3091c7f38b1066e4ae31dbddb6735d",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_FUTURE_2026-11-20/LOAD_22.xls",
-          "added": "2026-11-21T11:16:39.615Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_FUTURE_2026-11-20/LOAD_22.xls"
         },
         {
           "name": "Storage_Report_EGY_FUTURE_HLC_2026-11-20.pdf",
           "path": "archive/EGY_FUTURE_2026-11-20/Storage_Report_EGY_FUTURE_HLC_2026-11-20.pdf",
           "size": 26020,
           "sha": "e482603c6e12e5813959c54a602365ef86733200",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_FUTURE_2026-11-20/Storage_Report_EGY_FUTURE_HLC_2026-11-20.pdf",
-          "added": "2026-11-21T11:09:11.996Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_FUTURE_2026-11-20/Storage_Report_EGY_FUTURE_HLC_2026-11-20.pdf"
         }
       ],
       "filesCount": 5
@@ -5153,7 +5151,11 @@
       "name": "MSC_CANDICE_2026-11-11",
       "path": "archive/MSC_CANDICE_2026-11-11",
       "lines": [
-        "MSC"
+        "1431",
+        "712",
+        "CANDICE.PDF",
+        "MSC",
+        "MARINE.PDF"
       ],
       "files": [
         {
@@ -5161,24 +5163,21 @@
           "path": "archive/MSC_CANDICE_2026-11-11/DISCH_1431.xls",
           "size": 517632,
           "sha": "45c4105b3b3e54b6a2a35b9da808eeb1c4d0e86c",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_CANDICE_2026-11-11/DISCH_1431.xls",
-          "added": "2026-11-12T07:49:00.312Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_CANDICE_2026-11-11/DISCH_1431.xls"
         },
         {
           "name": "LOAD_712.xls",
           "path": "archive/MSC_CANDICE_2026-11-11/LOAD_712.xls",
           "size": 342528,
           "sha": "c5360d1052fef4bede0bd9c057d31847af4d2d9e",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_CANDICE_2026-11-11/LOAD_712.xls",
-          "added": "2026-11-12T07:49:39.866Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_CANDICE_2026-11-11/LOAD_712.xls"
         },
         {
           "name": "MSC_CANDICE.pdf",
           "path": "archive/MSC_CANDICE_2026-11-11/MSC_CANDICE.pdf",
           "size": 255864,
           "sha": "91e31fc3e9dd6e5892eb8f327263a9785f8a619e",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_CANDICE_2026-11-11/MSC_CANDICE.pdf",
-          "added": "2026-11-12T07:49:55.642Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_CANDICE_2026-11-11/MSC_CANDICE.pdf"
         },
         {
           "name": "MSC_CANDICE_MSC_2026-11-11.xls",
@@ -5192,16 +5191,14 @@
           "path": "archive/MSC_CANDICE_2026-11-11/New_Marine.pdf",
           "size": 163874,
           "sha": "5ad7b33821e117e401e6eb0bb0dcb1a92038b36e",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_CANDICE_2026-11-11/New_Marine.pdf",
-          "added": "2026-11-12T07:53:42.766Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_CANDICE_2026-11-11/New_Marine.pdf"
         },
         {
           "name": "Storage_Report_MSC_CANDICE_MSC_2026-11-11.pdf",
           "path": "archive/MSC_CANDICE_2026-11-11/Storage_Report_MSC_CANDICE_MSC_2026-11-11.pdf",
           "size": 203467,
           "sha": "9516c41e06dac2e63bd134a9e4e9f8cfcb14a39e",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_CANDICE_2026-11-11/Storage_Report_MSC_CANDICE_MSC_2026-11-11.pdf",
-          "added": "2026-11-12T07:45:19.591Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_CANDICE_2026-11-11/Storage_Report_MSC_CANDICE_MSC_2026-11-11.pdf"
         }
       ],
       "filesCount": 6
@@ -8062,6 +8059,9 @@
       "name": "VAGA_MAERSK_2026-11-24",
       "path": "archive/VAGA_MAERSK_2026-11-24",
       "lines": [
+        "80",
+        "208",
+        "MAERSK.PDF",
         "MSK",
         "ONE"
       ],
@@ -8071,48 +8071,42 @@
           "path": "archive/VAGA_MAERSK_2026-11-24/DISCH_80.xls",
           "size": 77824,
           "sha": "ed3379929b9b1870df81e27388458d464c001e90",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/DISCH_80.xls",
-          "added": "2026-11-25T09:00:22.412Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/DISCH_80.xls"
         },
         {
           "name": "LOAD_208.xls",
           "path": "archive/VAGA_MAERSK_2026-11-24/LOAD_208.xls",
           "size": 139776,
           "sha": "8521071a224174322e64854f3d693d38c69d960b",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/LOAD_208.xls",
-          "added": "2026-11-25T09:00:29.578Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/LOAD_208.xls"
         },
         {
           "name": "Storage_Report_VAGA_MAERSK_MSK_2026-11-24.pdf",
           "path": "archive/VAGA_MAERSK_2026-11-24/Storage_Report_VAGA_MAERSK_MSK_2026-11-24.pdf",
           "size": 39436,
           "sha": "0a5ce99820f2bd2b56b36ec46c19343801bb2abe",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/Storage_Report_VAGA_MAERSK_MSK_2026-11-24.pdf",
-          "added": "2026-11-25T07:29:00.364Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/Storage_Report_VAGA_MAERSK_MSK_2026-11-24.pdf"
         },
         {
           "name": "VAGA_MAERSK.pdf",
           "path": "archive/VAGA_MAERSK_2026-11-24/VAGA_MAERSK.pdf",
           "size": 270552,
           "sha": "7272888a397469418398268caacc644fa3dc1365",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/VAGA_MAERSK.pdf",
-          "added": "2026-11-25T09:00:37.906Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/VAGA_MAERSK.pdf"
         },
         {
           "name": "VAGA_MAERSK_MSK_2026-11-24.xls",
           "path": "archive/VAGA_MAERSK_2026-11-24/VAGA_MAERSK_MSK_2026-11-24.xls",
           "size": 108544,
           "sha": "0b350028d2c351242de69b66ec0b1108e7f0a533",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/VAGA_MAERSK_MSK_2026-11-24.xls",
-          "added": "2026-11-25T07:28:46.601Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/VAGA_MAERSK_MSK_2026-11-24.xls"
         },
         {
           "name": "VAGA_MAERSK_ONE_2026-11-24.xls",
           "path": "archive/VAGA_MAERSK_2026-11-24/VAGA_MAERSK_ONE_2026-11-24.xls",
           "size": 271360,
           "sha": "c6aeba2179c537f9d41327a6232c89152fe098df",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/VAGA_MAERSK_ONE_2026-11-24.xls",
-          "added": "2026-11-25T07:33:07.043Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/VAGA_MAERSK_ONE_2026-11-24.xls"
         }
       ],
       "filesCount": 6
@@ -10404,9 +10398,26 @@
       "name": "YOSOR_1_2026-12-13",
       "path": "archive/YOSOR_1_2026-12-13",
       "lines": [
-        "ALP"
+        "ALP",
+        "MOH"
       ],
       "files": [
+        {
+          "name": "Storage_Report_YOSOR_1_ALP_2026-12-13.pdf",
+          "path": "archive/YOSOR_1_2026-12-13/Storage_Report_YOSOR_1_ALP_2026-12-13.pdf",
+          "size": 27926,
+          "sha": "81f1b5cc140adcfc9a900889d3c83b043571b239",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YOSOR_1_2026-12-13/Storage_Report_YOSOR_1_ALP_2026-12-13.pdf",
+          "added": "2026-12-13T08:58:51.335Z"
+        },
+        {
+          "name": "Storage_Report_YOSOR_1_MOH_2026-12-13.pdf",
+          "path": "archive/YOSOR_1_2026-12-13/Storage_Report_YOSOR_1_MOH_2026-12-13.pdf",
+          "size": 34031,
+          "sha": "498840a98fdbee86505ef505a2fb70f04462f25d",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YOSOR_1_2026-12-13/Storage_Report_YOSOR_1_MOH_2026-12-13.pdf",
+          "added": "2026-12-13T08:59:38.625Z"
+        },
         {
           "name": "YOSOR_1_ALP_2026-12-13.xls",
           "path": "archive/YOSOR_1_2026-12-13/YOSOR_1_ALP_2026-12-13.xls",
@@ -10414,9 +10425,17 @@
           "sha": "1422594db6a3ae0d868151619527c7b081d04c7c",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YOSOR_1_2026-12-13/YOSOR_1_ALP_2026-12-13.xls",
           "added": "2026-12-13T08:58:29.548Z"
+        },
+        {
+          "name": "YOSOR_1_MOH_2026-12-13.xls",
+          "path": "archive/YOSOR_1_2026-12-13/YOSOR_1_MOH_2026-12-13.xls",
+          "size": 219136,
+          "sha": "e893019224ff639d55f1686fb1503354cbcc7c0e",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YOSOR_1_2026-12-13/YOSOR_1_MOH_2026-12-13.xls",
+          "added": "2026-12-13T08:59:21.881Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 4
     },
     {
       "name": "ZAGOR_2026-12-07",
