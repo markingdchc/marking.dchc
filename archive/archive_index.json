@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T08:05:21.264Z",
+  "lastUpdated": "2026-12-13T08:58:34.118Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -1238,6 +1238,22 @@
           "added": "2026-12-13T07:30:34.416Z"
         },
         {
+          "name": "DISCH_298.xls",
+          "path": "archive/ATETI_2026-12-13/DISCH_298.xls",
+          "size": 149504,
+          "sha": "9195283c5c875e494e9154f77937c5df6a903a5d",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ATETI_2026-12-13/DISCH_298.xls",
+          "added": "2026-12-13T08:05:09.821Z"
+        },
+        {
+          "name": "LOAD_534.xls",
+          "path": "archive/ATETI_2026-12-13/LOAD_534.xls",
+          "size": 280576,
+          "sha": "76f32134db110a09624356a322ba43cbaa910325",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ATETI_2026-12-13/LOAD_534.xls",
+          "added": "2026-12-13T08:05:18.950Z"
+        },
+        {
           "name": "Storage_Report_ATETI_MSC_2026-12-13.pdf",
           "path": "archive/ATETI_2026-12-13/Storage_Report_ATETI_MSC_2026-12-13.pdf",
           "size": 161723,
@@ -1246,7 +1262,7 @@
           "added": "2026-12-13T07:30:50.552Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 5
     },
     {
       "name": "ATHENA_2026-10-08",
@@ -10383,6 +10399,24 @@
         }
       ],
       "filesCount": 4
+    },
+    {
+      "name": "YOSOR_1_2026-12-13",
+      "path": "archive/YOSOR_1_2026-12-13",
+      "lines": [
+        "ALP"
+      ],
+      "files": [
+        {
+          "name": "YOSOR_1_ALP_2026-12-13.xls",
+          "path": "archive/YOSOR_1_2026-12-13/YOSOR_1_ALP_2026-12-13.xls",
+          "size": 63488,
+          "sha": "1422594db6a3ae0d868151619527c7b081d04c7c",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YOSOR_1_2026-12-13/YOSOR_1_ALP_2026-12-13.xls",
+          "added": "2026-12-13T08:58:29.548Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "ZAGOR_2026-12-07",
