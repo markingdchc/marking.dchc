@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T09:08:08.748Z",
+  "lastUpdated": "2026-12-13T09:08:21.690Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -334,6 +334,14 @@
       ],
       "files": [
         {
+          "name": "ADMIRAL_SUN.pdf",
+          "path": "archive/ADMIRAL_SUN_2026-12-13/ADMIRAL_SUN.pdf",
+          "size": 270638,
+          "sha": "1b2caf566b8debe8b942dedd8fdf600d55c5271a",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ADMIRAL_SUN_2026-12-13/ADMIRAL_SUN.pdf",
+          "added": "2026-12-13T09:07:54.123Z"
+        },
+        {
           "name": "ADMIRAL_SUN_ONE_2026-12-13.xls",
           "path": "archive/ADMIRAL_SUN_2026-12-13/ADMIRAL_SUN_ONE_2026-12-13.xls",
           "size": 313344,
@@ -348,6 +356,14 @@
           "sha": "e530310413b71b19b77e21df35c82463eac1c564",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ADMIRAL_SUN_2026-12-13/ADMIRAL_SUN_YML_2026-12-13.xls",
           "added": "2026-12-13T09:04:44.199Z"
+        },
+        {
+          "name": "DISCH_368.xls",
+          "path": "archive/ADMIRAL_SUN_2026-12-13/DISCH_368.xls",
+          "size": 174592,
+          "sha": "38f083494cf3b8315633d9e5258aedd5b3600573",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ADMIRAL_SUN_2026-12-13/DISCH_368.xls",
+          "added": "2026-12-13T09:08:16.649Z"
         },
         {
           "name": "Storage_Report_ADMIRAL_SUN_ONE_2026-12-13.pdf",
@@ -366,7 +382,7 @@
           "added": "2026-12-13T09:04:58.289Z"
         }
       ],
-      "filesCount": 4
+      "filesCount": 6
     },
     {
       "name": "AL_SEEF_2026-10-10",
