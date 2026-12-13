@@ -1,0 +1,18 @@
+{
+  "shipName": "UAFL_RACER",
+  "date": "2026-12-11",
+  "lastUpdate": "2026-12-13T10:22:13.438Z",
+  "lines": [
+    "OOCL"
+  ],
+  "documents": [],
+  "history": {
+    "UAFL_RACER_OOCL_2026-12-11.xls": [
+      {
+        "t": "2026-12-13T10:22:14.252Z",
+        "a": "add",
+        "u": "motea"
+      }
+    ]
+  }
+}
