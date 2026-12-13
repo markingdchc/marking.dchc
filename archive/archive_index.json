@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T10:28:33.450Z",
+  "lastUpdated": "2026-12-13T10:46:53.897Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -8125,6 +8125,22 @@
       ],
       "files": [
         {
+          "name": "DISCH_304.xls",
+          "path": "archive/UAFL_RACER_2026-12-11/DISCH_304.xls",
+          "size": 152576,
+          "sha": "dd97182350576e5fd42edc60a961eefd68bf0733",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/UAFL_RACER_2026-12-11/DISCH_304.xls",
+          "added": "2026-12-13T10:46:48.375Z"
+        },
+        {
+          "name": "Storage_Report_UAFL_RACER_COS_COE_2026-12-11.pdf",
+          "path": "archive/UAFL_RACER_2026-12-11/Storage_Report_UAFL_RACER_COS_COE_2026-12-11.pdf",
+          "size": 129722,
+          "sha": "bcb628be505a2b723f0e0efef91fa783c8704675",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/UAFL_RACER_2026-12-11/Storage_Report_UAFL_RACER_COS_COE_2026-12-11.pdf",
+          "added": "2026-12-13T10:28:30.960Z"
+        },
+        {
           "name": "Storage_Report_UAFL_RACER_OOCL_2026-12-11.pdf",
           "path": "archive/UAFL_RACER_2026-12-11/Storage_Report_UAFL_RACER_OOCL_2026-12-11.pdf",
           "size": 32522,
@@ -8149,7 +8165,7 @@
           "added": "2026-12-13T10:22:14.252Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 5
     },
     {
       "name": "VAGA_MAERSK_2026-10-20",
