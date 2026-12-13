@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T09:12:41.429Z",
+  "lastUpdated": "2026-12-13T07:30:38.457Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -1213,6 +1213,24 @@
         }
       ],
       "filesCount": 7
+    },
+    {
+      "name": "ATETI_2026-12-13",
+      "path": "archive/ATETI_2026-12-13",
+      "lines": [
+        "MSC"
+      ],
+      "files": [
+        {
+          "name": "ATETI_MSC_2026-12-13.xls",
+          "path": "archive/ATETI_2026-12-13/ATETI_MSC_2026-12-13.xls",
+          "size": 942592,
+          "sha": "cbcf45cc3d7c6fb99e2fb1f7f0986d0affa5ee8e",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ATETI_2026-12-13/ATETI_MSC_2026-12-13.xls",
+          "added": "2026-12-13T07:30:34.416Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "ATHENA_2026-10-08",
