@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T09:05:02.572Z",
+  "lastUpdated": "2026-12-13T09:07:04.926Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -3561,6 +3561,15 @@
       "filesCount": 6
     },
     {
+      "name": "HALO_2026-12-12",
+      "path": "archive/HALO_2026-12-12",
+      "lines": [
+        "TCS"
+      ],
+      "files": [],
+      "filesCount": 0
+    },
+    {
       "name": "INCHON_TRADER_2026-11-15",
       "path": "archive/INCHON_TRADER_2026-11-15",
       "lines": [
@@ -4436,10 +4445,7 @@
       "name": "LI_DA_XING_2026-11-15",
       "path": "archive/LI_DA_XING_2026-11-15",
       "lines": [
-        "163",
-        "DA",
-        "SLG",
-        "153"
+        "SLG"
       ],
       "files": [
         {
@@ -4447,35 +4453,40 @@
           "path": "archive/LI_DA_XING_2026-11-15/DISCH_163.xls",
           "size": 105984,
           "sha": "f3bd2ec8f73dd5da20f7ae8681cff9cae227e9da",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/LI_DA_XING_2026-11-15/DISCH_163.xls"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/LI_DA_XING_2026-11-15/DISCH_163.xls",
+          "added": "2026-11-16T11:31:10.991Z"
         },
         {
           "name": "LI_DA_XING.pdf",
           "path": "archive/LI_DA_XING_2026-11-15/LI_DA_XING.pdf",
           "size": 268281,
           "sha": "4cf757fcede48455ec2d321218c40b2f364ab8b8",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/LI_DA_XING_2026-11-15/LI_DA_XING.pdf"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/LI_DA_XING_2026-11-15/LI_DA_XING.pdf",
+          "added": "2026-11-16T11:31:17.901Z"
         },
         {
           "name": "LI_DA_XING_SLG_2026-11-15.xls",
           "path": "archive/LI_DA_XING_2026-11-15/LI_DA_XING_SLG_2026-11-15.xls",
           "size": 182784,
           "sha": "5e5da2e38ea838ac6d8bb9a2887065b4f2f5e632",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/LI_DA_XING_2026-11-15/LI_DA_XING_SLG_2026-11-15.xls"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/LI_DA_XING_2026-11-15/LI_DA_XING_SLG_2026-11-15.xls",
+          "added": "2026-11-16T11:27:57.580Z"
         },
         {
           "name": "LOAD_153.xls",
           "path": "archive/LI_DA_XING_2026-11-15/LOAD_153.xls",
           "size": 115712,
           "sha": "b5feda3570da616441592f5cf0b0e7d234133817",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/LI_DA_XING_2026-11-15/LOAD_153.xls"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/LI_DA_XING_2026-11-15/LOAD_153.xls",
+          "added": "2026-11-16T11:31:24.935Z"
         },
         {
           "name": "Storage_Report_LI_DA_XING_SLG_2026-11-15.pdf",
           "path": "archive/LI_DA_XING_2026-11-15/Storage_Report_LI_DA_XING_SLG_2026-11-15.pdf",
           "size": 55105,
           "sha": "2b07848007f4da0b5565190e62c08ae88983e350",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/LI_DA_XING_2026-11-15/Storage_Report_LI_DA_XING_SLG_2026-11-15.pdf"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/LI_DA_XING_2026-11-15/Storage_Report_LI_DA_XING_SLG_2026-11-15.pdf",
+          "added": "2026-11-16T11:28:11.902Z"
         }
       ],
       "filesCount": 5
