@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T09:05:38.217Z",
+  "lastUpdated": "2026-12-14T09:18:42.467Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -6594,6 +6594,22 @@
           "added": "2026-12-14T09:04:36.898Z"
         },
         {
+          "name": "LOAD_188.xls",
+          "path": "archive/NORDLUCHS_2026-12-14/LOAD_188.xls",
+          "size": 131072,
+          "sha": "c0bca5ddb25fb3e4b9e79e3a7cdd0ebc800bcfcc",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-14/LOAD_188.xls",
+          "added": "2026-12-14T09:04:50.498Z"
+        },
+        {
+          "name": "NORDLUCHS.pdf",
+          "path": "archive/NORDLUCHS_2026-12-14/NORDLUCHS.pdf",
+          "size": 287474,
+          "sha": "332fd08a272e85977c64a03d34dfed81f8bd8439",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-14/NORDLUCHS.pdf",
+          "added": "2026-12-14T09:05:32.915Z"
+        },
+        {
           "name": "NORDLUCHS_COS_COE_2026-12-14.xls",
           "path": "archive/NORDLUCHS_2026-12-14/NORDLUCHS_COS_COE_2026-12-14.xls",
           "size": 356864,
@@ -6626,7 +6642,7 @@
           "added": "2026-12-14T09:03:51.696Z"
         }
       ],
-      "filesCount": 5
+      "filesCount": 7
     },
     {
       "name": "OCEAN_LEADER_2026-11-03",
@@ -8534,6 +8550,24 @@
         }
       ],
       "filesCount": 7
+    },
+    {
+      "name": "VAYENGA_MAERSK_2026-12-13",
+      "path": "archive/VAYENGA_MAERSK_2026-12-13",
+      "lines": [
+        "MSK"
+      ],
+      "files": [
+        {
+          "name": "VAYENGA_MAERSK_MSK_2026-12-13.xls",
+          "path": "archive/VAYENGA_MAERSK_2026-12-13/VAYENGA_MAERSK_MSK_2026-12-13.xls",
+          "size": 108544,
+          "sha": "37f874aa3d82678bbec5a44dad234f9ad781cb86",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAYENGA_MAERSK_2026-12-13/VAYENGA_MAERSK_MSK_2026-12-13.xls",
+          "added": "2026-12-14T09:18:20.231Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "VENTO_DI_BORA_2026-10-11",
