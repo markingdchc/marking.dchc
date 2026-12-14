@@ -39,6 +39,11 @@
         "t": "2026-12-14T07:30:53.677Z",
         "a": "add",
         "u": "motea"
+      },
+      {
+        "t": "2026-12-14T08:41:57.200Z",
+        "a": "delete",
+        "u": "motea"
       }
     ],
     "_versions/v2/JOHANNES_MAERSK_ONE_2026-12-13.xls": [
