@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T12:05:14.716Z",
+  "lastUpdated": "2026-12-14T12:25:14.580Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -9125,7 +9125,23 @@
           "added": "2026-12-12T08:40:21.977Z"
         }
       ],
-      "filesCount": 6
+      "filesCount": 6,
+      "versions": [
+        {
+          "n": 2,
+          "files": [
+            {
+              "name": "YM_TRIUMPH_HMM_2026-12-10.xls",
+              "path": "archive/YM_TRIUMPH_2026-12-10/_versions/v2/YM_TRIUMPH_HMM_2026-12-10.xls",
+              "size": 148480,
+              "sha": "9f8d906a85f3f4cf23d81a9a66927029b961e660",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRIUMPH_2026-12-10/_versions/v2/YM_TRIUMPH_HMM_2026-12-10.xls"
+            }
+          ],
+          "t": "2026-12-14T12:25:10.868Z",
+          "u": "المدير العام"
+        }
+      ]
     },
     {
       "name": "YM_TRUTH_2026-12-04",
