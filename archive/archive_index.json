@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T09:18:42.467Z",
+  "lastUpdated": "2026-12-14T09:19:47.392Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -8559,6 +8559,14 @@
       ],
       "files": [
         {
+          "name": "Storage_Report_VAYENGA_MAERSK_MSK_2026-12-13.pdf",
+          "path": "archive/VAYENGA_MAERSK_2026-12-13/Storage_Report_VAYENGA_MAERSK_MSK_2026-12-13.pdf",
+          "size": 45613,
+          "sha": "5dc65d17edd5449b3a2ffa84e1d69d5bd8c1e887",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAYENGA_MAERSK_2026-12-13/Storage_Report_VAYENGA_MAERSK_MSK_2026-12-13.pdf",
+          "added": "2026-12-14T09:19:39.249Z"
+        },
+        {
           "name": "VAYENGA_MAERSK_MSK_2026-12-13.xls",
           "path": "archive/VAYENGA_MAERSK_2026-12-13/VAYENGA_MAERSK_MSK_2026-12-13.xls",
           "size": 108544,
@@ -8567,7 +8575,7 @@
           "added": "2026-12-14T09:18:20.231Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 2
     },
     {
       "name": "VENTO_DI_BORA_2026-10-11",
