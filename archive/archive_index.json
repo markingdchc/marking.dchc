@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T08:51:41.689Z",
+  "lastUpdated": "2026-12-14T08:59:30.402Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -3881,6 +3881,14 @@
           "added": "2026-12-14T08:51:18.605Z"
         },
         {
+          "name": "JOHANNES_MAERSK.pdf",
+          "path": "archive/JOHANNES_MAERSK_2026-12-13/JOHANNES_MAERSK.pdf",
+          "size": 271376,
+          "sha": "3489ad1f703df1ff9d98c4583352df0e8870cd56",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JOHANNES_MAERSK_2026-12-13/JOHANNES_MAERSK.pdf",
+          "added": "2026-12-14T08:51:27.235Z"
+        },
+        {
           "name": "JOHANNES_MAERSK_MSK_2026-12-13.xls",
           "path": "archive/JOHANNES_MAERSK_2026-12-13/JOHANNES_MAERSK_MSK_2026-12-13.xls",
           "size": 84480,
@@ -3895,6 +3903,14 @@
           "sha": "0481e6985704120e9866f365d25a0b739d0a5404",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JOHANNES_MAERSK_2026-12-13/JOHANNES_MAERSK_ONE_2026-12-13.xls",
           "added": "2026-12-14T07:30:35.282Z"
+        },
+        {
+          "name": "LOAD_114.xls",
+          "path": "archive/JOHANNES_MAERSK_2026-12-13/LOAD_114.xls",
+          "size": 100864,
+          "sha": "cad3d9401d3b5f9e892cf28f75b4b8ee2e52e735",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JOHANNES_MAERSK_2026-12-13/LOAD_114.xls",
+          "added": "2026-12-14T08:51:37.733Z"
         },
         {
           "name": "Storage_Report_JOHANNES_MAERSK_MSK_2026-12-13.pdf",
@@ -3913,7 +3929,7 @@
           "added": "2026-12-14T07:30:53.677Z"
         }
       ],
-      "filesCount": 5
+      "filesCount": 7
     },
     {
       "name": "JOLLY_VERDE_2026-10-26",
@@ -6560,6 +6576,24 @@
         }
       ],
       "filesCount": 12
+    },
+    {
+      "name": "NORDLUCHS_2026-12-14",
+      "path": "archive/NORDLUCHS_2026-12-14",
+      "lines": [
+        "COS_COE"
+      ],
+      "files": [
+        {
+          "name": "NORDLUCHS_COS_COE_2026-12-14.xls",
+          "path": "archive/NORDLUCHS_2026-12-14/NORDLUCHS_COS_COE_2026-12-14.xls",
+          "size": 356864,
+          "sha": "1b5302909d43dba1d572ca0f99cdbb3168d5148e",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-14/NORDLUCHS_COS_COE_2026-12-14.xls",
+          "added": "2026-12-14T08:59:25.711Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "OCEAN_LEADER_2026-11-03",
