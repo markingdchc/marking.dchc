@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T09:03:54.644Z",
+  "lastUpdated": "2026-12-14T09:04:49.970Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -6586,6 +6586,14 @@
       ],
       "files": [
         {
+          "name": "DISCH_269.xls",
+          "path": "archive/NORDLUCHS_2026-12-14/DISCH_269.xls",
+          "size": 140800,
+          "sha": "2c65b350ceecf1c659e6bed2d2f2cafd21b4d43b",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-14/DISCH_269.xls",
+          "added": "2026-12-14T09:04:36.898Z"
+        },
+        {
           "name": "NORDLUCHS_COS_COE_2026-12-14.xls",
           "path": "archive/NORDLUCHS_2026-12-14/NORDLUCHS_COS_COE_2026-12-14.xls",
           "size": 356864,
@@ -6608,9 +6616,17 @@
           "sha": "8dfeef04215b7a0cde70140c3dfbd1e99584baa3",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-14/Storage_Report_NORDLUCHS_COS_COE_2026-12-14.pdf",
           "added": "2026-12-14T08:59:52.204Z"
+        },
+        {
+          "name": "Storage_Report_NORDLUCHS_OOCL_2026-12-14.pdf",
+          "path": "archive/NORDLUCHS_2026-12-14/Storage_Report_NORDLUCHS_OOCL_2026-12-14.pdf",
+          "size": 32832,
+          "sha": "d9dc6f7d3b28f848c0efbbdbef5d42f83b27198e",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-14/Storage_Report_NORDLUCHS_OOCL_2026-12-14.pdf",
+          "added": "2026-12-14T09:03:51.696Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 5
     },
     {
       "name": "OCEAN_LEADER_2026-11-03",
