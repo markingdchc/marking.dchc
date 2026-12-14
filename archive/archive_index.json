@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T10:21:19.254Z",
+  "lastUpdated": "2026-12-14T10:43:27.549Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -8560,6 +8560,14 @@
       ],
       "files": [
         {
+          "name": "DISCH_72.xls",
+          "path": "archive/VAYENGA_MAERSK_2026-12-13/DISCH_72.xls",
+          "size": 84992,
+          "sha": "863f8f3e8890f4c9cbda9d46fec2c8ef6ead6910",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAYENGA_MAERSK_2026-12-13/DISCH_72.xls",
+          "added": "2026-12-14T10:43:22.774Z"
+        },
+        {
           "name": "Storage_Report_VAYENGA_MAERSK_MSK_2026-12-13.pdf",
           "path": "archive/VAYENGA_MAERSK_2026-12-13/Storage_Report_VAYENGA_MAERSK_MSK_2026-12-13.pdf",
           "size": 45613,
@@ -8592,7 +8600,7 @@
           "added": "2026-12-14T10:19:16.342Z"
         }
       ],
-      "filesCount": 4
+      "filesCount": 5
     },
     {
       "name": "VENTO_DI_BORA_2026-10-11",
