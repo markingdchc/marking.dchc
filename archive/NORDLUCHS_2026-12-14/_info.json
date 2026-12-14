@@ -1,0 +1,18 @@
+{
+  "shipName": "NORDLUCHS",
+  "date": "2026-12-14",
+  "lastUpdate": "2026-12-14T08:59:25.265Z",
+  "lines": [
+    "COS_COE"
+  ],
+  "documents": [],
+  "history": {
+    "NORDLUCHS_COS_COE_2026-12-14.xls": [
+      {
+        "t": "2026-12-14T08:59:25.711Z",
+        "a": "add",
+        "u": "Hazem Eid"
+      }
+    ]
+  }
+}
