@@ -1,7 +1,7 @@
 {
   "shipName": "VERSA_SPIRIT",
   "date": "2026-12-10",
-  "lastUpdate": "2026-12-12T09:11:09.088Z",
+  "lastUpdate": "2026-12-14T11:52:48.155Z",
   "lines": [
     "MOH"
   ],
@@ -16,6 +16,11 @@
       {
         "t": "2026-12-14T11:50:03.704Z",
         "a": "delete",
+        "u": "Ahmed Dawoud"
+      },
+      {
+        "t": "2026-12-14T11:52:48.641Z",
+        "a": "add",
         "u": "Ahmed Dawoud"
       }
     ],
