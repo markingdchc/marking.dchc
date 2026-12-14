@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T08:47:32.119Z",
+  "lastUpdated": "2026-12-14T08:49:02.126Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -465,7 +465,10 @@
       "name": "ANITA_A_2026-10-08",
       "path": "archive/ANITA_A_2026-10-08",
       "lines": [
-        "WSHI"
+        "A",
+        "WSHI",
+        "151",
+        "4"
       ],
       "files": [
         {
@@ -1114,8 +1117,11 @@
       "name": "AS_SELINA_2026-10-11",
       "path": "archive/AS_SELINA_2026-10-11",
       "lines": [
+        "SELINA.PDF",
         "MSK",
-        "ONE"
+        "ONE",
+        "445",
+        "397"
       ],
       "files": [
         {
@@ -1220,8 +1226,11 @@
       "name": "AS_SELINA_2026-11-24",
       "path": "archive/AS_SELINA_2026-11-24",
       "lines": [
+        "SELINA.PDF",
         "MSK",
-        "ONE"
+        "ONE",
+        "352",
+        "160"
       ],
       "files": [
         {
@@ -1229,8 +1238,7 @@
           "path": "archive/AS_SELINA_2026-11-24/AS_SELINA.pdf",
           "size": 270541,
           "sha": "c341afbcdbfd52fbbb27993dc756deec754059b7",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/AS_SELINA_2026-11-24/AS_SELINA.pdf",
-          "added": "2026-11-25T07:30:42.660Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/AS_SELINA_2026-11-24/AS_SELINA.pdf"
         },
         {
           "name": "AS_SELINA_MSK_2026-11-24.xls",
@@ -1251,32 +1259,28 @@
           "path": "archive/AS_SELINA_2026-11-24/DISCH_352.xls",
           "size": 167936,
           "sha": "7bbc0dd9633f00980df664286bcd3b4d019481f5",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/AS_SELINA_2026-11-24/DISCH_352.xls",
-          "added": "2026-11-25T07:31:23.335Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/AS_SELINA_2026-11-24/DISCH_352.xls"
         },
         {
           "name": "LOAD_160.xls",
           "path": "archive/AS_SELINA_2026-11-24/LOAD_160.xls",
           "size": 121344,
           "sha": "a3c72b72f27870e9982c7abcaa76b118abc883f0",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/AS_SELINA_2026-11-24/LOAD_160.xls",
-          "added": "2026-11-25T08:01:20.665Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/AS_SELINA_2026-11-24/LOAD_160.xls"
         },
         {
           "name": "Storage_Report_AS_SELINA_MSK_2026-11-24.pdf",
           "path": "archive/AS_SELINA_2026-11-24/Storage_Report_AS_SELINA_MSK_2026-11-24.pdf",
           "size": 31412,
           "sha": "bec5db10fd3ecc313f696280359ab68d37722140",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/AS_SELINA_2026-11-24/Storage_Report_AS_SELINA_MSK_2026-11-24.pdf",
-          "added": "2026-11-25T07:26:52.254Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/AS_SELINA_2026-11-24/Storage_Report_AS_SELINA_MSK_2026-11-24.pdf"
         },
         {
           "name": "Storage_Report_AS_SELINA_ONE_2026-11-24.pdf",
           "path": "archive/AS_SELINA_2026-11-24/Storage_Report_AS_SELINA_ONE_2026-11-24.pdf",
           "size": 74488,
           "sha": "5dde9db439f8dd82004652c3be95c0fd48cc28ce",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/AS_SELINA_2026-11-24/Storage_Report_AS_SELINA_ONE_2026-11-24.pdf",
-          "added": "2026-11-25T07:27:51.528Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/AS_SELINA_2026-11-24/Storage_Report_AS_SELINA_ONE_2026-11-24.pdf"
         }
       ],
       "filesCount": 7
@@ -1380,7 +1384,8 @@
       "name": "ATHENA_2026-10-21",
       "path": "archive/ATHENA_2026-10-21",
       "lines": [
-        "ONE"
+        "ONE",
+        "115"
       ],
       "files": [
         {
@@ -1529,7 +1534,9 @@
       "name": "ATHENA_2026-12-01",
       "path": "archive/ATHENA_2026-12-01",
       "lines": [
-        "ONE"
+        "ONE",
+        "335",
+        "13"
       ],
       "files": [
         {
@@ -1537,40 +1544,35 @@
           "path": "archive/ATHENA_2026-12-01/ATHENA.pdf",
           "size": 253273,
           "sha": "4e06d2a248f30482576fd057f553262cce929296",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ATHENA_2026-12-01/ATHENA.pdf",
-          "added": "2026-12-01T08:21:56.287Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ATHENA_2026-12-01/ATHENA.pdf"
         },
         {
           "name": "ATHENA_ONE_2026-12-01.xls",
           "path": "archive/ATHENA_2026-12-01/ATHENA_ONE_2026-12-01.xls",
           "size": 64000,
           "sha": "3d1349dd993ed52d003a74a17c028307e6fdd510",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ATHENA_2026-12-01/ATHENA_ONE_2026-12-01.xls",
-          "added": "2026-12-01T08:12:15.192Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ATHENA_2026-12-01/ATHENA_ONE_2026-12-01.xls"
         },
         {
           "name": "DISCH_335.xls",
           "path": "archive/ATHENA_2026-12-01/DISCH_335.xls",
           "size": 162304,
           "sha": "a90dfd89324ae0a88fb4e5567d368ee02e38fa24",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ATHENA_2026-12-01/DISCH_335.xls",
-          "added": "2026-12-01T08:22:26.115Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ATHENA_2026-12-01/DISCH_335.xls"
         },
         {
           "name": "LOAD_13.xls",
           "path": "archive/ATHENA_2026-12-01/LOAD_13.xls",
           "size": 55296,
           "sha": "0a4fffd6d4c077b0c0e5380b8667e17d93ec69f9",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ATHENA_2026-12-01/LOAD_13.xls",
-          "added": "2026-12-01T08:23:04.086Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ATHENA_2026-12-01/LOAD_13.xls"
         },
         {
           "name": "Storage_Report_ATHENA_ONE_2026-12-01.pdf",
           "path": "archive/ATHENA_2026-12-01/Storage_Report_ATHENA_ONE_2026-12-01.pdf",
           "size": 26168,
           "sha": "4bbfeb6a1e4096a6f48fb1ef5565b67a4dcf0a39",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ATHENA_2026-12-01/Storage_Report_ATHENA_ONE_2026-12-01.pdf",
-          "added": "2026-12-01T08:12:39.949Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ATHENA_2026-12-01/Storage_Report_ATHENA_ONE_2026-12-01.pdf"
         }
       ],
       "filesCount": 5
@@ -2361,9 +2363,12 @@
       "name": "EGY_SKY_2026-10-13",
       "path": "archive/EGY_SKY_2026-10-13",
       "lines": [
+        "SKY.PDF",
         "HLC",
         "ONE",
-        "YML"
+        "YML",
+        "37",
+        "71"
       ],
       "files": [
         {
@@ -3941,8 +3946,11 @@
       "name": "JONA_SOPHIE_2026-10-02",
       "path": "archive/JONA_SOPHIE_2026-10-02",
       "lines": [
+        "98",
+        "SOPHIE.PDF",
         "HLC",
-        "ZIM"
+        "ZIM",
+        "128"
       ],
       "files": [
         {
@@ -4403,8 +4411,11 @@
       "name": "JONA_SOPHIE_2026-12-04",
       "path": "archive/JONA_SOPHIE_2026-12-04",
       "lines": [
+        "447",
+        "SOPHIE.PDF",
         "HLC",
-        "ZIM"
+        "ZIM",
+        "248"
       ],
       "files": [
         {
@@ -4412,48 +4423,42 @@
           "path": "archive/JONA_SOPHIE_2026-12-04/DISCH_447.xls",
           "size": 198656,
           "sha": "1cb2ebd0b929dc6229636aebd24c3b7cfd5b3404",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-04/DISCH_447.xls",
-          "added": "2026-12-05T07:20:25.561Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-04/DISCH_447.xls"
         },
         {
           "name": "JONA_SOPHIE.pdf",
           "path": "archive/JONA_SOPHIE_2026-12-04/JONA_SOPHIE.pdf",
           "size": 271057,
           "sha": "b619c57a9d404475399dcaa33e88945d953986c4",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-04/JONA_SOPHIE.pdf",
-          "added": "2026-12-05T07:20:39.864Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-04/JONA_SOPHIE.pdf"
         },
         {
           "name": "JONA_SOPHIE_HLC_2026-12-04.xls",
           "path": "archive/JONA_SOPHIE_2026-12-04/JONA_SOPHIE_HLC_2026-12-04.xls",
           "size": 74240,
           "sha": "4163c0302bd69811c2830bab8eaf9c146c9aad24",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-04/JONA_SOPHIE_HLC_2026-12-04.xls",
-          "added": "2026-12-05T07:09:38.341Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-04/JONA_SOPHIE_HLC_2026-12-04.xls"
         },
         {
           "name": "JONA_SOPHIE_ZIM_2026-12-04.xls",
           "path": "archive/JONA_SOPHIE_2026-12-04/JONA_SOPHIE_ZIM_2026-12-04.xls",
           "size": 237056,
           "sha": "e5d6c6e5bbce7350c579df5af581586993f229f0",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-04/JONA_SOPHIE_ZIM_2026-12-04.xls",
-          "added": "2026-12-05T07:18:25.138Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-04/JONA_SOPHIE_ZIM_2026-12-04.xls"
         },
         {
           "name": "LOAD_248.xls",
           "path": "archive/JONA_SOPHIE_2026-12-04/LOAD_248.xls",
           "size": 152064,
           "sha": "56917db42ff329865dffd5f6f0b54ce6075c4839",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-04/LOAD_248.xls",
-          "added": "2026-12-05T07:21:27.578Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-04/LOAD_248.xls"
         },
         {
           "name": "Storage_Report_JONA_SOPHIE_ZIM_2026-12-04.pdf",
           "path": "archive/JONA_SOPHIE_2026-12-04/Storage_Report_JONA_SOPHIE_ZIM_2026-12-04.pdf",
           "size": 32292,
           "sha": "6b1646e0eab05fcdf928be77fd123d76f2fdd17f",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-04/Storage_Report_JONA_SOPHIE_ZIM_2026-12-04.pdf",
-          "added": "2026-12-05T07:19:24.836Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-04/Storage_Report_JONA_SOPHIE_ZIM_2026-12-04.pdf"
         }
       ],
       "filesCount": 6
@@ -4683,6 +4688,8 @@
       "name": "MARLA_TIGER_2026-10-27",
       "path": "archive/MARLA_TIGER_2026-10-27",
       "lines": [
+        "124",
+        "TIGER",
         "ZIM"
       ],
       "files": [
@@ -4712,8 +4719,7 @@
           "path": "archive/MARLA_TIGER_2026-10-27/Storage_Report_MARLA_TIGER_ZIM_2026-10-27.pdf",
           "size": 65113,
           "sha": "6c29ee2b2204063cd2b35ec3f6d433c2cf1e7b34",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MARLA_TIGER_2026-10-27/Storage_Report_MARLA_TIGER_ZIM_2026-10-27.pdf",
-          "added": "2026-11-08T15:03:12.732Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MARLA_TIGER_2026-10-27/Storage_Report_MARLA_TIGER_ZIM_2026-10-27.pdf"
         }
       ],
       "filesCount": 4
@@ -5433,6 +5439,9 @@
       "name": "MSC_DENMARK_VI_2026-10-05",
       "path": "archive/MSC_DENMARK_VI_2026-10-05",
       "lines": [
+        "158",
+        "505",
+        "DENMARK",
         "MSC"
       ],
       "files": [
@@ -5502,6 +5511,9 @@
       "name": "MSC_LAURA_2026-10-19",
       "path": "archive/MSC_LAURA_2026-10-19",
       "lines": [
+        "57",
+        "899",
+        "LAURA.PDF",
         "MSC"
       ],
       "files": [
@@ -5698,6 +5710,9 @@
       "name": "MSC_MOMBASA_2026-11-24",
       "path": "archive/MSC_MOMBASA_2026-11-24",
       "lines": [
+        "660",
+        "705",
+        "MOMBASA.PDF",
         "MSC"
       ],
       "files": [
@@ -5706,24 +5721,21 @@
           "path": "archive/MSC_MOMBASA_2026-11-24/DISCH_660.xls",
           "size": 269824,
           "sha": "b6fd933099673abfbbd23a9208b90ac125fbf7eb",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_MOMBASA_2026-11-24/DISCH_660.xls",
-          "added": "2026-11-25T07:23:34.031Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_MOMBASA_2026-11-24/DISCH_660.xls"
         },
         {
           "name": "LOAD_705.xls",
           "path": "archive/MSC_MOMBASA_2026-11-24/LOAD_705.xls",
           "size": 352768,
           "sha": "b7934144914e6374da6234e89c4ca7938c0ab3ca",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_MOMBASA_2026-11-24/LOAD_705.xls",
-          "added": "2026-11-25T07:23:53.668Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_MOMBASA_2026-11-24/LOAD_705.xls"
         },
         {
           "name": "MSC_MOMBASA.pdf",
           "path": "archive/MSC_MOMBASA_2026-11-24/MSC_MOMBASA.pdf",
           "size": 259500,
           "sha": "f463cc476705e0dc51c7c753d99295a2aed631c0",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_MOMBASA_2026-11-24/MSC_MOMBASA.pdf",
-          "added": "2026-11-25T07:24:03.140Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_MOMBASA_2026-11-24/MSC_MOMBASA.pdf"
         },
         {
           "name": "MSC_MOMBASA_MSC_2026-11-24.xls",
@@ -5737,8 +5749,7 @@
           "path": "archive/MSC_MOMBASA_2026-11-24/Storage_Report_MSC_MOMBASA_MSC_2026-11-24.pdf",
           "size": 196547,
           "sha": "951d42413cba66af7e89f68fb066b677520b7f62",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_MOMBASA_2026-11-24/Storage_Report_MSC_MOMBASA_MSC_2026-11-24.pdf",
-          "added": "2026-11-25T07:20:46.949Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_MOMBASA_2026-11-24/Storage_Report_MSC_MOMBASA_MSC_2026-11-24.pdf"
         }
       ],
       "filesCount": 5
@@ -6101,7 +6112,11 @@
       "name": "MSC_SAVANNAH_2026-10-18",
       "path": "archive/MSC_SAVANNAH_2026-10-18",
       "lines": [
-        "MSC"
+        "19",
+        "1038",
+        "SAVANNAH",
+        "MSC",
+        "MARINE.PDF"
       ],
       "files": [
         {
@@ -6432,10 +6447,12 @@
       "name": "NORDLUCHS_2026-11-20",
       "path": "archive/NORDLUCHS_2026-11-20",
       "lines": [
-        "COS",
+        "461",
+        "186",
         "COE",
+        "COS",
         "OOCL",
-        "COE_COS"
+        "MARINE.PDF"
       ],
       "files": [
         {
@@ -6443,96 +6460,84 @@
           "path": "archive/NORDLUCHS_2026-11-20/DISCH_461.xls",
           "size": 203776,
           "sha": "2faeefd4856285abec58af65f6201a2b0241689d",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/DISCH_461.xls",
-          "added": "2026-11-21T11:18:14.976Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/DISCH_461.xls"
         },
         {
           "name": "LOAD_186.xls",
           "path": "archive/NORDLUCHS_2026-11-20/LOAD_186.xls",
           "size": 130560,
           "sha": "e3742bdd16571c3007d6d9ea7a57163bc93234e3",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/LOAD_186.xls",
-          "added": "2026-11-21T11:18:23.893Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/LOAD_186.xls"
         },
         {
           "name": "NORDLUCHS.pdf",
           "path": "archive/NORDLUCHS_2026-11-20/NORDLUCHS.pdf",
           "size": 287173,
           "sha": "17eb575fcc746f68b753c6004a5f93c8dff4a2af",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/NORDLUCHS.pdf",
-          "added": "2026-11-21T11:18:36.514Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/NORDLUCHS.pdf"
         },
         {
           "name": "NORDLUCHS_COE_2026-11-20.xls",
           "path": "archive/NORDLUCHS_2026-11-20/NORDLUCHS_COE_2026-11-20.xls",
           "size": 278016,
           "sha": "f8a9429b12026350730828ec9fdfab6a1e70b7b8",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/NORDLUCHS_COE_2026-11-20.xls",
-          "added": "2026-11-21T10:18:35.695Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/NORDLUCHS_COE_2026-11-20.xls"
         },
         {
           "name": "NORDLUCHS_COE_COS_2026-11-20.xls",
           "path": "archive/NORDLUCHS_2026-11-20/NORDLUCHS_COE_COS_2026-11-20.xls",
           "size": 327680,
           "sha": "d64f0aa6a292c077c49cea9b30af612efcbc1e73",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/NORDLUCHS_COE_COS_2026-11-20.xls",
-          "added": "2026-11-24T10:55:56.449Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/NORDLUCHS_COE_COS_2026-11-20.xls"
         },
         {
           "name": "NORDLUCHS_COS_2026-11-20.xls",
           "path": "archive/NORDLUCHS_2026-11-20/NORDLUCHS_COS_2026-11-20.xls",
           "size": 192512,
           "sha": "a69d935f68ae56f85ac2ae4da790ff6775930fb9",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/NORDLUCHS_COS_2026-11-20.xls",
-          "added": "2026-11-21T10:05:55.697Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/NORDLUCHS_COS_2026-11-20.xls"
         },
         {
           "name": "NORDLUCHS_OOCL_2026-11-20.xls",
           "path": "archive/NORDLUCHS_2026-11-20/NORDLUCHS_OOCL_2026-11-20.xls",
           "size": 62976,
           "sha": "7a1780237719ac13ce109e63089cf92c6422a1e0",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/NORDLUCHS_OOCL_2026-11-20.xls",
-          "added": "2026-11-21T10:53:03.869Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/NORDLUCHS_OOCL_2026-11-20.xls"
         },
         {
           "name": "Storage_Report_NORDLUCHS_COE_2026-11-20.pdf",
           "path": "archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_COE_2026-11-20.pdf",
           "size": 72473,
           "sha": "c6676ccd2d9b58b08c73d7b6676334c10ab3a997",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_COE_2026-11-20.pdf",
-          "added": "2026-11-21T10:18:50.106Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_COE_2026-11-20.pdf"
         },
         {
           "name": "Storage_Report_NORDLUCHS_COE_COS_2026-11-20.pdf",
           "path": "archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_COE_COS_2026-11-20.pdf",
           "size": 85381,
           "sha": "fc6f633591815fa387f31b15a08644c0a14614c9",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_COE_COS_2026-11-20.pdf",
-          "added": "2026-11-24T10:56:06.186Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_COE_COS_2026-11-20.pdf"
         },
         {
           "name": "Storage_Report_NORDLUCHS_COS_2026-11-20.pdf",
           "path": "archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_COS_2026-11-20.pdf",
           "size": 55417,
           "sha": "94dd33fc0844f08188b4d9fe282c47d61f3cf2ca",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_COS_2026-11-20.pdf",
-          "added": "2026-11-21T10:06:08.957Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_COS_2026-11-20.pdf"
         },
         {
           "name": "Storage_Report_NORDLUCHS_OOCL_2026-11-20.pdf",
           "path": "archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_OOCL_2026-11-20.pdf",
           "size": 32165,
           "sha": "0af3544d12fd1ebd127918adb29f888897fc1903",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_OOCL_2026-11-20.pdf",
-          "added": "2026-11-21T10:53:25.798Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_OOCL_2026-11-20.pdf"
         },
         {
           "name": "new_marine.pdf",
           "path": "archive/NORDLUCHS_2026-11-20/new_marine.pdf",
           "size": 164866,
           "sha": "97e8963f5efbd3b5d3d99c7abde78e278ab6a8d6",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/new_marine.pdf",
-          "added": "2026-11-22T10:26:36.062Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/new_marine.pdf"
         }
       ],
       "filesCount": 12
@@ -6933,9 +6938,12 @@
       "name": "PAN_GG_2026-11-06",
       "path": "archive/PAN_GG_2026-11-06",
       "lines": [
-        "YML",
+        "137",
+        "242",
+        "GG.PDF",
+        "MSK",
         "ONE",
-        "MSK"
+        "YML"
       ],
       "files": [
         {
@@ -7228,6 +7236,9 @@
       "name": "REMAH_2026-10-30",
       "path": "archive/REMAH_2026-10-30",
       "lines": [
+        "110",
+        "255",
+        "29-10.PDF",
         "ONE"
       ],
       "files": [
@@ -7315,6 +7326,8 @@
       "name": "REMAH_2026-11-29",
       "path": "archive/REMAH_2026-11-29",
       "lines": [
+        "150",
+        "250",
         "ONE"
       ],
       "files": [
@@ -7323,40 +7336,35 @@
           "path": "archive/REMAH_2026-11-29/DISCH_150.xls",
           "size": 99840,
           "sha": "5c61f38fe5ab75c240a77d987f3e949592b79ae3",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/REMAH_2026-11-29/DISCH_150.xls",
-          "added": "2026-11-30T10:49:42.404Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/REMAH_2026-11-29/DISCH_150.xls"
         },
         {
           "name": "LOAD_250.xls",
           "path": "archive/REMAH_2026-11-29/LOAD_250.xls",
           "size": 152576,
           "sha": "ef75845a815e247e28a6617fae8e942617a1661c",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/REMAH_2026-11-29/LOAD_250.xls",
-          "added": "2026-11-30T10:50:04.593Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/REMAH_2026-11-29/LOAD_250.xls"
         },
         {
           "name": "REMAH.pdf",
           "path": "archive/REMAH_2026-11-29/REMAH.pdf",
           "size": 734239,
           "sha": "098833f0af0585ff4ddb7675e1b90e4d354f6169",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/REMAH_2026-11-29/REMAH.pdf",
-          "added": "2026-11-30T10:50:39.656Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/REMAH_2026-11-29/REMAH.pdf"
         },
         {
           "name": "REMAH_ONE_2026-11-29.xls",
           "path": "archive/REMAH_2026-11-29/REMAH_ONE_2026-11-29.xls",
           "size": 260096,
           "sha": "5fdb6d857431a9e284976521f355dee5feb81da6",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/REMAH_2026-11-29/REMAH_ONE_2026-11-29.xls",
-          "added": "2026-11-30T10:45:30.122Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/REMAH_2026-11-29/REMAH_ONE_2026-11-29.xls"
         },
         {
           "name": "Storage_Report_REMAH_ONE_2026-11-29.pdf",
           "path": "archive/REMAH_2026-11-29/Storage_Report_REMAH_ONE_2026-11-29.pdf",
           "size": 37311,
           "sha": "91fa0bd8c4588ae29bf0cef36ac965ef4f36d2f4",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/REMAH_2026-11-29/Storage_Report_REMAH_ONE_2026-11-29.pdf",
-          "added": "2026-11-30T10:46:07.480Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/REMAH_2026-11-29/Storage_Report_REMAH_ONE_2026-11-29.pdf"
         }
       ],
       "filesCount": 5
@@ -7564,6 +7572,9 @@
       "name": "SC_HOUSTON_2026-11-07",
       "path": "archive/SC_HOUSTON_2026-11-07",
       "lines": [
+        "627",
+        "388",
+        "HOUSTON.PDF",
         "MSK",
         "ONE"
       ],
@@ -7624,8 +7635,11 @@
       "name": "SC_HOUSTON_2026-11-28",
       "path": "archive/SC_HOUSTON_2026-11-28",
       "lines": [
-        "ONE",
-        "MSK"
+        "578",
+        "435",
+        "HOUSTON.PDF",
+        "MSK",
+        "ONE"
       ],
       "files": [
         {
@@ -7633,56 +7647,49 @@
           "path": "archive/SC_HOUSTON_2026-11-28/DISCH_578.xls",
           "size": 243712,
           "sha": "748bbfbe0d1f9346d0a538a938c83ca17a13714a",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-11-28/DISCH_578.xls",
-          "added": "2026-11-29T08:21:39.059Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-11-28/DISCH_578.xls"
         },
         {
           "name": "LOAD_435.xls",
           "path": "archive/SC_HOUSTON_2026-11-28/LOAD_435.xls",
           "size": 230400,
           "sha": "28e094ab1cb04c7e09495aeeb4d7f546cf5b65f4",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-11-28/LOAD_435.xls",
-          "added": "2026-11-29T08:21:48.018Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-11-28/LOAD_435.xls"
         },
         {
           "name": "SC_HOUSTON.pdf",
           "path": "archive/SC_HOUSTON_2026-11-28/SC_HOUSTON.pdf",
           "size": 779927,
           "sha": "a656b07f0c7cc772121caa2fe279ed4d4512820a",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-11-28/SC_HOUSTON.pdf",
-          "added": "2026-11-29T08:22:12.422Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-11-28/SC_HOUSTON.pdf"
         },
         {
           "name": "SC_HOUSTON_MSK_2026-11-28.xls",
           "path": "archive/SC_HOUSTON_2026-11-28/SC_HOUSTON_MSK_2026-11-28.xls",
           "size": 59392,
           "sha": "6519fcb4977bd1b37382cabeeea191b2169f8339",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-11-28/SC_HOUSTON_MSK_2026-11-28.xls",
-          "added": "2026-11-29T08:15:24.286Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-11-28/SC_HOUSTON_MSK_2026-11-28.xls"
         },
         {
           "name": "SC_HOUSTON_ONE_2026-11-28.xls",
           "path": "archive/SC_HOUSTON_2026-11-28/SC_HOUSTON_ONE_2026-11-28.xls",
           "size": 465408,
           "sha": "c71b2b14c61db8e9c8b59ec93f913634ff05f158",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-11-28/SC_HOUSTON_ONE_2026-11-28.xls",
-          "added": "2026-11-29T07:41:59.154Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-11-28/SC_HOUSTON_ONE_2026-11-28.xls"
         },
         {
           "name": "Storage_Report_SC_HOUSTON_MSK_2026-11-28.pdf",
           "path": "archive/SC_HOUSTON_2026-11-28/Storage_Report_SC_HOUSTON_MSK_2026-11-28.pdf",
           "size": 31906,
           "sha": "78c75c339b1096ddbe1df3bfac4458ba97c1286d",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-11-28/Storage_Report_SC_HOUSTON_MSK_2026-11-28.pdf",
-          "added": "2026-11-29T08:15:57.954Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-11-28/Storage_Report_SC_HOUSTON_MSK_2026-11-28.pdf"
         },
         {
           "name": "Storage_Report_SC_HOUSTON_ONE_2026-11-28.pdf",
           "path": "archive/SC_HOUSTON_2026-11-28/Storage_Report_SC_HOUSTON_ONE_2026-11-28.pdf",
           "size": 72425,
           "sha": "8668f784b5f0c2604ee79d07c27438bfcb8a016f",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-11-28/Storage_Report_SC_HOUSTON_ONE_2026-11-28.pdf",
-          "added": "2026-11-29T07:42:30.274Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-11-28/Storage_Report_SC_HOUSTON_ONE_2026-11-28.pdf"
         }
       ],
       "filesCount": 7
@@ -7732,8 +7739,8 @@
       "name": "SHI_SHANG_18_2026-10-06",
       "path": "archive/SHI_SHANG_18_2026-10-06",
       "lines": [
-        "SFT",
-        "SLG"
+        "471",
+        "SHANG"
       ],
       "files": [
         {
@@ -7757,8 +7764,12 @@
       "name": "SIARGAO_2026-10-10",
       "path": "archive/SIARGAO_2026-10-10",
       "lines": [
+        "298",
+        "325",
+        "8-10-2026.PDF",
         "COE",
-        "COS"
+        "COS",
+        "OOCL"
       ],
       "files": [
         {
@@ -7817,11 +7828,11 @@
       "name": "SIARGAO_2026-10-31",
       "path": "archive/SIARGAO_2026-10-31",
       "lines": [
-        "OOCL",
+        "284",
+        "288",
         "COE",
         "COS",
-        "COE_COS",
-        "COS_COE"
+        "OOCL"
       ],
       "files": [
         {
@@ -8015,8 +8026,9 @@
       "name": "SSF_LILY_2026-10-06",
       "path": "archive/SSF_LILY_2026-10-06",
       "lines": [
-        "GFS",
-        "ONE"
+        "268",
+        "MARINE.PDF",
+        "LILY.PDF"
       ],
       "files": [
         {
@@ -8147,8 +8159,11 @@
       "name": "UAFL_RACER_2026-12-11",
       "path": "archive/UAFL_RACER_2026-12-11",
       "lines": [
-        "OOCL",
-        "COS_COE"
+        "304",
+        "381",
+        "RACER.PDF",
+        "COE",
+        "OOCL"
       ],
       "files": [
         {
@@ -8156,56 +8171,49 @@
           "path": "archive/UAFL_RACER_2026-12-11/DISCH_304.xls",
           "size": 152576,
           "sha": "dd97182350576e5fd42edc60a961eefd68bf0733",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/UAFL_RACER_2026-12-11/DISCH_304.xls",
-          "added": "2026-12-13T10:46:48.375Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/UAFL_RACER_2026-12-11/DISCH_304.xls"
         },
         {
           "name": "LOAD_381.xls",
           "path": "archive/UAFL_RACER_2026-12-11/LOAD_381.xls",
           "size": 215040,
           "sha": "5449eaff88b4ff7af0b47c150ef72d6d30da13ef",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/UAFL_RACER_2026-12-11/LOAD_381.xls",
-          "added": "2026-12-13T10:46:54.610Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/UAFL_RACER_2026-12-11/LOAD_381.xls"
         },
         {
           "name": "Storage_Report_UAFL_RACER_COS_COE_2026-12-11.pdf",
           "path": "archive/UAFL_RACER_2026-12-11/Storage_Report_UAFL_RACER_COS_COE_2026-12-11.pdf",
           "size": 129722,
           "sha": "bcb628be505a2b723f0e0efef91fa783c8704675",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/UAFL_RACER_2026-12-11/Storage_Report_UAFL_RACER_COS_COE_2026-12-11.pdf",
-          "added": "2026-12-13T10:28:30.960Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/UAFL_RACER_2026-12-11/Storage_Report_UAFL_RACER_COS_COE_2026-12-11.pdf"
         },
         {
           "name": "Storage_Report_UAFL_RACER_OOCL_2026-12-11.pdf",
           "path": "archive/UAFL_RACER_2026-12-11/Storage_Report_UAFL_RACER_OOCL_2026-12-11.pdf",
           "size": 32522,
           "sha": "381391d4c37bbd43204cf5a53870c5da2fefe97d",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/UAFL_RACER_2026-12-11/Storage_Report_UAFL_RACER_OOCL_2026-12-11.pdf",
-          "added": "2026-12-13T10:22:58.302Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/UAFL_RACER_2026-12-11/Storage_Report_UAFL_RACER_OOCL_2026-12-11.pdf"
         },
         {
           "name": "UAFL_RACER.pdf",
           "path": "archive/UAFL_RACER_2026-12-11/UAFL_RACER.pdf",
           "size": 317897,
           "sha": "14be2deaed075a863fb1aa2c9f84203044904f08",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/UAFL_RACER_2026-12-11/UAFL_RACER.pdf",
-          "added": "2026-12-13T10:47:06.482Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/UAFL_RACER_2026-12-11/UAFL_RACER.pdf"
         },
         {
           "name": "UAFL_RACER_COS_COE_2026-12-11.xls",
           "path": "archive/UAFL_RACER_2026-12-11/UAFL_RACER_COS_COE_2026-12-11.xls",
           "size": 682496,
           "sha": "308114e02af247f9cd693338394ab2a70a5a03a2",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/UAFL_RACER_2026-12-11/UAFL_RACER_COS_COE_2026-12-11.xls",
-          "added": "2026-12-13T10:28:14.356Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/UAFL_RACER_2026-12-11/UAFL_RACER_COS_COE_2026-12-11.xls"
         },
         {
           "name": "UAFL_RACER_OOCL_2026-12-11.xls",
           "path": "archive/UAFL_RACER_2026-12-11/UAFL_RACER_OOCL_2026-12-11.xls",
           "size": 70144,
           "sha": "0de91ada96f0c1607ef4d094f063dde5e231f88f",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/UAFL_RACER_2026-12-11/UAFL_RACER_OOCL_2026-12-11.xls",
-          "added": "2026-12-13T10:22:14.252Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/UAFL_RACER_2026-12-11/UAFL_RACER_OOCL_2026-12-11.xls"
         }
       ],
       "filesCount": 7
@@ -8214,8 +8222,12 @@
       "name": "VAGA_MAERSK_2026-10-20",
       "path": "archive/VAGA_MAERSK_2026-10-20",
       "lines": [
-        "ONE",
-        "MSK"
+        "102",
+        "201",
+        "MAERSK.PDF",
+        "MAERSK",
+        "MSK",
+        "ONE"
       ],
       "files": [
         {
@@ -8244,8 +8256,7 @@
           "path": "archive/VAGA_MAERSK_2026-10-20/Storage_Report_VAGA_MAERSK_ONE_2026-10-20.pdf",
           "size": 78542,
           "sha": "b127916f6c5e7e4b1474bfabe22bcbc3934bd9dd",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-10-20/Storage_Report_VAGA_MAERSK_ONE_2026-10-20.pdf",
-          "added": "2026-11-10T10:43:34.689Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-10-20/Storage_Report_VAGA_MAERSK_ONE_2026-10-20.pdf"
         },
         {
           "name": "VAGA_MAERSK.pdf",
@@ -8259,8 +8270,7 @@
           "path": "archive/VAGA_MAERSK_2026-10-20/VAGA_MAERSK_2026-10-20_BXAU4627123.pdf",
           "size": 675105,
           "sha": "f7a32a6487b8101c7d88148e3bf36954c0256eb7",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-10-20/VAGA_MAERSK_2026-10-20_BXAU4627123.pdf",
-          "added": "2026-11-10T10:50:20.972Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-10-20/VAGA_MAERSK_2026-10-20_BXAU4627123.pdf"
         },
         {
           "name": "VAGA_MAERSK_MSK_2026-10-20.xls",
@@ -8283,6 +8293,9 @@
       "name": "VAGA_MAERSK_2026-11-24",
       "path": "archive/VAGA_MAERSK_2026-11-24",
       "lines": [
+        "80",
+        "208",
+        "MAERSK.PDF",
         "MSK",
         "ONE"
       ],
@@ -8292,48 +8305,42 @@
           "path": "archive/VAGA_MAERSK_2026-11-24/DISCH_80.xls",
           "size": 77824,
           "sha": "ed3379929b9b1870df81e27388458d464c001e90",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/DISCH_80.xls",
-          "added": "2026-11-25T09:00:22.412Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/DISCH_80.xls"
         },
         {
           "name": "LOAD_208.xls",
           "path": "archive/VAGA_MAERSK_2026-11-24/LOAD_208.xls",
           "size": 139776,
           "sha": "8521071a224174322e64854f3d693d38c69d960b",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/LOAD_208.xls",
-          "added": "2026-11-25T09:00:29.578Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/LOAD_208.xls"
         },
         {
           "name": "Storage_Report_VAGA_MAERSK_MSK_2026-11-24.pdf",
           "path": "archive/VAGA_MAERSK_2026-11-24/Storage_Report_VAGA_MAERSK_MSK_2026-11-24.pdf",
           "size": 39436,
           "sha": "0a5ce99820f2bd2b56b36ec46c19343801bb2abe",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/Storage_Report_VAGA_MAERSK_MSK_2026-11-24.pdf",
-          "added": "2026-11-25T07:29:00.364Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/Storage_Report_VAGA_MAERSK_MSK_2026-11-24.pdf"
         },
         {
           "name": "VAGA_MAERSK.pdf",
           "path": "archive/VAGA_MAERSK_2026-11-24/VAGA_MAERSK.pdf",
           "size": 270552,
           "sha": "7272888a397469418398268caacc644fa3dc1365",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/VAGA_MAERSK.pdf",
-          "added": "2026-11-25T09:00:37.906Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/VAGA_MAERSK.pdf"
         },
         {
           "name": "VAGA_MAERSK_MSK_2026-11-24.xls",
           "path": "archive/VAGA_MAERSK_2026-11-24/VAGA_MAERSK_MSK_2026-11-24.xls",
           "size": 108544,
           "sha": "0b350028d2c351242de69b66ec0b1108e7f0a533",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/VAGA_MAERSK_MSK_2026-11-24.xls",
-          "added": "2026-11-25T07:28:46.601Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/VAGA_MAERSK_MSK_2026-11-24.xls"
         },
         {
           "name": "VAGA_MAERSK_ONE_2026-11-24.xls",
           "path": "archive/VAGA_MAERSK_2026-11-24/VAGA_MAERSK_ONE_2026-11-24.xls",
           "size": 271360,
           "sha": "c6aeba2179c537f9d41327a6232c89152fe098df",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/VAGA_MAERSK_ONE_2026-11-24.xls",
-          "added": "2026-11-25T07:33:07.043Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VAGA_MAERSK_2026-11-24/VAGA_MAERSK_ONE_2026-11-24.xls"
         }
       ],
       "filesCount": 6
@@ -8559,6 +8566,9 @@
       "name": "VENTO_DI_BORA_2026-12-10",
       "path": "archive/VENTO_DI_BORA_2026-12-10",
       "lines": [
+        "270",
+        "116",
+        "DI",
         "CMA"
       ],
       "files": [
@@ -8567,40 +8577,35 @@
           "path": "archive/VENTO_DI_BORA_2026-12-10/DISCH_270.xls",
           "size": 143872,
           "sha": "b4e8ca381975eb4d3a3ab1d3f7920d34c4d27fb3",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VENTO_DI_BORA_2026-12-10/DISCH_270.xls",
-          "added": "2026-12-10T10:30:01.339Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VENTO_DI_BORA_2026-12-10/DISCH_270.xls"
         },
         {
           "name": "LOAD_116.xls",
           "path": "archive/VENTO_DI_BORA_2026-12-10/LOAD_116.xls",
           "size": 102912,
           "sha": "b89339f79ebf63d81cdaa0ff1f5a21ad619291c8",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VENTO_DI_BORA_2026-12-10/LOAD_116.xls",
-          "added": "2026-12-10T10:30:06.757Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VENTO_DI_BORA_2026-12-10/LOAD_116.xls"
         },
         {
           "name": "Storage_Report_VENTO_DI_BORA_CMA_2026-12-10.pdf",
           "path": "archive/VENTO_DI_BORA_2026-12-10/Storage_Report_VENTO_DI_BORA_CMA_2026-12-10.pdf",
           "size": 66277,
           "sha": "54b16f7065fc2c92ab741e374c30e08033fdf60c",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VENTO_DI_BORA_2026-12-10/Storage_Report_VENTO_DI_BORA_CMA_2026-12-10.pdf",
-          "added": "2026-12-10T10:11:43.928Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VENTO_DI_BORA_2026-12-10/Storage_Report_VENTO_DI_BORA_CMA_2026-12-10.pdf"
         },
         {
           "name": "VENTO_DI_BORA.pdf",
           "path": "archive/VENTO_DI_BORA_2026-12-10/VENTO_DI_BORA.pdf",
           "size": 256534,
           "sha": "f8d9de8991c9c03aba853e3818a18704b5aa0fef",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VENTO_DI_BORA_2026-12-10/VENTO_DI_BORA.pdf",
-          "added": "2026-12-10T10:30:21.377Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VENTO_DI_BORA_2026-12-10/VENTO_DI_BORA.pdf"
         },
         {
           "name": "VENTO_DI_BORA_CMA_2026-12-10.xls",
           "path": "archive/VENTO_DI_BORA_2026-12-10/VENTO_DI_BORA_CMA_2026-12-10.xls",
           "size": 254464,
           "sha": "920f7a2d86fe96a9c4ef867365f20ce22bb751ae",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VENTO_DI_BORA_2026-12-10/VENTO_DI_BORA_CMA_2026-12-10.xls",
-          "added": "2026-12-10T10:10:57.820Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VENTO_DI_BORA_2026-12-10/VENTO_DI_BORA_CMA_2026-12-10.xls"
         }
       ],
       "filesCount": 5
@@ -8744,6 +8749,9 @@
       "name": "VUOKSI_MAERSK_2026-10-13",
       "path": "archive/VUOKSI_MAERSK_2026-10-13",
       "lines": [
+        "59",
+        "209",
+        "MAERSK.PDF",
         "MSK",
         "ONE"
       ],
@@ -9330,10 +9338,10 @@
       "name": "YM_WELCOME_2026-11-27",
       "path": "archive/YM_WELCOME_2026-11-27",
       "lines": [
-        "YML",
         "HMM",
         "MSC",
-        "ONE"
+        "ONE",
+        "YML"
       ],
       "files": [
         {
@@ -9341,56 +9349,49 @@
           "path": "archive/YM_WELCOME_2026-11-27/Storage_Report_YM_WELCOME_HMM_2026-11-27.pdf",
           "size": 49815,
           "sha": "e0461b938575a5a2f8c56eff35de2cd9ed8d2ab0",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-11-27/Storage_Report_YM_WELCOME_HMM_2026-11-27.pdf",
-          "added": "2026-11-28T10:22:39.171Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-11-27/Storage_Report_YM_WELCOME_HMM_2026-11-27.pdf"
         },
         {
           "name": "Storage_Report_YM_WELCOME_ONE_2026-11-27.pdf",
           "path": "archive/YM_WELCOME_2026-11-27/Storage_Report_YM_WELCOME_ONE_2026-11-27.pdf",
           "size": 85238,
           "sha": "3f20db50237e02b588dfdd58753cd9cc4abc3de2",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-11-27/Storage_Report_YM_WELCOME_ONE_2026-11-27.pdf",
-          "added": "2026-11-28T11:05:14.935Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-11-27/Storage_Report_YM_WELCOME_ONE_2026-11-27.pdf"
         },
         {
           "name": "Storage_Report_YM_WELCOME_YML_2026-11-27.pdf",
           "path": "archive/YM_WELCOME_2026-11-27/Storage_Report_YM_WELCOME_YML_2026-11-27.pdf",
           "size": 80347,
           "sha": "c4fdb8adadadac618cec8c90c1a5b13b83e524d9",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-11-27/Storage_Report_YM_WELCOME_YML_2026-11-27.pdf",
-          "added": "2026-11-28T10:13:36.896Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-11-27/Storage_Report_YM_WELCOME_YML_2026-11-27.pdf"
         },
         {
           "name": "YM_WELCOME_HMM_2026-11-27.xls",
           "path": "archive/YM_WELCOME_2026-11-27/YM_WELCOME_HMM_2026-11-27.xls",
           "size": 190464,
           "sha": "7fe4970d2c2fb140778d6ce806f4533762293fe1",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-11-27/YM_WELCOME_HMM_2026-11-27.xls",
-          "added": "2026-11-28T10:22:17.530Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-11-27/YM_WELCOME_HMM_2026-11-27.xls"
         },
         {
           "name": "YM_WELCOME_MSC_2026-11-27.xls",
           "path": "archive/YM_WELCOME_2026-11-27/YM_WELCOME_MSC_2026-11-27.xls",
           "size": 69120,
           "sha": "14605ae334460eab5c9b27d92df757ecff4da91a",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-11-27/YM_WELCOME_MSC_2026-11-27.xls",
-          "added": "2026-11-28T10:56:40.217Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-11-27/YM_WELCOME_MSC_2026-11-27.xls"
         },
         {
           "name": "YM_WELCOME_ONE_2026-11-27.xls",
           "path": "archive/YM_WELCOME_2026-11-27/YM_WELCOME_ONE_2026-11-27.xls",
           "size": 566784,
           "sha": "177cfcf6c84d3f4427b354ee8229066cdb14c579",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-11-27/YM_WELCOME_ONE_2026-11-27.xls",
-          "added": "2026-11-28T11:04:59.136Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-11-27/YM_WELCOME_ONE_2026-11-27.xls"
         },
         {
           "name": "YM_WELCOME_YML_2026-11-27.xls",
           "path": "archive/YM_WELCOME_2026-11-27/YM_WELCOME_YML_2026-11-27.xls",
           "size": 388608,
           "sha": "d2914edb2198d5f830f06568e558fdab9002f3b9",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-11-27/YM_WELCOME_YML_2026-11-27.xls",
-          "added": "2026-11-28T10:13:13.994Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-11-27/YM_WELCOME_YML_2026-11-27.xls"
         }
       ],
       "filesCount": 7
@@ -9399,8 +9400,12 @@
       "name": "YM_WELLNESS_2026-10-10",
       "path": "archive/YM_WELLNESS_2026-10-10",
       "lines": [
+        "2137",
+        "527",
+        "WELLNESS.PDF",
         "HMM",
-        "ONE"
+        "ONE",
+        "YML"
       ],
       "files": [
         {
@@ -9842,8 +9847,11 @@
       "name": "YM_WISDOM_2026-11-11",
       "path": "archive/YM_WISDOM_2026-11-11",
       "lines": [
-        "MSC",
+        "338",
+        "2581",
+        "WISDOM.PDF",
         "HMM",
+        "MSC",
         "ONE",
         "YML"
       ],
@@ -9853,56 +9861,49 @@
           "path": "archive/YM_WISDOM_2026-11-11/DISCH_338.xls",
           "size": 163328,
           "sha": "0a00fc7a905827665c2f8e4591ec09a78738d9f1",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WISDOM_2026-11-11/DISCH_338.xls",
-          "added": "2026-11-11T11:04:22.883Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WISDOM_2026-11-11/DISCH_338.xls"
         },
         {
           "name": "LOAD_2581.xls",
           "path": "archive/YM_WISDOM_2026-11-11/LOAD_2581.xls",
           "size": 1108992,
           "sha": "3120e5b6e203520dc574fedbe9f2917549482f5f",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WISDOM_2026-11-11/LOAD_2581.xls",
-          "added": "2026-11-11T11:04:42.189Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WISDOM_2026-11-11/LOAD_2581.xls"
         },
         {
           "name": "Storage_Report_YM_WISDOM_HMM_2026-11-11.pdf",
           "path": "archive/YM_WISDOM_2026-11-11/Storage_Report_YM_WISDOM_HMM_2026-11-11.pdf",
           "size": 35230,
           "sha": "b17ed3f9847bf08ade206bfafd9b63fe590535cf",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WISDOM_2026-11-11/Storage_Report_YM_WISDOM_HMM_2026-11-11.pdf",
-          "added": "2026-11-11T08:35:01.605Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WISDOM_2026-11-11/Storage_Report_YM_WISDOM_HMM_2026-11-11.pdf"
         },
         {
           "name": "Storage_Report_YM_WISDOM_MSC_2026-11-11.pdf",
           "path": "archive/YM_WISDOM_2026-11-11/Storage_Report_YM_WISDOM_MSC_2026-11-11.pdf",
           "size": 42588,
           "sha": "68bf441084c238e3681579cba7b9088032fcff38",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WISDOM_2026-11-11/Storage_Report_YM_WISDOM_MSC_2026-11-11.pdf",
-          "added": "2026-11-11T08:26:25.238Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WISDOM_2026-11-11/Storage_Report_YM_WISDOM_MSC_2026-11-11.pdf"
         },
         {
           "name": "Storage_Report_YM_WISDOM_ONE_2026-11-11.pdf",
           "path": "archive/YM_WISDOM_2026-11-11/Storage_Report_YM_WISDOM_ONE_2026-11-11.pdf",
           "size": 192373,
           "sha": "e466f28326e66c548955a3b272cdbe5bbad7625b",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WISDOM_2026-11-11/Storage_Report_YM_WISDOM_ONE_2026-11-11.pdf",
-          "added": "2026-11-11T08:55:17.220Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WISDOM_2026-11-11/Storage_Report_YM_WISDOM_ONE_2026-11-11.pdf"
         },
         {
           "name": "Storage_Report_YM_WISDOM_YML_2026-11-11.pdf",
           "path": "archive/YM_WISDOM_2026-11-11/Storage_Report_YM_WISDOM_YML_2026-11-11.pdf",
           "size": 220747,
           "sha": "bbb192f7902f4ba5fc608c7ef0ebd910c17e8841",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WISDOM_2026-11-11/Storage_Report_YM_WISDOM_YML_2026-11-11.pdf",
-          "added": "2026-11-11T10:15:49.938Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WISDOM_2026-11-11/Storage_Report_YM_WISDOM_YML_2026-11-11.pdf"
         },
         {
           "name": "YM_WISDOM.pdf",
           "path": "archive/YM_WISDOM_2026-11-11/YM_WISDOM.pdf",
           "size": 305281,
           "sha": "c6741e803f228adeeae0ba7a582eb7644014033f",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WISDOM_2026-11-11/YM_WISDOM.pdf",
-          "added": "2026-11-11T11:04:53.397Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WISDOM_2026-11-11/YM_WISDOM.pdf"
         },
         {
           "name": "YM_WISDOM_HMM_2026-11-11.xls",
@@ -9952,9 +9953,7 @@
               "sha": "187b36d4d892ea62b0c3797da48720555dc367eb",
               "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WISDOM_2026-11-11/_versions/v2/YM_WISDOM_YML_2026-11-11.xls"
             }
-          ],
-          "t": "2026-11-17T09:13:02.347Z",
-          "u": "المدير العام"
+          ]
         }
       ]
     },
@@ -9962,6 +9961,9 @@
       "name": "YM_WISH_2026-10-02",
       "path": "archive/YM_WISH_2026-10-02",
       "lines": [
+        "1883",
+        "763",
+        "WISH.PDF",
         "HMM",
         "ONE",
         "YML"
@@ -10409,10 +10411,13 @@
       "name": "YM_WONDROUS_2026-11-03",
       "path": "archive/YM_WONDROUS_2026-11-03",
       "lines": [
+        "314",
+        "2321",
+        "WONDROUS.PDF",
+        "HMM",
         "MSC",
         "ONE",
-        "YML",
-        "HMM"
+        "YML"
       ],
       "files": [
         {
@@ -10499,8 +10504,16 @@
       "name": "YM_WORLD_2026-10-08",
       "path": "archive/YM_WORLD_2026-10-08",
       "lines": [
+        "502",
+        "1440",
+        "WORLD.PDF",
         "ALP",
-        "EMK"
+        "EMK",
+        "HMM",
+        "MOH",
+        "MSC",
+        "ONE",
+        "YML"
       ],
       "files": [
         {
@@ -10692,7 +10705,7 @@
       "name": "ZAGOR_2026-12-07",
       "path": "archive/ZAGOR_2026-12-07",
       "lines": [
-        "GCS"
+        "ALL"
       ],
       "files": [],
       "filesCount": 0
@@ -10788,8 +10801,11 @@
       "name": "ZIM_AMERICA_2026-11-01",
       "path": "archive/ZIM_AMERICA_2026-11-01",
       "lines": [
-        "ZIM",
-        "MSC"
+        "1048",
+        "1558",
+        "AMERICA.PDF",
+        "MSC",
+        "ZIM"
       ],
       "files": [
         {
@@ -10915,8 +10931,11 @@
       "name": "ZIM_ASIA_2026-11-17",
       "path": "archive/ZIM_ASIA_2026-11-17",
       "lines": [
-        "ZIM",
-        "HLC"
+        "705",
+        "453",
+        "ASIA",
+        "HLC",
+        "ZIM"
       ],
       "files": [
         {
@@ -10924,24 +10943,21 @@
           "path": "archive/ZIM_ASIA_2026-11-17/DISCH_705.xls",
           "size": 281088,
           "sha": "8d69c3e3b0d10b0ccf67a9b7233cb9cf23fff385",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_ASIA_2026-11-17/DISCH_705.xls",
-          "added": "2026-11-17T10:26:35.230Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_ASIA_2026-11-17/DISCH_705.xls"
         },
         {
           "name": "LOAD_453.xls",
           "path": "archive/ZIM_ASIA_2026-11-17/LOAD_453.xls",
           "size": 240640,
           "sha": "2d3dc61a0654949d0ea63a22602a9be40b010ed0",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_ASIA_2026-11-17/LOAD_453.xls",
-          "added": "2026-11-17T10:26:46.620Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_ASIA_2026-11-17/LOAD_453.xls"
         },
         {
           "name": "Storage_Report_ZIM_ASIA_HLC_2026-11-17.pdf",
           "path": "archive/ZIM_ASIA_2026-11-17/Storage_Report_ZIM_ASIA_HLC_2026-11-17.pdf",
           "size": 66621,
           "sha": "41b182fd5a41a14bbaa01ea6ad01a968a0eb2082",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_ASIA_2026-11-17/Storage_Report_ZIM_ASIA_HLC_2026-11-17.pdf",
-          "added": "2026-11-17T10:10:45.196Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_ASIA_2026-11-17/Storage_Report_ZIM_ASIA_HLC_2026-11-17.pdf"
         },
         {
           "name": "Storage_Report_ZIM_ASIA_ZIM_2026-11-17.pdf",
@@ -10955,24 +10971,21 @@
           "path": "archive/ZIM_ASIA_2026-11-17/ZIM_ASIA_16-11.pdf",
           "size": 791201,
           "sha": "d541ff9d47880b4247b67a9d82663b8b4470cbce",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_ASIA_2026-11-17/ZIM_ASIA_16-11.pdf",
-          "added": "2026-11-17T10:27:07.357Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_ASIA_2026-11-17/ZIM_ASIA_16-11.pdf"
         },
         {
           "name": "ZIM_ASIA_HLC_2026-11-17.xls",
           "path": "archive/ZIM_ASIA_2026-11-17/ZIM_ASIA_HLC_2026-11-17.xls",
           "size": 202752,
           "sha": "8d055609eb8681d3ed65bdb45b34fb3cb2a53aad",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_ASIA_2026-11-17/ZIM_ASIA_HLC_2026-11-17.xls",
-          "added": "2026-11-17T10:10:33.561Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_ASIA_2026-11-17/ZIM_ASIA_HLC_2026-11-17.xls"
         },
         {
           "name": "ZIM_ASIA_ZIM_2026-11-17.xls",
           "path": "archive/ZIM_ASIA_2026-11-17/ZIM_ASIA_ZIM_2026-11-17.xls",
           "size": 460288,
           "sha": "57848f8786c43b7c14e7119b92a78a018758e47d",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_ASIA_2026-11-17/ZIM_ASIA_ZIM_2026-11-17.xls",
-          "added": "2026-11-17T10:03:45.639Z"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_ASIA_2026-11-17/ZIM_ASIA_ZIM_2026-11-17.xls"
         }
       ],
       "filesCount": 7
@@ -10981,8 +10994,11 @@
       "name": "ZIM_ATLANTIC_2026-10-19",
       "path": "archive/ZIM_ATLANTIC_2026-10-19",
       "lines": [
-        "ZIM",
-        "HLC"
+        "455",
+        "636",
+        "ATLANTIC.PDF",
+        "HLC",
+        "ZIM"
       ],
       "files": [
         {
@@ -11041,8 +11057,11 @@
       "name": "ZIM_CHINA_2026-10-26",
       "path": "archive/ZIM_CHINA_2026-10-26",
       "lines": [
-        "ZIM",
-        "HLC"
+        "506",
+        "529",
+        "CHINA.PDF",
+        "HLC",
+        "ZIM"
       ],
       "files": [
         {
@@ -11168,6 +11187,9 @@
       "name": "ZIM_PACIFIC_2026-10-17",
       "path": "archive/ZIM_PACIFIC_2026-10-17",
       "lines": [
+        "449",
+        "418",
+        "PACIFIC.PDF",
         "HLC",
         "ZIM"
       ],
