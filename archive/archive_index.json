@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T07:42:06.596Z",
+  "lastUpdated": "2026-12-15T08:08:42.893Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -1318,7 +1318,8 @@
           "path": "archive/AS_SELINA_2026-12-15/Storage_Report_AS_SELINA_ONE_2026-12-15.pdf",
           "size": 75228,
           "sha": "261739025cca047a0492090923f9c5c1bc072f20",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/AS_SELINA_2026-12-15/Storage_Report_AS_SELINA_ONE_2026-12-15.pdf"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/AS_SELINA_2026-12-15/Storage_Report_AS_SELINA_ONE_2026-12-15.pdf",
+          "added": "2026-12-15T07:41:48.310Z"
         }
       ],
       "filesCount": 4
@@ -11462,6 +11463,24 @@
         }
       ],
       "filesCount": 7
+    },
+    {
+      "name": "ZIM_PACIFIC_2026-12-14",
+      "path": "archive/ZIM_PACIFIC_2026-12-14",
+      "lines": [
+        "ZIM"
+      ],
+      "files": [
+        {
+          "name": "ZIM_PACIFIC_ZIM_2026-12-14.xls",
+          "path": "archive/ZIM_PACIFIC_2026-12-14/ZIM_PACIFIC_ZIM_2026-12-14.xls",
+          "size": 554496,
+          "sha": "c6902de4d1b4be30219c0bf22ca3315109366b69",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_PACIFIC_2026-12-14/ZIM_PACIFIC_ZIM_2026-12-14.xls",
+          "added": "2026-12-15T08:08:38.584Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "ZIM_VIETNAM_2026-10-11",
