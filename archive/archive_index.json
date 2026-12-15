@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T12:25:24.013Z",
+  "lastUpdated": "2026-12-15T07:36:38.449Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -1280,6 +1280,24 @@
         }
       ],
       "filesCount": 7
+    },
+    {
+      "name": "AS_SELINA_2026-12-15",
+      "path": "archive/AS_SELINA_2026-12-15",
+      "lines": [
+        "MSK"
+      ],
+      "files": [
+        {
+          "name": "AS_SELINA_MSK_2026-12-15.xls",
+          "path": "archive/AS_SELINA_2026-12-15/AS_SELINA_MSK_2026-12-15.xls",
+          "size": 57856,
+          "sha": "34ea1384df2c10c5a2a2dbf71a2b18bcd3934c24",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/AS_SELINA_2026-12-15/AS_SELINA_MSK_2026-12-15.xls",
+          "added": "2026-12-15T07:36:21.846Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "ATETI_2026-12-13",
@@ -9130,6 +9148,13 @@
         {
           "n": 2,
           "files": [
+            {
+              "name": "Storage_Report_YM_TRIUMPH_HMM_2026-12-10.pdf",
+              "path": "archive/YM_TRIUMPH_2026-12-10/_versions/v2/Storage_Report_YM_TRIUMPH_HMM_2026-12-10.pdf",
+              "size": 50061,
+              "sha": "43a368dab3b732074b2c24e8233f51d07283a605",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRIUMPH_2026-12-10/_versions/v2/Storage_Report_YM_TRIUMPH_HMM_2026-12-10.pdf"
+            },
             {
               "name": "YM_TRIUMPH_HMM_2026-12-10.xls",
               "path": "archive/YM_TRIUMPH_2026-12-10/_versions/v2/YM_TRIUMPH_HMM_2026-12-10.xls",
