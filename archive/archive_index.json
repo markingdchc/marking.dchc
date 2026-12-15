@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T08:55:04.488Z",
+  "lastUpdated": "2026-12-15T09:15:24.321Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -11468,7 +11468,8 @@
       "name": "ZIM_PACIFIC_2026-12-14",
       "path": "archive/ZIM_PACIFIC_2026-12-14",
       "lines": [
-        "ZIM"
+        "ZIM",
+        "HLC"
       ],
       "files": [
         {
@@ -11480,6 +11481,14 @@
           "added": "2026-12-15T08:08:55.402Z"
         },
         {
+          "name": "ZIM_PACIFIC_HLC_2026-12-14.xls",
+          "path": "archive/ZIM_PACIFIC_2026-12-14/ZIM_PACIFIC_HLC_2026-12-14.xls",
+          "size": 216064,
+          "sha": "07fe1273ede4850f33f2deb358ed993ebcd12c66",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_PACIFIC_2026-12-14/ZIM_PACIFIC_HLC_2026-12-14.xls",
+          "added": "2026-12-15T09:15:20.035Z"
+        },
+        {
           "name": "ZIM_PACIFIC_ZIM_2026-12-14.xls",
           "path": "archive/ZIM_PACIFIC_2026-12-14/ZIM_PACIFIC_ZIM_2026-12-14.xls",
           "size": 554496,
@@ -11488,7 +11497,7 @@
           "added": "2026-12-15T08:08:38.584Z"
         }
       ],
-      "filesCount": 2
+      "filesCount": 3
     },
     {
       "name": "ZIM_VIETNAM_2026-10-11",
