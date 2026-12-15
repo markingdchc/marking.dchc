@@ -1,9 +1,10 @@
 {
   "shipName": "AS_SELINA",
   "date": "2026-12-15",
-  "lastUpdate": "2026-12-15T07:36:21.410Z",
+  "lastUpdate": "2026-12-15T07:40:36.128Z",
   "lines": [
-    "MSK"
+    "MSK",
+    "ONE"
   ],
   "documents": [],
   "history": {
@@ -17,6 +18,13 @@
     "Storage_Report_AS_SELINA_MSK_2026-12-15.pdf": [
       {
         "t": "2026-12-15T07:37:10.150Z",
+        "a": "add",
+        "u": "Aya Ali"
+      }
+    ],
+    "AS_SELINA_ONE_2026-12-15.xls": [
+      {
+        "t": "2026-12-15T07:40:37.284Z",
         "a": "add",
         "u": "Aya Ali"
       }
