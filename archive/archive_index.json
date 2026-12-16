@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T07:46:54.184Z",
+  "lastUpdated": "2026-12-16T07:48:13.335Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -5421,9 +5421,6 @@
       "name": "MSC_CATHERINE_VI_2026-10-03",
       "path": "archive/MSC_CATHERINE_VI_2026-10-03",
       "lines": [
-        "26",
-        "831",
-        "CATHERINE",
         "MSC"
       ],
       "files": [
@@ -7343,6 +7340,14 @@
       ],
       "files": [
         {
+          "name": "LOAD_298.xls",
+          "path": "archive/PAN_GG_2026-12-15/LOAD_298.xls",
+          "size": 173568,
+          "sha": "1b563b067c06d578b6a6f34be0f606da34756b67",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/PAN_GG_2026-12-15/LOAD_298.xls",
+          "added": "2026-12-16T07:48:07.918Z"
+        },
+        {
           "name": "PAN_GG_HLC_2026-12-15.xls",
           "path": "archive/PAN_GG_2026-12-15/PAN_GG_HLC_2026-12-15.xls",
           "size": 61952,
@@ -7415,7 +7420,7 @@
           "added": "2026-12-16T07:46:49.933Z"
         }
       ],
-      "filesCount": 9
+      "filesCount": 10
     },
     {
       "name": "REMAH_2026-10-14",
