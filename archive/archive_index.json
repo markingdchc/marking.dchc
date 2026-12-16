@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T07:49:00.804Z",
+  "lastUpdated": "2026-12-16T07:50:31.043Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -7348,6 +7348,14 @@
           "added": "2026-12-16T07:48:07.918Z"
         },
         {
+          "name": "PAN_GG.pdf",
+          "path": "archive/PAN_GG_2026-12-15/PAN_GG.pdf",
+          "size": 313249,
+          "sha": "13b8a547be887b975aa91edea86b6280b85153b5",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/PAN_GG_2026-12-15/PAN_GG.pdf",
+          "added": "2026-12-16T07:48:14.167Z"
+        },
+        {
           "name": "PAN_GG_HLC_2026-12-15.xls",
           "path": "archive/PAN_GG_2026-12-15/PAN_GG_HLC_2026-12-15.xls",
           "size": 61952,
@@ -7420,7 +7428,7 @@
           "added": "2026-12-16T07:46:49.933Z"
         }
       ],
-      "filesCount": 10
+      "filesCount": 11
     },
     {
       "name": "REMAH_2026-10-14",
@@ -9073,6 +9081,32 @@
         }
       ],
       "filesCount": 6
+    },
+    {
+      "name": "VIKING_ORCA_2026-12-15",
+      "path": "archive/VIKING_ORCA_2026-12-15",
+      "lines": [
+        "CMA"
+      ],
+      "files": [
+        {
+          "name": "Storage_Report_VIKING_ORCA_CMA_2026-12-15.pdf",
+          "path": "archive/VIKING_ORCA_2026-12-15/Storage_Report_VIKING_ORCA_CMA_2026-12-15.pdf",
+          "size": 82734,
+          "sha": "06fd7cdc70847b11f0a275f166dcd1bd77e4c855",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VIKING_ORCA_2026-12-15/Storage_Report_VIKING_ORCA_CMA_2026-12-15.pdf",
+          "added": "2026-12-16T07:48:57.571Z"
+        },
+        {
+          "name": "VIKING_ORCA_CMA_2026-12-15.xls",
+          "path": "archive/VIKING_ORCA_2026-12-15/VIKING_ORCA_CMA_2026-12-15.xls",
+          "size": 382976,
+          "sha": "d5bf87816f016d92e6d1c73cc4c280897ef1af32",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VIKING_ORCA_2026-12-15/VIKING_ORCA_CMA_2026-12-15.xls",
+          "added": "2026-12-16T07:48:39.360Z"
+        }
+      ],
+      "filesCount": 2
     },
     {
       "name": "VUOKSI_MAERSK_2026-10-13",
