@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T07:26:37.208Z",
+  "lastUpdated": "2026-12-16T07:42:19.897Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -7329,6 +7329,24 @@
       "filesCount": 7
     },
     {
+      "name": "PAN_GG_2026-12-15",
+      "path": "archive/PAN_GG_2026-12-15",
+      "lines": [
+        "HLC"
+      ],
+      "files": [
+        {
+          "name": "PAN_GG_HLC_2026-12-15.xls",
+          "path": "archive/PAN_GG_2026-12-15/PAN_GG_HLC_2026-12-15.xls",
+          "size": 61952,
+          "sha": "7cf06ecd7a9bb65f8cc7dd6afb15668ee7e277a0",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/PAN_GG_2026-12-15/PAN_GG_HLC_2026-12-15.xls",
+          "added": "2026-12-16T07:42:15.806Z"
+        }
+      ],
+      "filesCount": 1
+    },
+    {
       "name": "REMAH_2026-10-14",
       "path": "archive/REMAH_2026-10-14",
       "lines": [
@@ -8363,6 +8381,13 @@
         {
           "n": 2,
           "files": [
+            {
+              "name": "Storage_Report_UAFL_RACER_COS_COE_2026-12-11.pdf",
+              "path": "archive/UAFL_RACER_2026-12-11/_versions/v2/Storage_Report_UAFL_RACER_COS_COE_2026-12-11.pdf",
+              "size": 129801,
+              "sha": "28c5ff91606231dd4dd222e30098e7a86a2efe2a",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/UAFL_RACER_2026-12-11/_versions/v2/Storage_Report_UAFL_RACER_COS_COE_2026-12-11.pdf"
+            },
             {
               "name": "UAFL_RACER_COS_COE_2026-12-11.xls",
               "path": "archive/UAFL_RACER_2026-12-11/_versions/v2/UAFL_RACER_COS_COE_2026-12-11.xls",
