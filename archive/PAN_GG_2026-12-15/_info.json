@@ -1,9 +1,10 @@
 {
   "shipName": "PAN_GG",
   "date": "2026-12-15",
-  "lastUpdate": "2026-12-16T07:42:15.375Z",
+  "lastUpdate": "2026-12-16T07:43:12.765Z",
   "lines": [
-    "HLC"
+    "HLC",
+    "MGL"
   ],
   "documents": [],
   "history": {
@@ -17,6 +18,13 @@
     "Storage_Report_PAN_GG_HLC_2026-12-15.pdf": [
       {
         "t": "2026-12-16T07:42:33.471Z",
+        "a": "add",
+        "u": "Hazem Eid"
+      }
+    ],
+    "PAN_GG_MGL_2026-12-15.xls": [
+      {
+        "t": "2026-12-16T07:43:13.343Z",
         "a": "add",
         "u": "Hazem Eid"
       }
