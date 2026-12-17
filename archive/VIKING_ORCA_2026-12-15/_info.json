@@ -48,6 +48,13 @@
         "a": "add",
         "u": "Mohamed Mowafy"
       }
+    ],
+    "_versions/v2/Storage_Report_VIKING_ORCA_CMA_2026-12-15.pdf": [
+      {
+        "t": "2026-12-17T12:02:08.477Z",
+        "a": "add",
+        "u": "Mohamed Mowafy"
+      }
     ]
   },
   "versions": [
@@ -56,7 +63,8 @@
       "t": "2026-12-17T12:01:56.650Z",
       "u": "Mohamed Mowafy",
       "files": [
-        "VIKING_ORCA_CMA_2026-12-15.xls"
+        "VIKING_ORCA_CMA_2026-12-15.xls",
+        "Storage_Report_VIKING_ORCA_CMA_2026-12-15.pdf"
       ]
     }
   ]
