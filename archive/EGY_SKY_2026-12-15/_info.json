@@ -1,9 +1,10 @@
 {
   "shipName": "EGY_SKY",
   "date": "2026-12-15",
-  "lastUpdate": "2026-12-17T07:11:53.258Z",
+  "lastUpdate": "2026-12-17T07:13:42.682Z",
   "lines": [
-    "MGL"
+    "MGL",
+    "YML"
   ],
   "documents": [],
   "history": {
@@ -17,6 +18,13 @@
     "Storage_Report_EGY_SKY_MGL_2026-12-15.pdf": [
       {
         "t": "2026-12-17T07:12:18.569Z",
+        "a": "add",
+        "u": "motea"
+      }
+    ],
+    "EGY_SKY_YML_2026-12-15.xls": [
+      {
+        "t": "2026-12-17T07:13:43.587Z",
         "a": "add",
         "u": "motea"
       }
