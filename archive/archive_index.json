@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T07:45:00.351Z",
+  "lastUpdated": "2026-12-17T09:18:59.673Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -2870,6 +2870,14 @@
           "added": "2026-12-17T07:44:34.904Z"
         },
         {
+          "name": "EGY_SKY.pdf",
+          "path": "archive/EGY_SKY_2026-12-15/EGY_SKY.pdf",
+          "size": 282136,
+          "sha": "200fe1db5fbc9a5be5e1ac045b21c55816d7401b",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_SKY_2026-12-15/EGY_SKY.pdf",
+          "added": "2026-12-17T07:44:41.625Z"
+        },
+        {
           "name": "EGY_SKY_MGL_2026-12-15.xls",
           "path": "archive/EGY_SKY_2026-12-15/EGY_SKY_MGL_2026-12-15.xls",
           "size": 60416,
@@ -2884,6 +2892,14 @@
           "sha": "e0547c3bdd0e365afe63ca600bb50d96e4bb5a0b",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_SKY_2026-12-15/EGY_SKY_YML_2026-12-15.xls",
           "added": "2026-12-17T07:13:43.587Z"
+        },
+        {
+          "name": "LOAD_16.xls",
+          "path": "archive/EGY_SKY_2026-12-15/LOAD_16.xls",
+          "size": 57344,
+          "sha": "0a0093b72369a36b977e7ead4ac0db29e6b8b424",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_SKY_2026-12-15/LOAD_16.xls",
+          "added": "2026-12-17T07:44:57.069Z"
         },
         {
           "name": "Storage_Report_EGY_SKY_MGL_2026-12-15.pdf",
@@ -2902,7 +2918,7 @@
           "added": "2026-12-17T07:14:11.157Z"
         }
       ],
-      "filesCount": 5
+      "filesCount": 7
     },
     {
       "name": "ELBELLA_2026-10-04",
