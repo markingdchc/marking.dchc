@@ -1,0 +1,18 @@
+{
+  "shipName": "EGY_SKY",
+  "date": "2026-12-15",
+  "lastUpdate": "2026-12-17T07:11:53.258Z",
+  "lines": [
+    "MGL"
+  ],
+  "documents": [],
+  "history": {
+    "EGY_SKY_MGL_2026-12-15.xls": [
+      {
+        "t": "2026-12-17T07:11:53.777Z",
+        "a": "add",
+        "u": "motea"
+      }
+    ]
+  }
+}
