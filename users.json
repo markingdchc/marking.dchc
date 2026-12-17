@@ -13,45 +13,6 @@
       "createdAt": "2026-10-13"
     },
     {
-      "id": 2,
-      "username": "msc",
-      "password": "sha256:8559e1bbd034b35adb42718b7a43ad4ee2ec8fba981718271ae5e239a129f3a2",
-      "fullName": "Ahmed Abdelrahman",
-      "role": "viewer",
-      "lineIds": [
-        "*"
-      ],
-      "status": "active",
-      "createdAt": "2026-10-13",
-      "perms": []
-    },
-    {
-      "id": 3,
-      "username": "yml",
-      "password": "sha256:b72c0cc88f8860c62e6d446b49fc31a7de32f61d95c30b4b3dbee5fba01f421d",
-      "fullName": "Yang Ming Shipping",
-      "role": "viewer",
-      "lineIds": [
-        "YML"
-      ],
-      "status": "active",
-      "createdAt": "2026-10-13",
-      "perms": []
-    },
-    {
-      "id": 4,
-      "username": "zim",
-      "password": "sha256:41468aeb36a94d0a75be550708bccf3fd945312fc34ea78496b1c324e3ce6d20",
-      "fullName": "Egy Mar",
-      "role": "viewer",
-      "lineIds": [
-        "ZIM"
-      ],
-      "status": "active",
-      "createdAt": "2026-10-13",
-      "perms": []
-    },
-    {
       "id": 5,
       "username": "ADAWOUD",
       "password": "sha256:6b3a4636f535ade6f0f5cbee2bcfb585bb86308e0fb0ee54cdbfb0bcfa94083c",
