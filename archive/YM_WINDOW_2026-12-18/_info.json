@@ -1,9 +1,10 @@
 {
   "shipName": "YM_WINDOW",
   "date": "2026-12-18",
-  "lastUpdate": "2026-12-19T09:23:38.544Z",
+  "lastUpdate": "2026-12-19T09:31:50.831Z",
   "lines": [
-    "YML"
+    "YML",
+    "HMM"
   ],
   "documents": [],
   "history": {
@@ -17,6 +18,13 @@
     "Storage_Report_YM_WINDOW_YML_2026-12-18.pdf": [
       {
         "t": "2026-12-19T09:24:03.163Z",
+        "a": "add",
+        "u": "Aya Ali"
+      }
+    ],
+    "YM_WINDOW_HMM_2026-12-18.xls": [
+      {
+        "t": "2026-12-19T09:31:51.294Z",
         "a": "add",
         "u": "Aya Ali"
       }
