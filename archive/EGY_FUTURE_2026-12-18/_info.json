@@ -1,9 +1,10 @@
 {
   "shipName": "EGY_FUTURE",
   "date": "2026-12-18",
-  "lastUpdate": "2026-12-19T07:32:33.801Z",
+  "lastUpdate": "2026-12-19T07:36:35.787Z",
   "lines": [
-    "HLC"
+    "HLC",
+    "HMM"
   ],
   "documents": [],
   "history": {
@@ -17,6 +18,13 @@
     "Storage_Report_EGY_FUTURE_HLC_2026-12-18.pdf": [
       {
         "t": "2026-12-19T07:32:59.891Z",
+        "a": "add",
+        "u": "Ahmed Dawoud"
+      }
+    ],
+    "EGY_FUTURE_HMM_2026-12-18.xls": [
+      {
+        "t": "2026-12-19T07:36:36.761Z",
         "a": "add",
         "u": "Ahmed Dawoud"
       }
