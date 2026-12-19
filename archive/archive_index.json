@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T09:36:02.063Z",
+  "lastUpdated": "2026-12-19T09:39:11.766Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -10366,7 +10366,8 @@
       "lines": [
         "YML",
         "HMM",
-        "MSC"
+        "MSC",
+        "ONE"
       ],
       "files": [
         {
@@ -10402,6 +10403,14 @@
           "added": "2026-12-19T09:35:58.484Z"
         },
         {
+          "name": "YM_WINDOW_ONE_2026-12-18.xls",
+          "path": "archive/YM_WINDOW_2026-12-18/YM_WINDOW_ONE_2026-12-18.xls",
+          "size": 385024,
+          "sha": "3376fddb273e5826d4dd85b8abe5fd8df8686673",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WINDOW_2026-12-18/YM_WINDOW_ONE_2026-12-18.xls",
+          "added": "2026-12-19T09:39:06.898Z"
+        },
+        {
           "name": "YM_WINDOW_YML_2026-12-18.xls",
           "path": "archive/YM_WINDOW_2026-12-18/YM_WINDOW_YML_2026-12-18.xls",
           "size": 75264,
@@ -10410,7 +10419,7 @@
           "added": "2026-12-19T09:23:39.382Z"
         }
       ],
-      "filesCount": 5
+      "filesCount": 6
     },
     {
       "name": "YM_WISDOM_2026-10-22",
