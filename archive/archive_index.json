@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T12:02:10.709Z",
+  "lastUpdated": "2026-12-19T06:37:15.410Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -9202,6 +9202,13 @@
         {
           "n": 2,
           "files": [
+            {
+              "name": "Storage_Report_VIKING_ORCA_CMA_2026-12-15.pdf",
+              "path": "archive/VIKING_ORCA_2026-12-15/_versions/v2/Storage_Report_VIKING_ORCA_CMA_2026-12-15.pdf",
+              "size": 82314,
+              "sha": "36c4ba998d626c3e30817fc2887f811df3672070",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/VIKING_ORCA_2026-12-15/_versions/v2/Storage_Report_VIKING_ORCA_CMA_2026-12-15.pdf"
+            },
             {
               "name": "VIKING_ORCA_CMA_2026-12-15.xls",
               "path": "archive/VIKING_ORCA_2026-12-15/_versions/v2/VIKING_ORCA_CMA_2026-12-15.xls",
