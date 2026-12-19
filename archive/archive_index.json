@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T09:24:05.563Z",
+  "lastUpdated": "2026-12-19T09:31:55.350Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -10364,9 +10364,26 @@
       "name": "YM_WINDOW_2026-12-18",
       "path": "archive/YM_WINDOW_2026-12-18",
       "lines": [
-        "YML"
+        "YML",
+        "HMM"
       ],
       "files": [
+        {
+          "name": "Storage_Report_YM_WINDOW_YML_2026-12-18.pdf",
+          "path": "archive/YM_WINDOW_2026-12-18/Storage_Report_YM_WINDOW_YML_2026-12-18.pdf",
+          "size": 44377,
+          "sha": "8f1d5037c93ef4c9f05dedb90de25c6912ecfc44",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WINDOW_2026-12-18/Storage_Report_YM_WINDOW_YML_2026-12-18.pdf",
+          "added": "2026-12-19T09:24:03.163Z"
+        },
+        {
+          "name": "YM_WINDOW_HMM_2026-12-18.xls",
+          "path": "archive/YM_WINDOW_2026-12-18/YM_WINDOW_HMM_2026-12-18.xls",
+          "size": 95744,
+          "sha": "0201e4a88a213342ad5bca86c92b8af66b15502e",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WINDOW_2026-12-18/YM_WINDOW_HMM_2026-12-18.xls",
+          "added": "2026-12-19T09:31:51.294Z"
+        },
         {
           "name": "YM_WINDOW_YML_2026-12-18.xls",
           "path": "archive/YM_WINDOW_2026-12-18/YM_WINDOW_YML_2026-12-18.xls",
@@ -10376,7 +10393,7 @@
           "added": "2026-12-19T09:23:39.382Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 3
     },
     {
       "name": "YM_WISDOM_2026-10-22",
