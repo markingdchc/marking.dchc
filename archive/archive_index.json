@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T07:59:05.251Z",
+  "lastUpdated": "2026-12-19T09:23:50.612Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -6585,11 +6585,10 @@
       "name": "NORDLUCHS_2026-10-26",
       "path": "archive/NORDLUCHS_2026-10-26",
       "lines": [
-        "267",
-        "491",
+        "OOCL",
         "COE",
         "COS",
-        "OOCL"
+        "COS_COE"
       ],
       "files": [
         {
@@ -6676,12 +6675,10 @@
       "name": "NORDLUCHS_2026-11-20",
       "path": "archive/NORDLUCHS_2026-11-20",
       "lines": [
-        "461",
-        "186",
-        "COE",
         "COS",
+        "COE",
         "OOCL",
-        "MARINE.PDF"
+        "COE_COS"
       ],
       "files": [
         {
@@ -6689,84 +6686,96 @@
           "path": "archive/NORDLUCHS_2026-11-20/DISCH_461.xls",
           "size": 203776,
           "sha": "2faeefd4856285abec58af65f6201a2b0241689d",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/DISCH_461.xls"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/DISCH_461.xls",
+          "added": "2026-11-21T11:18:14.976Z"
         },
         {
           "name": "LOAD_186.xls",
           "path": "archive/NORDLUCHS_2026-11-20/LOAD_186.xls",
           "size": 130560,
           "sha": "e3742bdd16571c3007d6d9ea7a57163bc93234e3",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/LOAD_186.xls"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/LOAD_186.xls",
+          "added": "2026-11-21T11:18:23.893Z"
         },
         {
           "name": "NORDLUCHS.pdf",
           "path": "archive/NORDLUCHS_2026-11-20/NORDLUCHS.pdf",
           "size": 287173,
           "sha": "17eb575fcc746f68b753c6004a5f93c8dff4a2af",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/NORDLUCHS.pdf"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/NORDLUCHS.pdf",
+          "added": "2026-11-21T11:18:36.514Z"
         },
         {
           "name": "NORDLUCHS_COE_2026-11-20.xls",
           "path": "archive/NORDLUCHS_2026-11-20/NORDLUCHS_COE_2026-11-20.xls",
           "size": 278016,
           "sha": "f8a9429b12026350730828ec9fdfab6a1e70b7b8",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/NORDLUCHS_COE_2026-11-20.xls"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/NORDLUCHS_COE_2026-11-20.xls",
+          "added": "2026-11-21T10:18:35.695Z"
         },
         {
           "name": "NORDLUCHS_COE_COS_2026-11-20.xls",
           "path": "archive/NORDLUCHS_2026-11-20/NORDLUCHS_COE_COS_2026-11-20.xls",
           "size": 327680,
           "sha": "d64f0aa6a292c077c49cea9b30af612efcbc1e73",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/NORDLUCHS_COE_COS_2026-11-20.xls"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/NORDLUCHS_COE_COS_2026-11-20.xls",
+          "added": "2026-11-24T10:55:56.449Z"
         },
         {
           "name": "NORDLUCHS_COS_2026-11-20.xls",
           "path": "archive/NORDLUCHS_2026-11-20/NORDLUCHS_COS_2026-11-20.xls",
           "size": 192512,
           "sha": "a69d935f68ae56f85ac2ae4da790ff6775930fb9",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/NORDLUCHS_COS_2026-11-20.xls"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/NORDLUCHS_COS_2026-11-20.xls",
+          "added": "2026-11-21T10:05:55.697Z"
         },
         {
           "name": "NORDLUCHS_OOCL_2026-11-20.xls",
           "path": "archive/NORDLUCHS_2026-11-20/NORDLUCHS_OOCL_2026-11-20.xls",
           "size": 62976,
           "sha": "7a1780237719ac13ce109e63089cf92c6422a1e0",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/NORDLUCHS_OOCL_2026-11-20.xls"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/NORDLUCHS_OOCL_2026-11-20.xls",
+          "added": "2026-11-21T10:53:03.869Z"
         },
         {
           "name": "Storage_Report_NORDLUCHS_COE_2026-11-20.pdf",
           "path": "archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_COE_2026-11-20.pdf",
           "size": 72473,
           "sha": "c6676ccd2d9b58b08c73d7b6676334c10ab3a997",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_COE_2026-11-20.pdf"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_COE_2026-11-20.pdf",
+          "added": "2026-11-21T10:18:50.106Z"
         },
         {
           "name": "Storage_Report_NORDLUCHS_COE_COS_2026-11-20.pdf",
           "path": "archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_COE_COS_2026-11-20.pdf",
           "size": 85381,
           "sha": "fc6f633591815fa387f31b15a08644c0a14614c9",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_COE_COS_2026-11-20.pdf"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_COE_COS_2026-11-20.pdf",
+          "added": "2026-11-24T10:56:06.186Z"
         },
         {
           "name": "Storage_Report_NORDLUCHS_COS_2026-11-20.pdf",
           "path": "archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_COS_2026-11-20.pdf",
           "size": 55417,
           "sha": "94dd33fc0844f08188b4d9fe282c47d61f3cf2ca",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_COS_2026-11-20.pdf"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_COS_2026-11-20.pdf",
+          "added": "2026-11-21T10:06:08.957Z"
         },
         {
           "name": "Storage_Report_NORDLUCHS_OOCL_2026-11-20.pdf",
           "path": "archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_OOCL_2026-11-20.pdf",
           "size": 32165,
           "sha": "0af3544d12fd1ebd127918adb29f888897fc1903",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_OOCL_2026-11-20.pdf"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/Storage_Report_NORDLUCHS_OOCL_2026-11-20.pdf",
+          "added": "2026-11-21T10:53:25.798Z"
         },
         {
           "name": "new_marine.pdf",
           "path": "archive/NORDLUCHS_2026-11-20/new_marine.pdf",
           "size": 164866,
           "sha": "97e8963f5efbd3b5d3d99c7abde78e278ab6a8d6",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/new_marine.pdf"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-11-20/new_marine.pdf",
+          "added": "2026-11-22T10:26:36.062Z"
         }
       ],
       "filesCount": 12
@@ -6775,9 +6784,7 @@
       "name": "NORDLUCHS_2026-12-14",
       "path": "archive/NORDLUCHS_2026-12-14",
       "lines": [
-        "269",
-        "188",
-        "COE",
+        "COS_COE",
         "OOCL"
       ],
       "files": [
@@ -6786,49 +6793,56 @@
           "path": "archive/NORDLUCHS_2026-12-14/DISCH_269.xls",
           "size": 140800,
           "sha": "2c65b350ceecf1c659e6bed2d2f2cafd21b4d43b",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-14/DISCH_269.xls"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-14/DISCH_269.xls",
+          "added": "2026-12-14T09:04:36.898Z"
         },
         {
           "name": "LOAD_188.xls",
           "path": "archive/NORDLUCHS_2026-12-14/LOAD_188.xls",
           "size": 131072,
           "sha": "c0bca5ddb25fb3e4b9e79e3a7cdd0ebc800bcfcc",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-14/LOAD_188.xls"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-14/LOAD_188.xls",
+          "added": "2026-12-14T09:04:50.498Z"
         },
         {
           "name": "NORDLUCHS.pdf",
           "path": "archive/NORDLUCHS_2026-12-14/NORDLUCHS.pdf",
           "size": 287474,
           "sha": "332fd08a272e85977c64a03d34dfed81f8bd8439",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-14/NORDLUCHS.pdf"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-14/NORDLUCHS.pdf",
+          "added": "2026-12-14T09:05:32.915Z"
         },
         {
           "name": "NORDLUCHS_COS_COE_2026-12-14.xls",
           "path": "archive/NORDLUCHS_2026-12-14/NORDLUCHS_COS_COE_2026-12-14.xls",
           "size": 356864,
           "sha": "1b5302909d43dba1d572ca0f99cdbb3168d5148e",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-14/NORDLUCHS_COS_COE_2026-12-14.xls"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-14/NORDLUCHS_COS_COE_2026-12-14.xls",
+          "added": "2026-12-14T08:59:25.711Z"
         },
         {
           "name": "NORDLUCHS_OOCL_2026-12-14.xls",
           "path": "archive/NORDLUCHS_2026-12-14/NORDLUCHS_OOCL_2026-12-14.xls",
           "size": 77824,
           "sha": "c597aefc7f6fd3346b7fed83deb32136233f8e22",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-14/NORDLUCHS_OOCL_2026-12-14.xls"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-14/NORDLUCHS_OOCL_2026-12-14.xls",
+          "added": "2026-12-14T09:03:20.505Z"
         },
         {
           "name": "Storage_Report_NORDLUCHS_COS_COE_2026-12-14.pdf",
           "path": "archive/NORDLUCHS_2026-12-14/Storage_Report_NORDLUCHS_COS_COE_2026-12-14.pdf",
           "size": 77319,
           "sha": "8dfeef04215b7a0cde70140c3dfbd1e99584baa3",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-14/Storage_Report_NORDLUCHS_COS_COE_2026-12-14.pdf"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-14/Storage_Report_NORDLUCHS_COS_COE_2026-12-14.pdf",
+          "added": "2026-12-14T08:59:52.204Z"
         },
         {
           "name": "Storage_Report_NORDLUCHS_OOCL_2026-12-14.pdf",
           "path": "archive/NORDLUCHS_2026-12-14/Storage_Report_NORDLUCHS_OOCL_2026-12-14.pdf",
           "size": 32832,
           "sha": "d9dc6f7d3b28f848c0efbbdbef5d42f83b27198e",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-14/Storage_Report_NORDLUCHS_OOCL_2026-12-14.pdf"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-14/Storage_Report_NORDLUCHS_OOCL_2026-12-14.pdf",
+          "added": "2026-12-14T09:03:51.696Z"
         }
       ],
       "filesCount": 7
@@ -10345,6 +10359,24 @@
         }
       ],
       "filesCount": 15
+    },
+    {
+      "name": "YM_WINDOW_2026-12-18",
+      "path": "archive/YM_WINDOW_2026-12-18",
+      "lines": [
+        "YML"
+      ],
+      "files": [
+        {
+          "name": "YM_WINDOW_YML_2026-12-18.xls",
+          "path": "archive/YM_WINDOW_2026-12-18/YM_WINDOW_YML_2026-12-18.xls",
+          "size": 75264,
+          "sha": "31aaf3214230b5f803ccefebbd54c35833afc53a",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WINDOW_2026-12-18/YM_WINDOW_YML_2026-12-18.xls",
+          "added": "2026-12-19T09:23:39.382Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "YM_WISDOM_2026-10-22",
