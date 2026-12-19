@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T06:37:15.410Z",
+  "lastUpdated": "2026-12-19T07:32:41.968Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -2399,6 +2399,24 @@
         }
       ],
       "filesCount": 9
+    },
+    {
+      "name": "EGY_FUTURE_2026-12-18",
+      "path": "archive/EGY_FUTURE_2026-12-18",
+      "lines": [
+        "HLC"
+      ],
+      "files": [
+        {
+          "name": "EGY_FUTURE_HLC_2026-12-18.xls",
+          "path": "archive/EGY_FUTURE_2026-12-18/EGY_FUTURE_HLC_2026-12-18.xls",
+          "size": 54272,
+          "sha": "f0c49bb1dbd1b67fcabab27e255dce7d162ce325",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_FUTURE_2026-12-18/EGY_FUTURE_HLC_2026-12-18.xls",
+          "added": "2026-12-19T07:32:34.240Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "EGY_SKY_2026-10-13",
