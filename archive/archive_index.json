@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T08:59:35.675Z",
+  "lastUpdated": "2026-12-20T11:43:43.369Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -6465,6 +6465,24 @@
         }
       ],
       "filesCount": 5
+    },
+    {
+      "name": "MSC_SALERNO_2026-12-20",
+      "path": "archive/MSC_SALERNO_2026-12-20",
+      "lines": [
+        "MSC"
+      ],
+      "files": [
+        {
+          "name": "MSC_SALERNO_MSC_2026-12-20.xls",
+          "path": "archive/MSC_SALERNO_2026-12-20/MSC_SALERNO_MSC_2026-12-20.xls",
+          "size": 1689600,
+          "sha": "73391e206c95fa1da5294969cc7a9a9d588ff8f6",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_SALERNO_2026-12-20/MSC_SALERNO_MSC_2026-12-20.xls",
+          "added": "2026-12-20T11:43:36.366Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "MSC_SAVANNAH_2026-10-18",
