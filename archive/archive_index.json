@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T11:43:59.125Z",
+  "lastUpdated": "2026-12-20T12:06:09.582Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -6474,15 +6474,31 @@
       ],
       "files": [
         {
+          "name": "DISCH_2637.xls",
+          "path": "archive/MSC_SALERNO_2026-12-20/DISCH_2637.xls",
+          "size": 927744,
+          "sha": "be2fe1f7528e8b385707540200e7351eb68478fa",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_SALERNO_2026-12-20/DISCH_2637.xls",
+          "added": "2026-12-20T12:05:59.504Z"
+        },
+        {
           "name": "MSC_SALERNO_MSC_2026-12-20.xls",
           "path": "archive/MSC_SALERNO_2026-12-20/MSC_SALERNO_MSC_2026-12-20.xls",
           "size": 1689600,
           "sha": "73391e206c95fa1da5294969cc7a9a9d588ff8f6",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_SALERNO_2026-12-20/MSC_SALERNO_MSC_2026-12-20.xls",
           "added": "2026-12-20T11:43:36.366Z"
+        },
+        {
+          "name": "Storage_Report_MSC_SALERNO_MSC_2026-12-20.pdf",
+          "path": "archive/MSC_SALERNO_2026-12-20/Storage_Report_MSC_SALERNO_MSC_2026-12-20.pdf",
+          "size": 272308,
+          "sha": "cba6284857a344a0bd2a39b36af5a8e706bab654",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_SALERNO_2026-12-20/Storage_Report_MSC_SALERNO_MSC_2026-12-20.pdf",
+          "added": "2026-12-20T11:43:56.953Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 3
     },
     {
       "name": "MSC_SAVANNAH_2026-10-18",
