@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T09:39:24.802Z",
+  "lastUpdated": "2026-12-20T07:22:01.760Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -4759,6 +4759,24 @@
         }
       ],
       "filesCount": 6
+    },
+    {
+      "name": "JONA_SOPHIE_2026-12-20",
+      "path": "archive/JONA_SOPHIE_2026-12-20",
+      "lines": [
+        "HLC"
+      ],
+      "files": [
+        {
+          "name": "JONA_SOPHIE_HLC_2026-12-20.xls",
+          "path": "archive/JONA_SOPHIE_2026-12-20/JONA_SOPHIE_HLC_2026-12-20.xls",
+          "size": 92160,
+          "sha": "fb4a1d6df97be0023083c7224cf82ec0dcbd3667",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/JONA_SOPHIE_2026-12-20/JONA_SOPHIE_HLC_2026-12-20.xls",
+          "added": "2026-12-20T07:21:57.507Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "LI_DA_XING_2026-11-15",
@@ -10379,6 +10397,14 @@
           "added": "2026-12-19T09:32:13.738Z"
         },
         {
+          "name": "Storage_Report_YM_WINDOW_ONE_2026-12-18.pdf",
+          "path": "archive/YM_WINDOW_2026-12-18/Storage_Report_YM_WINDOW_ONE_2026-12-18.pdf",
+          "size": 74756,
+          "sha": "c945543363ed47a9fb4e8104f4b3279b501ac916",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WINDOW_2026-12-18/Storage_Report_YM_WINDOW_ONE_2026-12-18.pdf",
+          "added": "2026-12-19T09:39:22.475Z"
+        },
+        {
           "name": "Storage_Report_YM_WINDOW_YML_2026-12-18.pdf",
           "path": "archive/YM_WINDOW_2026-12-18/Storage_Report_YM_WINDOW_YML_2026-12-18.pdf",
           "size": 44377,
@@ -10419,7 +10445,7 @@
           "added": "2026-12-19T09:23:39.382Z"
         }
       ],
-      "filesCount": 6
+      "filesCount": 7
     },
     {
       "name": "YM_WISDOM_2026-10-22",
