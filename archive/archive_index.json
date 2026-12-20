@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T08:31:48.167Z",
+  "lastUpdated": "2026-12-20T08:50:09.212Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -6122,7 +6122,8 @@
       "name": "MSC_NAIROBI_X_2026-12-19",
       "path": "archive/MSC_NAIROBI_X_2026-12-19",
       "lines": [
-        "MSC"
+        "MSC",
+        "ZIM"
       ],
       "files": [
         {
@@ -6132,9 +6133,25 @@
           "sha": "005d64c1751a21239dad404ac8542c46a33008ce",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_NAIROBI_X_2026-12-19/MSC_NAIROBI_X_MSC_2026-12-19.xls",
           "added": "2026-12-20T08:31:11.345Z"
+        },
+        {
+          "name": "MSC_NAIROBI_X_ZIM_2026-12-19.xls",
+          "path": "archive/MSC_NAIROBI_X_2026-12-19/MSC_NAIROBI_X_ZIM_2026-12-19.xls",
+          "size": 358400,
+          "sha": "55d729c45906e395ec9d2ba3a86d9e9e0325c3c0",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_NAIROBI_X_2026-12-19/MSC_NAIROBI_X_ZIM_2026-12-19.xls",
+          "added": "2026-12-20T08:50:05.395Z"
+        },
+        {
+          "name": "Storage_Report_MSC_NAIROBI_X_MSC_2026-12-19.pdf",
+          "path": "archive/MSC_NAIROBI_X_2026-12-19/Storage_Report_MSC_NAIROBI_X_MSC_2026-12-19.pdf",
+          "size": 206325,
+          "sha": "82397cbf9af65e84a9b3cf1cf65962be08329ea4",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_NAIROBI_X_2026-12-19/Storage_Report_MSC_NAIROBI_X_MSC_2026-12-19.pdf",
+          "added": "2026-12-20T08:31:44.014Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 3
     },
     {
       "name": "MSC_NINA_F_2026-10-11",
