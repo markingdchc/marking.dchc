@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T09:54:22.746Z",
+  "lastUpdated": "2026-12-21T12:05:29.631Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -10173,9 +10173,26 @@
       "name": "YM_WELCOME_2026-12-21",
       "path": "archive/YM_WELCOME_2026-12-21",
       "lines": [
-        "YML"
+        "YML",
+        "HMM"
       ],
       "files": [
+        {
+          "name": "Storage_Report_YM_WELCOME_YML_2026-12-21.pdf",
+          "path": "archive/YM_WELCOME_2026-12-21/Storage_Report_YM_WELCOME_YML_2026-12-21.pdf",
+          "size": 215249,
+          "sha": "8969c547e254684a5511ec815802a0f984f52e14",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-12-21/Storage_Report_YM_WELCOME_YML_2026-12-21.pdf",
+          "added": "2026-12-21T09:54:18.496Z"
+        },
+        {
+          "name": "YM_WELCOME_HMM_2026-12-21.xls",
+          "path": "archive/YM_WELCOME_2026-12-21/YM_WELCOME_HMM_2026-12-21.xls",
+          "size": 73728,
+          "sha": "641937228efc149e70dd37803793c62e604e344a",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-12-21/YM_WELCOME_HMM_2026-12-21.xls",
+          "added": "2026-12-21T12:05:25.360Z"
+        },
         {
           "name": "YM_WELCOME_YML_2026-12-21.xls",
           "path": "archive/YM_WELCOME_2026-12-21/YM_WELCOME_YML_2026-12-21.xls",
@@ -10185,7 +10202,7 @@
           "added": "2026-12-21T09:53:41.988Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 3
     },
     {
       "name": "YM_WELLNESS_2026-10-10",
