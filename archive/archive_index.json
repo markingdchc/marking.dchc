@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T12:06:30.506Z",
+  "lastUpdated": "2026-12-21T09:53:53.254Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -6482,6 +6482,22 @@
           "added": "2026-12-20T12:05:59.504Z"
         },
         {
+          "name": "LOAD_1052.xls",
+          "path": "archive/MSC_SALERNO_2026-12-20/LOAD_1052.xls",
+          "size": 490496,
+          "sha": "3a2d2bb59af53a5c468f398e7aa3ab9c960b099d",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_SALERNO_2026-12-20/LOAD_1052.xls",
+          "added": "2026-12-20T12:06:09.605Z"
+        },
+        {
+          "name": "MSC_SALERNO_20-12.pdf",
+          "path": "archive/MSC_SALERNO_2026-12-20/MSC_SALERNO_20-12.pdf",
+          "size": 614611,
+          "sha": "714413f1d7f9a8f38b6effd5657d3f49a0f3a5d6",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_SALERNO_2026-12-20/MSC_SALERNO_20-12.pdf",
+          "added": "2026-12-20T12:06:22.099Z"
+        },
+        {
           "name": "MSC_SALERNO_MSC_2026-12-20.xls",
           "path": "archive/MSC_SALERNO_2026-12-20/MSC_SALERNO_MSC_2026-12-20.xls",
           "size": 1689600,
@@ -6498,7 +6514,7 @@
           "added": "2026-12-20T11:43:56.953Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 5
     },
     {
       "name": "MSC_SAVANNAH_2026-10-18",
@@ -10152,6 +10168,24 @@
         }
       ],
       "filesCount": 7
+    },
+    {
+      "name": "YM_WELCOME_2026-12-21",
+      "path": "archive/YM_WELCOME_2026-12-21",
+      "lines": [
+        "YML"
+      ],
+      "files": [
+        {
+          "name": "YM_WELCOME_YML_2026-12-21.xls",
+          "path": "archive/YM_WELCOME_2026-12-21/YM_WELCOME_YML_2026-12-21.xls",
+          "size": 1069056,
+          "sha": "3e07bcbb6472cd9243f0e16a6657d2e5b5a9e76c",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-12-21/YM_WELCOME_YML_2026-12-21.xls",
+          "added": "2026-12-21T09:53:41.988Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "YM_WELLNESS_2026-10-10",
