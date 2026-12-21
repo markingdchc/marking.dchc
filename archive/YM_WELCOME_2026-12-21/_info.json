@@ -1,0 +1,18 @@
+{
+  "shipName": "YM_WELCOME",
+  "date": "2026-12-21",
+  "lastUpdate": "2026-12-21T09:53:41.378Z",
+  "lines": [
+    "YML"
+  ],
+  "documents": [],
+  "history": {
+    "YM_WELCOME_YML_2026-12-21.xls": [
+      {
+        "t": "2026-12-21T09:53:41.988Z",
+        "a": "add",
+        "u": "Aya Ali"
+      }
+    ]
+  }
+}
