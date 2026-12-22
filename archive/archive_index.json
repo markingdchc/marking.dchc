@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T12:17:02.725Z",
+  "lastUpdated": "2026-12-22T07:09:36.421Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -10175,7 +10175,8 @@
       "lines": [
         "YML",
         "HMM",
-        "MOH"
+        "MOH",
+        "MSC"
       ],
       "files": [
         {
@@ -10185,6 +10186,14 @@
           "sha": "a87b2d2cb1b5399cf53085a34b0a9b0749c5429b",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-12-21/Storage_Report_YM_WELCOME_HMM_2026-12-21.pdf",
           "added": "2026-12-21T12:05:52.849Z"
+        },
+        {
+          "name": "Storage_Report_YM_WELCOME_MOH_2026-12-21.pdf",
+          "path": "archive/YM_WELCOME_2026-12-21/Storage_Report_YM_WELCOME_MOH_2026-12-21.pdf",
+          "size": 38586,
+          "sha": "a2f07d92fb9748567518561c03daadd14e947ec2",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-12-21/Storage_Report_YM_WELCOME_MOH_2026-12-21.pdf",
+          "added": "2026-12-21T12:17:00.524Z"
         },
         {
           "name": "Storage_Report_YM_WELCOME_YML_2026-12-21.pdf",
@@ -10211,6 +10220,14 @@
           "added": "2026-12-21T12:16:43.249Z"
         },
         {
+          "name": "YM_WELCOME_MSC_2026-12-21.xls",
+          "path": "archive/YM_WELCOME_2026-12-21/YM_WELCOME_MSC_2026-12-21.xls",
+          "size": 278528,
+          "sha": "7fa7088b6c70d65e6b0afcdf1aaf5b40e92c01b9",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-12-21/YM_WELCOME_MSC_2026-12-21.xls",
+          "added": "2026-12-22T07:09:32.307Z"
+        },
+        {
           "name": "YM_WELCOME_YML_2026-12-21.xls",
           "path": "archive/YM_WELCOME_2026-12-21/YM_WELCOME_YML_2026-12-21.xls",
           "size": 1069056,
@@ -10219,7 +10236,7 @@
           "added": "2026-12-21T09:53:41.988Z"
         }
       ],
-      "filesCount": 5
+      "filesCount": 7
     },
     {
       "name": "YM_WELLNESS_2026-10-10",
