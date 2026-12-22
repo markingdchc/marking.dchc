@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T07:47:37.980Z",
+  "lastUpdated": "2026-12-22T07:48:58.077Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -1764,6 +1764,22 @@
           "added": "2026-12-22T07:34:58.499Z"
         },
         {
+          "name": "DISCH_186.xls",
+          "path": "archive/CONTSHIP_VOW_2026-12-21/DISCH_186.xls",
+          "size": 113152,
+          "sha": "63dc2eae490db9ca13a2555492fc1687f8d7f1a1",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/CONTSHIP_VOW_2026-12-21/DISCH_186.xls",
+          "added": "2026-12-22T07:47:25.019Z"
+        },
+        {
+          "name": "LOAD_397.xls",
+          "path": "archive/CONTSHIP_VOW_2026-12-21/LOAD_397.xls",
+          "size": 212992,
+          "sha": "b163c7066e640dea17d9581ac57fab3dd9fe8279",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/CONTSHIP_VOW_2026-12-21/LOAD_397.xls",
+          "added": "2026-12-22T07:47:35.417Z"
+        },
+        {
           "name": "Storage_Report_CONTSHIP_VOW_YML_2026-12-21.pdf",
           "path": "archive/CONTSHIP_VOW_2026-12-21/Storage_Report_CONTSHIP_VOW_YML_2026-12-21.pdf",
           "size": 32935,
@@ -1772,7 +1788,7 @@
           "added": "2026-12-22T07:35:13.924Z"
         }
       ],
-      "filesCount": 4
+      "filesCount": 6
     },
     {
       "name": "DOJUN_BRAVE_2026-10-23",
