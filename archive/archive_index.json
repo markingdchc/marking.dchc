@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T07:35:16.314Z",
+  "lastUpdated": "2026-12-22T07:47:25.276Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -1740,6 +1740,14 @@
       ],
       "files": [
         {
+          "name": "CONTSHIP_VOW.pdf",
+          "path": "archive/CONTSHIP_VOW_2026-12-21/CONTSHIP_VOW.pdf",
+          "size": 270953,
+          "sha": "8bb5792b7c081e25f14c945cd599fa6f08dc3e97",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/CONTSHIP_VOW_2026-12-21/CONTSHIP_VOW.pdf",
+          "added": "2026-12-22T07:47:17.248Z"
+        },
+        {
           "name": "CONTSHIP_VOW_HMM_2026-12-21.xls",
           "path": "archive/CONTSHIP_VOW_2026-12-21/CONTSHIP_VOW_HMM_2026-12-21.xls",
           "size": 60928,
@@ -1754,9 +1762,17 @@
           "sha": "2933ffa8652430a22ddaa35abe366241e5a01c83",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/CONTSHIP_VOW_2026-12-21/CONTSHIP_VOW_YML_2026-12-21.xls",
           "added": "2026-12-22T07:34:58.499Z"
+        },
+        {
+          "name": "Storage_Report_CONTSHIP_VOW_YML_2026-12-21.pdf",
+          "path": "archive/CONTSHIP_VOW_2026-12-21/Storage_Report_CONTSHIP_VOW_YML_2026-12-21.pdf",
+          "size": 32935,
+          "sha": "b548b1483d735d3f51f24f519bb2e17d7de331b6",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/CONTSHIP_VOW_2026-12-21/Storage_Report_CONTSHIP_VOW_YML_2026-12-21.pdf",
+          "added": "2026-12-22T07:35:13.924Z"
         }
       ],
-      "filesCount": 2
+      "filesCount": 4
     },
     {
       "name": "DOJUN_BRAVE_2026-10-23",
