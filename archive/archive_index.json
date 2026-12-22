@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T07:18:06.174Z",
+  "lastUpdated": "2026-12-22T07:30:24.450Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -1730,6 +1730,24 @@
         }
       ],
       "filesCount": 7
+    },
+    {
+      "name": "CONTSHIP_VOW_2026-12-21",
+      "path": "archive/CONTSHIP_VOW_2026-12-21",
+      "lines": [
+        "HMM"
+      ],
+      "files": [
+        {
+          "name": "CONTSHIP_VOW_HMM_2026-12-21.xls",
+          "path": "archive/CONTSHIP_VOW_2026-12-21/CONTSHIP_VOW_HMM_2026-12-21.xls",
+          "size": 60928,
+          "sha": "8740d5fefe09132fac92c20bd58008be8031198f",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/CONTSHIP_VOW_2026-12-21/CONTSHIP_VOW_HMM_2026-12-21.xls",
+          "added": "2026-12-22T07:29:48.246Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "DOJUN_BRAVE_2026-10-23",
@@ -10205,6 +10223,14 @@
           "added": "2026-12-22T07:09:50.284Z"
         },
         {
+          "name": "Storage_Report_YM_WELCOME_ONE_2026-12-21.pdf",
+          "path": "archive/YM_WELCOME_2026-12-21/Storage_Report_YM_WELCOME_ONE_2026-12-21.pdf",
+          "size": 122458,
+          "sha": "919e3b64e0723836f366f8f6114945670080039d",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-12-21/Storage_Report_YM_WELCOME_ONE_2026-12-21.pdf",
+          "added": "2026-12-22T07:18:03.866Z"
+        },
+        {
           "name": "Storage_Report_YM_WELCOME_YML_2026-12-21.pdf",
           "path": "archive/YM_WELCOME_2026-12-21/Storage_Report_YM_WELCOME_YML_2026-12-21.pdf",
           "size": 215249,
@@ -10253,7 +10279,7 @@
           "added": "2026-12-21T09:53:41.988Z"
         }
       ],
-      "filesCount": 9
+      "filesCount": 10
     },
     {
       "name": "YM_WELLNESS_2026-10-10",
