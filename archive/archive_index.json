@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T06:28:47.947Z",
+  "lastUpdated": "2026-12-23T06:32:37.634Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -12164,12 +12164,28 @@
       ],
       "files": [
         {
+          "name": "DISCH_614.xls",
+          "path": "archive/ZIM_ATLANTIC_2026-12-22/DISCH_614.xls",
+          "size": 254976,
+          "sha": "0849859a8969dcd66d521050ac3889ab2745748d",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_ATLANTIC_2026-12-22/DISCH_614.xls",
+          "added": "2026-12-23T06:32:22.787Z"
+        },
+        {
           "name": "Storage_Report_ZIM_ATLANTIC_HLC_2026-12-22.pdf",
           "path": "archive/ZIM_ATLANTIC_2026-12-22/Storage_Report_ZIM_ATLANTIC_HLC_2026-12-22.pdf",
           "size": 64055,
           "sha": "b31f18ef0c4fe2956038212ff1bc51e0780c8b83",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_ATLANTIC_2026-12-22/Storage_Report_ZIM_ATLANTIC_HLC_2026-12-22.pdf",
           "added": "2026-12-23T06:25:12.305Z"
+        },
+        {
+          "name": "Storage_Report_ZIM_ATLANTIC_ZIM_2026-12-22.pdf",
+          "path": "archive/ZIM_ATLANTIC_2026-12-22/Storage_Report_ZIM_ATLANTIC_ZIM_2026-12-22.pdf",
+          "size": 102740,
+          "sha": "1d82cbf1c222d23c8f659e44f6daeaa1f4208757",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_ATLANTIC_2026-12-22/Storage_Report_ZIM_ATLANTIC_ZIM_2026-12-22.pdf",
+          "added": "2026-12-23T06:28:44.397Z"
         },
         {
           "name": "ZIM_ATLANTIC_HLC_2026-12-22.xls",
@@ -12188,7 +12204,7 @@
           "added": "2026-12-23T06:28:22.368Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 5
     },
     {
       "name": "ZIM_CHINA_2026-10-26",
