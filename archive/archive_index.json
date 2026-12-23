@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T11:04:35.671Z",
+  "lastUpdated": "2026-12-23T06:24:50.189Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -8351,6 +8351,22 @@
           "added": "2026-12-22T11:04:12.548Z"
         },
         {
+          "name": "LOAD_1246.xls",
+          "path": "archive/SC_HOUSTON_2026-12-22/LOAD_1246.xls",
+          "size": 558080,
+          "sha": "e36c17736e3fca9cd56a6daa8c19170a874b94ad",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-12-22/LOAD_1246.xls",
+          "added": "2026-12-22T11:04:22.284Z"
+        },
+        {
+          "name": "SC_HOUSTON.pdf",
+          "path": "archive/SC_HOUSTON_2026-12-22/SC_HOUSTON.pdf",
+          "size": 287685,
+          "sha": "bda92cd3ccd2fbd6aa9f6a57d6968db4a51aace4",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-12-22/SC_HOUSTON.pdf",
+          "added": "2026-12-22T11:04:33.388Z"
+        },
+        {
           "name": "SC_HOUSTON_ONE_2026-12-22.xls",
           "path": "archive/SC_HOUSTON_2026-12-22/SC_HOUSTON_ONE_2026-12-22.xls",
           "size": 842752,
@@ -8383,7 +8399,7 @@
           "added": "2026-12-22T10:57:37.117Z"
         }
       ],
-      "filesCount": 5
+      "filesCount": 7
     },
     {
       "name": "SFTALP",
@@ -12138,6 +12154,24 @@
         }
       ],
       "filesCount": 7
+    },
+    {
+      "name": "ZIM_ATLANTIC_2026-12-22",
+      "path": "archive/ZIM_ATLANTIC_2026-12-22",
+      "lines": [
+        "HLC"
+      ],
+      "files": [
+        {
+          "name": "ZIM_ATLANTIC_HLC_2026-12-22.xls",
+          "path": "archive/ZIM_ATLANTIC_2026-12-22/ZIM_ATLANTIC_HLC_2026-12-22.xls",
+          "size": 224768,
+          "sha": "252d6917b0215b1735310ae0af768b355fa8fbd4",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_ATLANTIC_2026-12-22/ZIM_ATLANTIC_HLC_2026-12-22.xls",
+          "added": "2026-12-23T06:24:40.135Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "ZIM_CHINA_2026-10-26",
