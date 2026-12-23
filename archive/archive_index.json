@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T08:02:06.244Z",
+  "lastUpdated": "2026-12-23T09:28:49.762Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -10809,7 +10809,23 @@
           "added": "2026-11-29T10:17:23.062Z"
         }
       ],
-      "filesCount": 15
+      "filesCount": 15,
+      "versions": [
+        {
+          "n": 2,
+          "files": [
+            {
+              "name": "YM_WHOLESOME_MSC_2026-11-28.xls",
+              "path": "archive/YM_WHOLESOME_2026-11-28/_versions/v2/YM_WHOLESOME_MSC_2026-11-28.xls",
+              "size": 74752,
+              "sha": "4de18c22683047a77485d77487800d92fc317388",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WHOLESOME_2026-11-28/_versions/v2/YM_WHOLESOME_MSC_2026-11-28.xls"
+            }
+          ],
+          "t": "2026-12-23T09:28:45.996Z",
+          "u": "المدير العام"
+        }
+      ]
     },
     {
       "name": "YM_WINDOW_2026-12-18",
