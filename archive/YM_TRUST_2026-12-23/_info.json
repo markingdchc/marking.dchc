@@ -1,0 +1,18 @@
+{
+  "shipName": "YM_TRUST",
+  "date": "2026-12-23",
+  "lastUpdate": "2026-12-24T06:49:09.387Z",
+  "lines": [
+    "HMM"
+  ],
+  "documents": [],
+  "history": {
+    "YM_TRUST_HMM_2026-12-23.xls": [
+      {
+        "t": "2026-12-24T06:49:09.892Z",
+        "a": "add",
+        "u": "Ahmed Dawoud"
+      }
+    ]
+  }
+}
