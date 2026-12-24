@@ -1,0 +1,18 @@
+{
+  "shipName": "YM_WELCOME",
+  "date": "2026-11-21",
+  "lastUpdate": "2026-12-24T07:45:13.118Z",
+  "lines": [
+    "YML"
+  ],
+  "documents": [],
+  "history": {
+    "YM_WELCOME_YML_2026-11-21.xls": [
+      {
+        "t": "2026-12-24T07:45:13.540Z",
+        "a": "add",
+        "u": "المدير العام"
+      }
+    ]
+  }
+}
