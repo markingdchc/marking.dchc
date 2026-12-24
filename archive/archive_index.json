@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T06:49:30.825Z",
+  "lastUpdated": "2026-12-24T06:55:24.607Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -9883,9 +9883,18 @@
       "name": "YM_TRUST_2026-12-23",
       "path": "archive/YM_TRUST_2026-12-23",
       "lines": [
-        "HMM"
+        "HMM",
+        "ONE"
       ],
       "files": [
+        {
+          "name": "Storage_Report_YM_TRUST_HMM_2026-12-23.pdf",
+          "path": "archive/YM_TRUST_2026-12-23/Storage_Report_YM_TRUST_HMM_2026-12-23.pdf",
+          "size": 33037,
+          "sha": "e238be2f93f79db38982b1f65d4b14a74419e739",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRUST_2026-12-23/Storage_Report_YM_TRUST_HMM_2026-12-23.pdf",
+          "added": "2026-12-24T06:49:28.400Z"
+        },
         {
           "name": "YM_TRUST_HMM_2026-12-23.xls",
           "path": "archive/YM_TRUST_2026-12-23/YM_TRUST_HMM_2026-12-23.xls",
@@ -9893,9 +9902,17 @@
           "sha": "1f776ae2bdefca1768981c2293b720992dcfce9b",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRUST_2026-12-23/YM_TRUST_HMM_2026-12-23.xls",
           "added": "2026-12-24T06:49:09.892Z"
+        },
+        {
+          "name": "YM_TRUST_ONE_2026-12-23.xls",
+          "path": "archive/YM_TRUST_2026-12-23/YM_TRUST_ONE_2026-12-23.xls",
+          "size": 178688,
+          "sha": "d1ff434766aade8d2dd27a981435f2779793dd67",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRUST_2026-12-23/YM_TRUST_ONE_2026-12-23.xls",
+          "added": "2026-12-24T06:55:10.607Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 3
     },
     {
       "name": "YM_TRUTH_2026-12-04",
