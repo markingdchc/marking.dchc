@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T06:39:50.480Z",
+  "lastUpdated": "2026-12-24T06:42:30.532Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -1632,9 +1632,17 @@
           "sha": "2a73d426a5eb10aa8485953f84222f7ec543b833",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ATHENA_2026-12-22/ATHENA_ONE_2026-12-22.xls",
           "added": "2026-12-24T06:39:36.196Z"
+        },
+        {
+          "name": "Storage_Report_ATHENA_ONE_2026-12-22.pdf",
+          "path": "archive/ATHENA_2026-12-22/Storage_Report_ATHENA_ONE_2026-12-22.pdf",
+          "size": 34071,
+          "sha": "e1e965f418ebe4d9aafdd966955de86f8cd64f00",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ATHENA_2026-12-22/Storage_Report_ATHENA_ONE_2026-12-22.pdf",
+          "added": "2026-12-24T06:42:19.738Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 2
     },
     {
       "name": "CARMEL_I_2026-10-05",
