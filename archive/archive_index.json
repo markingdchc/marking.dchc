@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T07:45:06.107Z",
+  "lastUpdated": "2026-12-24T07:45:16.998Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -10320,6 +10320,24 @@
       "filesCount": 14
     },
     {
+      "name": "YM_WELCOME_2026-11-21",
+      "path": "archive/YM_WELCOME_2026-11-21",
+      "lines": [
+        "YML"
+      ],
+      "files": [
+        {
+          "name": "YM_WELCOME_YML_2026-11-21.xls",
+          "path": "archive/YM_WELCOME_2026-11-21/YM_WELCOME_YML_2026-11-21.xls",
+          "size": 54784,
+          "sha": "2b9247f763f8aa068adb691bd145be60c352921b",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-11-21/YM_WELCOME_YML_2026-11-21.xls",
+          "added": "2026-12-24T07:45:13.540Z"
+        }
+      ],
+      "filesCount": 1
+    },
+    {
       "name": "YM_WELCOME_2026-11-27",
       "path": "archive/YM_WELCOME_2026-11-27",
       "lines": [
@@ -10580,6 +10598,13 @@
         {
           "n": 5,
           "files": [
+            {
+              "name": "Storage_Report_YM_WELCOME_YML_2026-12-21.pdf",
+              "path": "archive/YM_WELCOME_2026-12-21/_versions/v5/Storage_Report_YM_WELCOME_YML_2026-12-21.pdf",
+              "size": 215065,
+              "sha": "9f197a1bc38e1751ade31f81462763861d337295",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELCOME_2026-12-21/_versions/v5/Storage_Report_YM_WELCOME_YML_2026-12-21.pdf"
+            },
             {
               "name": "YM_WELCOME_YML_2026-12-21.xls",
               "path": "archive/YM_WELCOME_2026-12-21/_versions/v5/YM_WELCOME_YML_2026-12-21.xls",
