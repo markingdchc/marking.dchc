@@ -1,0 +1,18 @@
+{
+  "shipName": "ATHENA",
+  "date": "2026-12-22",
+  "lastUpdate": "2026-12-24T06:39:35.653Z",
+  "lines": [
+    "ONE"
+  ],
+  "documents": [],
+  "history": {
+    "ATHENA_ONE_2026-12-22.xls": [
+      {
+        "t": "2026-12-24T06:39:36.196Z",
+        "a": "add",
+        "u": "motea"
+      }
+    ]
+  }
+}
