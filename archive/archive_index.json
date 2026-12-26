@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T08:03:13.715Z",
+  "lastUpdated": "2026-12-26T08:22:45.611Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -3290,10 +3290,31 @@
               "size": 387584,
               "sha": "d10570c684b8b7afbe9fdcd6baca4d03c7890f86",
               "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ELBELLA_2026-12-24/_versions/v2/ELBELLA_CMA_2026-12-24.xls"
+            },
+            {
+              "name": "Storage_Report_ELBELLA_CMA_2026-12-24.pdf",
+              "path": "archive/ELBELLA_2026-12-24/_versions/v2/Storage_Report_ELBELLA_CMA_2026-12-24.pdf",
+              "size": 86035,
+              "sha": "76f09b0ab025696aff9988f58f07e9415684a10c",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ELBELLA_2026-12-24/_versions/v2/Storage_Report_ELBELLA_CMA_2026-12-24.pdf"
             }
           ],
           "t": "2026-12-26T08:02:58.247Z",
           "u": "المدير العام"
+        },
+        {
+          "n": 3,
+          "files": [
+            {
+              "name": "ELBELLA_CMA_2026-12-24.xls",
+              "path": "archive/ELBELLA_2026-12-24/_versions/v3/ELBELLA_CMA_2026-12-24.xls",
+              "size": 411648,
+              "sha": "30b2181b1ddce56c764d68989883cf42b4179e71",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ELBELLA_2026-12-24/_versions/v3/ELBELLA_CMA_2026-12-24.xls"
+            }
+          ],
+          "t": "2026-12-26T08:22:41.131Z",
+          "u": "Ahmed Dawoud"
         }
       ]
     },
