@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T09:09:19.431Z",
+  "lastUpdated": "2026-12-26T09:22:50.335Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -3271,12 +3271,28 @@
           "added": "2026-12-26T09:08:21.723Z"
         },
         {
+          "name": "ELBELLA.pdf",
+          "path": "archive/ELBELLA_2026-12-24/ELBELLA.pdf",
+          "size": 253112,
+          "sha": "fb321dbdc2c60840c98875de1313b6d27994abfc",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ELBELLA_2026-12-24/ELBELLA.pdf",
+          "added": "2026-12-26T09:08:27.866Z"
+        },
+        {
           "name": "ELBELLA_CMA_2026-12-24.xls",
           "path": "archive/ELBELLA_2026-12-24/ELBELLA_CMA_2026-12-24.xls",
           "size": 412160,
           "sha": "250dcb698fbb863aad3b0d025150532f6f484cd6",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ELBELLA_2026-12-24/ELBELLA_CMA_2026-12-24.xls",
           "added": "2026-12-26T07:12:33.635Z"
+        },
+        {
+          "name": "LOAD_215.xls",
+          "path": "archive/ELBELLA_2026-12-24/LOAD_215.xls",
+          "size": 146432,
+          "sha": "7c5609ad57805ee9c1452cc0547c0fddbbe541a8",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ELBELLA_2026-12-24/LOAD_215.xls",
+          "added": "2026-12-26T09:08:44.584Z"
         },
         {
           "name": "Storage_Report_ELBELLA_CMA_2026-12-24.pdf",
@@ -3287,7 +3303,7 @@
           "added": "2026-12-26T07:12:51.461Z"
         }
       ],
-      "filesCount": 3,
+      "filesCount": 5,
       "versions": [
         {
           "n": 2,
@@ -5396,6 +5412,14 @@
       ],
       "files": [
         {
+          "name": "LOAD_922.xls",
+          "path": "archive/MED_TRABZON_2026-12-24/LOAD_922.xls",
+          "size": 430592,
+          "sha": "65916bed9b4e588377c6407d49cad60b68bf0656",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MED_TRABZON_2026-12-24/LOAD_922.xls",
+          "added": "2026-12-26T09:22:41.183Z"
+        },
+        {
           "name": "MED_TRABZON_MSC_2026-12-24.xls",
           "path": "archive/MED_TRABZON_2026-12-24/MED_TRABZON_MSC_2026-12-24.xls",
           "size": 896000,
@@ -5412,7 +5436,7 @@
           "added": "2026-12-26T08:54:27.303Z"
         }
       ],
-      "filesCount": 2
+      "filesCount": 3
     },
     {
       "name": "MITO_2026-10-17",
