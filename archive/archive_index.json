@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T11:56:03.645Z",
+  "lastUpdated": "2026-12-26T07:12:38.101Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -3254,6 +3254,24 @@
         }
       ],
       "filesCount": 5
+    },
+    {
+      "name": "ELBELLA_2026-12-24",
+      "path": "archive/ELBELLA_2026-12-24",
+      "lines": [
+        "CMA"
+      ],
+      "files": [
+        {
+          "name": "ELBELLA_CMA_2026-12-24.xls",
+          "path": "archive/ELBELLA_2026-12-24/ELBELLA_CMA_2026-12-24.xls",
+          "size": 412160,
+          "sha": "250dcb698fbb863aad3b0d025150532f6f484cd6",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ELBELLA_2026-12-24/ELBELLA_CMA_2026-12-24.xls",
+          "added": "2026-12-26T07:12:33.635Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "FINALOUT",
