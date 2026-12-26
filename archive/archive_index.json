@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T08:54:29.654Z",
+  "lastUpdated": "2026-12-26T09:08:27.873Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -3263,6 +3263,14 @@
       ],
       "files": [
         {
+          "name": "DISCH_172.xls",
+          "path": "archive/ELBELLA_2026-12-24/DISCH_172.xls",
+          "size": 110080,
+          "sha": "28776e518dfcfc33a07578010d9abeec8b2d8a2f",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ELBELLA_2026-12-24/DISCH_172.xls",
+          "added": "2026-12-26T09:08:21.723Z"
+        },
+        {
           "name": "ELBELLA_CMA_2026-12-24.xls",
           "path": "archive/ELBELLA_2026-12-24/ELBELLA_CMA_2026-12-24.xls",
           "size": 412160,
@@ -3279,7 +3287,7 @@
           "added": "2026-12-26T07:12:51.461Z"
         }
       ],
-      "filesCount": 2,
+      "filesCount": 3,
       "versions": [
         {
           "n": 2,
@@ -5394,9 +5402,17 @@
           "sha": "d681b730e21764a1954143a67dcde2e051252a17",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MED_TRABZON_2026-12-24/MED_TRABZON_MSC_2026-12-24.xls",
           "added": "2026-12-26T08:54:06.675Z"
+        },
+        {
+          "name": "Storage_Report_MED_TRABZON_MSC_2026-12-24.pdf",
+          "path": "archive/MED_TRABZON_2026-12-24/Storage_Report_MED_TRABZON_MSC_2026-12-24.pdf",
+          "size": 69710,
+          "sha": "fc91e42e463d887e2c4c4163c136e30d22c9c2c2",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MED_TRABZON_2026-12-24/Storage_Report_MED_TRABZON_MSC_2026-12-24.pdf",
+          "added": "2026-12-26T08:54:27.303Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 2
     },
     {
       "name": "MITO_2026-10-17",
