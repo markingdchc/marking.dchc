@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T08:38:06.070Z",
+  "lastUpdated": "2026-12-26T08:54:12.722Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -5381,6 +5381,24 @@
       "filesCount": 5
     },
     {
+      "name": "MED_TRABZON_2026-12-24",
+      "path": "archive/MED_TRABZON_2026-12-24",
+      "lines": [
+        "MSC"
+      ],
+      "files": [
+        {
+          "name": "MED_TRABZON_MSC_2026-12-24.xls",
+          "path": "archive/MED_TRABZON_2026-12-24/MED_TRABZON_MSC_2026-12-24.xls",
+          "size": 896000,
+          "sha": "d681b730e21764a1954143a67dcde2e051252a17",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MED_TRABZON_2026-12-24/MED_TRABZON_MSC_2026-12-24.xls",
+          "added": "2026-12-26T08:54:06.675Z"
+        }
+      ],
+      "filesCount": 1
+    },
+    {
       "name": "MITO_2026-10-17",
       "path": "archive/MITO_2026-10-17",
       "lines": [
@@ -8019,9 +8037,17 @@
           "sha": "c1b7a877dc584e9cfbe88c221bbe9c5a3a0eb06b",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/PAN_GG_2026-12-25/Storage_Report_PAN_GG_ONE_2026-12-25.pdf",
           "added": "2026-12-26T08:33:47.650Z"
+        },
+        {
+          "name": "Storage_Report_PAN_GG_YML_2026-12-25.pdf",
+          "path": "archive/PAN_GG_2026-12-25/Storage_Report_PAN_GG_YML_2026-12-25.pdf",
+          "size": 26388,
+          "sha": "72c85f68fe53b471a5562c5738b1c4fa46b271ac",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/PAN_GG_2026-12-25/Storage_Report_PAN_GG_YML_2026-12-25.pdf",
+          "added": "2026-12-26T08:38:03.608Z"
         }
       ],
-      "filesCount": 5
+      "filesCount": 6
     },
     {
       "name": "REMAH_2026-10-14",
