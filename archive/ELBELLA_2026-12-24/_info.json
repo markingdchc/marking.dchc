@@ -41,6 +41,13 @@
         "a": "add",
         "u": "Ahmed Dawoud"
       }
+    ],
+    "_versions/v3/Storage_Report_ELBELLA_CMA_2026-12-24.pdf": [
+      {
+        "t": "2026-12-26T08:22:57.219Z",
+        "a": "add",
+        "u": "Ahmed Dawoud"
+      }
     ]
   },
   "versions": [
@@ -58,7 +65,8 @@
       "t": "2026-12-26T08:22:41.131Z",
       "u": "Ahmed Dawoud",
       "files": [
-        "ELBELLA_CMA_2026-12-24.xls"
+        "ELBELLA_CMA_2026-12-24.xls",
+        "Storage_Report_ELBELLA_CMA_2026-12-24.pdf"
       ]
     }
   ]
