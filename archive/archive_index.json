@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T08:22:59.489Z",
+  "lastUpdated": "2026-12-26T08:28:05.089Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -3311,6 +3311,13 @@
               "size": 411648,
               "sha": "30b2181b1ddce56c764d68989883cf42b4179e71",
               "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ELBELLA_2026-12-24/_versions/v3/ELBELLA_CMA_2026-12-24.xls"
+            },
+            {
+              "name": "Storage_Report_ELBELLA_CMA_2026-12-24.pdf",
+              "path": "archive/ELBELLA_2026-12-24/_versions/v3/Storage_Report_ELBELLA_CMA_2026-12-24.pdf",
+              "size": 85731,
+              "sha": "ea7dc995d7a31e20fbe294f7634ae0afab3e63f4",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ELBELLA_2026-12-24/_versions/v3/Storage_Report_ELBELLA_CMA_2026-12-24.pdf"
             }
           ],
           "t": "2026-12-26T08:22:41.131Z",
@@ -7963,6 +7970,24 @@
         }
       ],
       "filesCount": 11
+    },
+    {
+      "name": "PAN_GG_2026-12-25",
+      "path": "archive/PAN_GG_2026-12-25",
+      "lines": [
+        "MGL"
+      ],
+      "files": [
+        {
+          "name": "PAN_GG_MGL_2026-12-25.xls",
+          "path": "archive/PAN_GG_2026-12-25/PAN_GG_MGL_2026-12-25.xls",
+          "size": 53248,
+          "sha": "780b279bc3c9894d0a8c64190e6ddb1c1ad414cd",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/PAN_GG_2026-12-25/PAN_GG_MGL_2026-12-25.xls",
+          "added": "2026-12-26T08:28:00.495Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "REMAH_2026-10-14",
