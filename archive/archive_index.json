@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T08:33:49.947Z",
+  "lastUpdated": "2026-12-26T08:37:52.569Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -7976,7 +7976,8 @@
       "path": "archive/PAN_GG_2026-12-25",
       "lines": [
         "MGL",
-        "ONE"
+        "ONE",
+        "YML"
       ],
       "files": [
         {
@@ -7996,15 +7997,31 @@
           "added": "2026-12-26T08:33:32.477Z"
         },
         {
+          "name": "PAN_GG_YML_2026-12-25.xls",
+          "path": "archive/PAN_GG_2026-12-25/PAN_GG_YML_2026-12-25.xls",
+          "size": 252416,
+          "sha": "19a6a0c9c3bb3f9b6574588f1921748211e575f6",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/PAN_GG_2026-12-25/PAN_GG_YML_2026-12-25.xls",
+          "added": "2026-12-26T08:37:48.735Z"
+        },
+        {
           "name": "Storage_Report_PAN_GG_MGL_2026-12-25.pdf",
           "path": "archive/PAN_GG_2026-12-25/Storage_Report_PAN_GG_MGL_2026-12-25.pdf",
           "size": 25297,
           "sha": "ece795404c512c24ea193ac72a6f3db7b954f7d7",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/PAN_GG_2026-12-25/Storage_Report_PAN_GG_MGL_2026-12-25.pdf",
           "added": "2026-12-26T08:28:19.185Z"
+        },
+        {
+          "name": "Storage_Report_PAN_GG_ONE_2026-12-25.pdf",
+          "path": "archive/PAN_GG_2026-12-25/Storage_Report_PAN_GG_ONE_2026-12-25.pdf",
+          "size": 26002,
+          "sha": "c1b7a877dc584e9cfbe88c221bbe9c5a3a0eb06b",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/PAN_GG_2026-12-25/Storage_Report_PAN_GG_ONE_2026-12-25.pdf",
+          "added": "2026-12-26T08:33:47.650Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 5
     },
     {
       "name": "REMAH_2026-10-14",
