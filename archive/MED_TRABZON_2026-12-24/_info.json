@@ -1,0 +1,18 @@
+{
+  "shipName": "MED_TRABZON",
+  "date": "2026-12-24",
+  "lastUpdate": "2026-12-26T08:54:06.249Z",
+  "lines": [
+    "MSC"
+  ],
+  "documents": [],
+  "history": {
+    "MED_TRABZON_MSC_2026-12-24.xls": [
+      {
+        "t": "2026-12-26T08:54:06.675Z",
+        "a": "add",
+        "u": "motea"
+      }
+    ]
+  }
+}
