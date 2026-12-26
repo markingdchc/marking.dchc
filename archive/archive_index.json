@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T09:28:25.150Z",
+  "lastUpdated": "2026-12-26T09:30:55.850Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -334,6 +334,14 @@
       ],
       "files": [
         {
+          "name": "ADELINA.pdf",
+          "path": "archive/ADELINA_2026-12-25/ADELINA.pdf",
+          "size": 297204,
+          "sha": "073592ebb4079006a129a937f2fa8b13ff3b6042",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ADELINA_2026-12-25/ADELINA.pdf",
+          "added": "2026-12-26T09:30:48.035Z"
+        },
+        {
           "name": "ADELINA_HLC_2026-12-25.xls",
           "path": "archive/ADELINA_2026-12-25/ADELINA_HLC_2026-12-25.xls",
           "size": 54784,
@@ -350,7 +358,7 @@
           "added": "2026-12-26T09:26:02.076Z"
         }
       ],
-      "filesCount": 2
+      "filesCount": 3
     },
     {
       "name": "ADMIRAL_SUN_2026-12-13",
@@ -5669,9 +5677,17 @@
           "sha": "d681b730e21764a1954143a67dcde2e051252a17",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_ATHENS_2026-12-23/MSC_ATHENS_MSC_2026-12-23.xls",
           "added": "2026-12-26T09:27:30.055Z"
+        },
+        {
+          "name": "Storage_Report_MSC_ATHENS_MSC_2026-12-23.pdf",
+          "path": "archive/MSC_ATHENS_2026-12-23/Storage_Report_MSC_ATHENS_MSC_2026-12-23.pdf",
+          "size": 527349,
+          "sha": "5efef08fb9267ef2c9a01b147f903f128247c377",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_ATHENS_2026-12-23/Storage_Report_MSC_ATHENS_MSC_2026-12-23.pdf",
+          "added": "2026-12-26T09:28:21.367Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 2
     },
     {
       "name": "MSC_BELLE_2026-07-06",
