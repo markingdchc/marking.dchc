@@ -1,15 +1,23 @@
 {
   "shipName": "ADELINA",
   "date": "2026-12-25",
-  "lastUpdate": "2026-12-26T09:23:34.773Z",
+  "lastUpdate": "2026-12-26T09:26:01.484Z",
   "lines": [
-    "HLC"
+    "HLC",
+    "ONE"
   ],
   "documents": [],
   "history": {
     "ADELINA_HLC_2026-12-25.xls": [
       {
         "t": "2026-12-26T09:23:35.331Z",
+        "a": "add",
+        "u": "Ahmed Dawoud"
+      }
+    ],
+    "ADELINA_ONE_2026-12-25.xls": [
+      {
+        "t": "2026-12-26T09:26:02.076Z",
         "a": "add",
         "u": "Ahmed Dawoud"
       }
