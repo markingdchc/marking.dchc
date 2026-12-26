@@ -1,0 +1,18 @@
+{
+  "shipName": "PAN_GG",
+  "date": "2026-12-25",
+  "lastUpdate": "2026-12-26T08:28:00.035Z",
+  "lines": [
+    "MGL"
+  ],
+  "documents": [],
+  "history": {
+    "PAN_GG_MGL_2026-12-25.xls": [
+      {
+        "t": "2026-12-26T08:28:00.495Z",
+        "a": "add",
+        "u": "Aya Ali"
+      }
+    ]
+  }
+}
