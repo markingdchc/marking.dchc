@@ -1,0 +1,18 @@
+{
+  "shipName": "MSC_ATHENS",
+  "date": "2026-12-23",
+  "lastUpdate": "2026-12-26T09:27:29.572Z",
+  "lines": [
+    "MSC"
+  ],
+  "documents": [],
+  "history": {
+    "MSC_ATHENS_MSC_2026-12-23.xls": [
+      {
+        "t": "2026-12-26T09:27:30.055Z",
+        "a": "add",
+        "u": "motea"
+      }
+    ]
+  }
+}
