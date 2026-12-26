@@ -27,6 +27,13 @@
         "a": "add",
         "u": "المدير العام"
       }
+    ],
+    "_versions/v2/Storage_Report_ELBELLA_CMA_2026-12-24.pdf": [
+      {
+        "t": "2026-12-26T08:03:10.760Z",
+        "a": "add",
+        "u": "المدير العام"
+      }
     ]
   },
   "versions": [
@@ -35,7 +42,8 @@
       "t": "2026-12-26T08:02:58.247Z",
       "u": "المدير العام",
       "files": [
-        "ELBELLA_CMA_2026-12-24.xls"
+        "ELBELLA_CMA_2026-12-24.xls",
+        "Storage_Report_ELBELLA_CMA_2026-12-24.pdf"
       ]
     }
   ]
