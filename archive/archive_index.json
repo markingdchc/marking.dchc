@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T09:22:50.335Z",
+  "lastUpdated": "2026-12-26T09:23:40.484Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -324,6 +324,24 @@
         }
       ],
       "filesCount": 6
+    },
+    {
+      "name": "ADELINA_2026-12-25",
+      "path": "archive/ADELINA_2026-12-25",
+      "lines": [
+        "HLC"
+      ],
+      "files": [
+        {
+          "name": "ADELINA_HLC_2026-12-25.xls",
+          "path": "archive/ADELINA_2026-12-25/ADELINA_HLC_2026-12-25.xls",
+          "size": 54784,
+          "sha": "92724468ea398f3a4ec8226f578fe38b40240dcb",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ADELINA_2026-12-25/ADELINA_HLC_2026-12-25.xls",
+          "added": "2026-12-26T09:23:35.331Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "ADMIRAL_SUN_2026-12-13",
@@ -5420,6 +5438,14 @@
           "added": "2026-12-26T09:22:41.183Z"
         },
         {
+          "name": "MED_TRABZON.pdf",
+          "path": "archive/MED_TRABZON_2026-12-24/MED_TRABZON.pdf",
+          "size": 257130,
+          "sha": "78aa85bdc7497c54de26c4545998767d10c4e1ad",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MED_TRABZON_2026-12-24/MED_TRABZON.pdf",
+          "added": "2026-12-26T09:22:50.625Z"
+        },
+        {
           "name": "MED_TRABZON_MSC_2026-12-24.xls",
           "path": "archive/MED_TRABZON_2026-12-24/MED_TRABZON_MSC_2026-12-24.xls",
           "size": 896000,
@@ -5436,7 +5462,7 @@
           "added": "2026-12-26T08:54:27.303Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 4
     },
     {
       "name": "MITO_2026-10-17",
