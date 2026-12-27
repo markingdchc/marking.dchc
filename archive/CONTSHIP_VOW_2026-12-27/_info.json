@@ -1,15 +1,23 @@
 {
   "shipName": "CONTSHIP_VOW",
   "date": "2026-12-27",
-  "lastUpdate": "2026-12-27T11:05:03.472Z",
+  "lastUpdate": "2026-12-27T11:12:38.321Z",
   "lines": [
-    "HMM"
+    "HMM",
+    "YML"
   ],
   "documents": [],
   "history": {
     "CONTSHIP_VOW_HMM_2026-12-27.xls": [
       {
         "t": "2026-12-27T11:05:04.001Z",
+        "a": "add",
+        "u": "Aya Ali"
+      }
+    ],
+    "CONTSHIP_VOW_YML_2026-12-27.xls": [
+      {
+        "t": "2026-12-27T11:12:38.832Z",
         "a": "add",
         "u": "Aya Ali"
       }
