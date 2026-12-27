@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T09:22:27.923Z",
+  "lastUpdated": "2026-12-27T10:33:03.818Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -10377,7 +10377,8 @@
         "YML",
         "HMM",
         "MOH",
-        "ONE"
+        "ONE",
+        "MSC"
       ],
       "files": [
         {
@@ -10395,6 +10396,14 @@
           "sha": "c77528c33b72f8fdd3b8ba8bef0b74f5ddffc003",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRUTH_2026-12-27/Storage_Report_YM_TRUTH_MOH_2026-12-27.pdf",
           "added": "2026-12-27T09:15:35.730Z"
+        },
+        {
+          "name": "Storage_Report_YM_TRUTH_ONE_2026-12-27.pdf",
+          "path": "archive/YM_TRUTH_2026-12-27/Storage_Report_YM_TRUTH_ONE_2026-12-27.pdf",
+          "size": 266413,
+          "sha": "0fcc65cec9177f6cd532fd7f5061f2d531ba261a",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRUTH_2026-12-27/Storage_Report_YM_TRUTH_ONE_2026-12-27.pdf",
+          "added": "2026-12-27T09:22:25.293Z"
         },
         {
           "name": "Storage_Report_YM_TRUTH_YML_2026-12-27.pdf",
@@ -10421,6 +10430,14 @@
           "added": "2026-12-27T09:14:53.660Z"
         },
         {
+          "name": "YM_TRUTH_MSC_2026-12-27.xls",
+          "path": "archive/YM_TRUTH_2026-12-27/YM_TRUTH_MSC_2026-12-27.xls",
+          "size": 107520,
+          "sha": "13e82911a1fa5c5168288c0d37f85e6703010309",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRUTH_2026-12-27/YM_TRUTH_MSC_2026-12-27.xls",
+          "added": "2026-12-27T10:32:58.911Z"
+        },
+        {
           "name": "YM_TRUTH_ONE_2026-12-27.xls",
           "path": "archive/YM_TRUTH_2026-12-27/YM_TRUTH_ONE_2026-12-27.xls",
           "size": 1274880,
@@ -10437,7 +10454,7 @@
           "added": "2026-12-27T08:22:43.286Z"
         }
       ],
-      "filesCount": 7
+      "filesCount": 9
     },
     {
       "name": "YM_WARMTH_2026-10-14",
