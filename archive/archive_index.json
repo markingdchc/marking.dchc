@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T10:33:18.468Z",
+  "lastUpdated": "2026-12-27T11:04:47.903Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -10382,6 +10382,14 @@
       ],
       "files": [
         {
+          "name": "DISCH_364.xls",
+          "path": "archive/YM_TRUTH_2026-12-27/DISCH_364.xls",
+          "size": 172032,
+          "sha": "fe3c90be43768425306c7f17d3be3b63d94297fe",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRUTH_2026-12-27/DISCH_364.xls",
+          "added": "2026-12-27T11:04:38.743Z"
+        },
+        {
           "name": "Storage_Report_YM_TRUTH_HMM_2026-12-27.pdf",
           "path": "archive/YM_TRUTH_2026-12-27/Storage_Report_YM_TRUTH_HMM_2026-12-27.pdf",
           "size": 30345,
@@ -10396,6 +10404,14 @@
           "sha": "c77528c33b72f8fdd3b8ba8bef0b74f5ddffc003",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRUTH_2026-12-27/Storage_Report_YM_TRUTH_MOH_2026-12-27.pdf",
           "added": "2026-12-27T09:15:35.730Z"
+        },
+        {
+          "name": "Storage_Report_YM_TRUTH_MSC_2026-12-27.pdf",
+          "path": "archive/YM_TRUTH_2026-12-27/Storage_Report_YM_TRUTH_MSC_2026-12-27.pdf",
+          "size": 34645,
+          "sha": "14c3568cb7a6b0e43df2e47e640bc5626a0c46d1",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRUTH_2026-12-27/Storage_Report_YM_TRUTH_MSC_2026-12-27.pdf",
+          "added": "2026-12-27T10:33:15.785Z"
         },
         {
           "name": "Storage_Report_YM_TRUTH_ONE_2026-12-27.pdf",
@@ -10454,7 +10470,7 @@
           "added": "2026-12-27T08:22:43.286Z"
         }
       ],
-      "filesCount": 9
+      "filesCount": 11
     },
     {
       "name": "YM_WARMTH_2026-10-14",
