@@ -1,9 +1,10 @@
 {
   "shipName": "YM_TRUTH",
   "date": "2026-12-27",
-  "lastUpdate": "2026-12-27T08:22:42.691Z",
+  "lastUpdate": "2026-12-27T08:55:59.989Z",
   "lines": [
-    "YML"
+    "YML",
+    "HMM"
   ],
   "documents": [],
   "history": {
@@ -17,6 +18,13 @@
     "Storage_Report_YM_TRUTH_YML_2026-12-27.pdf": [
       {
         "t": "2026-12-27T08:23:13.886Z",
+        "a": "add",
+        "u": "motea"
+      }
+    ],
+    "YM_TRUTH_HMM_2026-12-27.xls": [
+      {
+        "t": "2026-12-27T08:56:00.452Z",
         "a": "add",
         "u": "motea"
       }
