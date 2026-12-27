@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T11:08:41.408Z",
+  "lastUpdated": "2026-12-27T08:22:53.720Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -5669,6 +5669,22 @@
           "added": "2026-12-26T11:08:13.315Z"
         },
         {
+          "name": "LOAD_2746.xls",
+          "path": "archive/MSC_ATHENS_2026-12-19/LOAD_2746.xls",
+          "size": 1212416,
+          "sha": "8f80a846f9cb257ed1ba9c1be0393a7ad6f57357",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_ATHENS_2026-12-19/LOAD_2746.xls",
+          "added": "2026-12-26T11:08:30.253Z"
+        },
+        {
+          "name": "MSC_ATHENS.pdf",
+          "path": "archive/MSC_ATHENS_2026-12-19/MSC_ATHENS.pdf",
+          "size": 274870,
+          "sha": "b9c06be195c52a995254a85f658204d830a2ef4f",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_ATHENS_2026-12-19/MSC_ATHENS.pdf",
+          "added": "2026-12-26T11:08:56.053Z"
+        },
+        {
           "name": "MSC_ATHENS_MSC_2026-12-19.xls",
           "path": "archive/MSC_ATHENS_2026-12-19/MSC_ATHENS_MSC_2026-12-19.xls",
           "size": 159744,
@@ -5685,7 +5701,7 @@
           "added": "2026-12-24T11:04:44.030Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 5
     },
     {
       "name": "MSC_ATHENS_2026-12-23",
@@ -10353,6 +10369,24 @@
         }
       ],
       "filesCount": 6
+    },
+    {
+      "name": "YM_TRUTH_2026-12-27",
+      "path": "archive/YM_TRUTH_2026-12-27",
+      "lines": [
+        "YML"
+      ],
+      "files": [
+        {
+          "name": "YM_TRUTH_YML_2026-12-27.xls",
+          "path": "archive/YM_TRUTH_2026-12-27/YM_TRUTH_YML_2026-12-27.xls",
+          "size": 737280,
+          "sha": "291685d9e5769ef4e392b674ca2218c08f6be56a",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRUTH_2026-12-27/YM_TRUTH_YML_2026-12-27.xls",
+          "added": "2026-12-27T08:22:43.286Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "YM_WARMTH_2026-10-14",
