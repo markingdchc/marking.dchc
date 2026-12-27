@@ -1,12 +1,13 @@
 {
   "shipName": "YM_TRUTH",
   "date": "2026-12-27",
-  "lastUpdate": "2026-12-27T09:22:06.462Z",
+  "lastUpdate": "2026-12-27T10:32:58.465Z",
   "lines": [
     "YML",
     "HMM",
     "MOH",
-    "ONE"
+    "ONE",
+    "MSC"
   ],
   "documents": [],
   "history": {
@@ -62,6 +63,13 @@
     "Storage_Report_YM_TRUTH_ONE_2026-12-27.pdf": [
       {
         "t": "2026-12-27T09:22:25.293Z",
+        "a": "add",
+        "u": "motea"
+      }
+    ],
+    "YM_TRUTH_MSC_2026-12-27.xls": [
+      {
+        "t": "2026-12-27T10:32:58.911Z",
         "a": "add",
         "u": "motea"
       }
