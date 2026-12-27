@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T08:23:16.849Z",
+  "lastUpdated": "2026-12-27T08:56:10.417Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -10374,9 +10374,26 @@
       "name": "YM_TRUTH_2026-12-27",
       "path": "archive/YM_TRUTH_2026-12-27",
       "lines": [
-        "YML"
+        "YML",
+        "HMM"
       ],
       "files": [
+        {
+          "name": "Storage_Report_YM_TRUTH_YML_2026-12-27.pdf",
+          "path": "archive/YM_TRUTH_2026-12-27/Storage_Report_YM_TRUTH_YML_2026-12-27.pdf",
+          "size": 143272,
+          "sha": "72b97f148a9a8e61bec8bafa1f3424bd978f71b9",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRUTH_2026-12-27/Storage_Report_YM_TRUTH_YML_2026-12-27.pdf",
+          "added": "2026-12-27T08:23:13.886Z"
+        },
+        {
+          "name": "YM_TRUTH_HMM_2026-12-27.xls",
+          "path": "archive/YM_TRUTH_2026-12-27/YM_TRUTH_HMM_2026-12-27.xls",
+          "size": 82432,
+          "sha": "3ddc13a5699d24e5f4b62732276a28086ffb517b",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRUTH_2026-12-27/YM_TRUTH_HMM_2026-12-27.xls",
+          "added": "2026-12-27T08:56:00.452Z"
+        },
         {
           "name": "YM_TRUTH_YML_2026-12-27.xls",
           "path": "archive/YM_TRUTH_2026-12-27/YM_TRUTH_YML_2026-12-27.xls",
@@ -10386,7 +10403,7 @@
           "added": "2026-12-27T08:22:43.286Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 3
     },
     {
       "name": "YM_WARMTH_2026-10-14",
