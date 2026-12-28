@@ -1,9 +1,10 @@
 {
   "shipName": "NORDLUCHS",
   "date": "2026-12-28",
-  "lastUpdate": "2026-12-28T08:54:12.651Z",
+  "lastUpdate": "2026-12-28T09:05:23.853Z",
   "lines": [
-    "OOCL"
+    "OOCL",
+    "COS_COE"
   ],
   "documents": [],
   "history": {
@@ -17,6 +18,13 @@
     "Storage_Report_NORDLUCHS_OOCL_2026-12-28.pdf": [
       {
         "t": "2026-12-28T08:54:30.493Z",
+        "a": "add",
+        "u": "motea"
+      }
+    ],
+    "NORDLUCHS_COS_COE_2026-12-28.xls": [
+      {
+        "t": "2026-12-28T09:05:24.517Z",
         "a": "add",
         "u": "motea"
       }
