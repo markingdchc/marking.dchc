@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T08:26:37.901Z",
+  "lastUpdated": "2026-12-28T08:54:17.228Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -3272,7 +3272,8 @@
       "path": "archive/EGY_SKY_2026-12-28",
       "lines": [
         "HMM",
-        "YML"
+        "YML",
+        "ONE"
       ],
       "files": [
         {
@@ -3292,12 +3293,44 @@
           "added": "2026-12-28T08:16:34.492Z"
         },
         {
+          "name": "EGY_SKY_ONE_2026-12-28.xls",
+          "path": "archive/EGY_SKY_2026-12-28/EGY_SKY_ONE_2026-12-28.xls",
+          "size": 293888,
+          "sha": "466544b5f38630e9176214e168eb4d4e8304e272",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_SKY_2026-12-28/EGY_SKY_ONE_2026-12-28.xls",
+          "added": "2026-12-28T08:26:35.650Z"
+        },
+        {
           "name": "EGY_SKY_YML_2026-12-28.xls",
           "path": "archive/EGY_SKY_2026-12-28/EGY_SKY_YML_2026-12-28.xls",
           "size": 122880,
           "sha": "479122a068d513bb5ce01a1ab55d61076a1f23a4",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_SKY_2026-12-28/EGY_SKY_YML_2026-12-28.xls",
           "added": "2026-12-28T08:20:39.584Z"
+        },
+        {
+          "name": "LOAD_374.xls",
+          "path": "archive/EGY_SKY_2026-12-28/LOAD_374.xls",
+          "size": 203264,
+          "sha": "12d0c18a8023af87f7d3b83ed6fd606ac2f24cbc",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_SKY_2026-12-28/LOAD_374.xls",
+          "added": "2026-12-28T08:25:57.548Z"
+        },
+        {
+          "name": "NEW_MARINE.pdf",
+          "path": "archive/EGY_SKY_2026-12-28/NEW_MARINE.pdf",
+          "size": 158711,
+          "sha": "eec078e790a3ae6116e377b0b85a5575e1a63937",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_SKY_2026-12-28/NEW_MARINE.pdf",
+          "added": "2026-12-28T08:26:07.476Z"
+        },
+        {
+          "name": "Storage_Report_EGY_SKY_ONE_2026-12-28.pdf",
+          "path": "archive/EGY_SKY_2026-12-28/Storage_Report_EGY_SKY_ONE_2026-12-28.pdf",
+          "size": 25162,
+          "sha": "5b1e8c7ebcf0c3e65d74737f8696c705f25d97b2",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_SKY_2026-12-28/Storage_Report_EGY_SKY_ONE_2026-12-28.pdf",
+          "added": "2026-12-28T08:26:50.861Z"
         },
         {
           "name": "Storage_Report_EGY_SKY_YML_2026-12-28.pdf",
@@ -3308,7 +3341,7 @@
           "added": "2026-12-28T08:20:56.126Z"
         }
       ],
-      "filesCount": 4
+      "filesCount": 8
     },
     {
       "name": "ELBELLA_2026-10-04",
@@ -7574,6 +7607,24 @@
         }
       ],
       "filesCount": 7
+    },
+    {
+      "name": "NORDLUCHS_2026-12-28",
+      "path": "archive/NORDLUCHS_2026-12-28",
+      "lines": [
+        "OOCL"
+      ],
+      "files": [
+        {
+          "name": "NORDLUCHS_OOCL_2026-12-28.xls",
+          "path": "archive/NORDLUCHS_2026-12-28/NORDLUCHS_OOCL_2026-12-28.xls",
+          "size": 56832,
+          "sha": "6e920c567bd2ffc24402b904d8182c294ef9a7b2",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-28/NORDLUCHS_OOCL_2026-12-28.xls",
+          "added": "2026-12-28T08:54:13.070Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "OCEAN_LEADER_2026-11-03",
