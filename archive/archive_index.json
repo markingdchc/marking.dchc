@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T09:05:46.222Z",
+  "lastUpdated": "2026-12-28T09:41:45.124Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -7633,6 +7633,14 @@
           "added": "2026-12-28T08:54:13.070Z"
         },
         {
+          "name": "Storage_Report_NORDLUCHS_COS_COE_2026-12-28.pdf",
+          "path": "archive/NORDLUCHS_2026-12-28/Storage_Report_NORDLUCHS_COS_COE_2026-12-28.pdf",
+          "size": 139341,
+          "sha": "69b32715ce67ff0d67687ddc3efa46a91ecc6612",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-28/Storage_Report_NORDLUCHS_COS_COE_2026-12-28.pdf",
+          "added": "2026-12-28T09:05:43.715Z"
+        },
+        {
           "name": "Storage_Report_NORDLUCHS_OOCL_2026-12-28.pdf",
           "path": "archive/NORDLUCHS_2026-12-28/Storage_Report_NORDLUCHS_OOCL_2026-12-28.pdf",
           "size": 30842,
@@ -7641,7 +7649,7 @@
           "added": "2026-12-28T08:54:30.493Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 4
     },
     {
       "name": "OCEAN_LEADER_2026-11-03",
@@ -11488,6 +11496,24 @@
         }
       ],
       "filesCount": 11
+    },
+    {
+      "name": "YM_WELLSPRING_2026-12-27",
+      "path": "archive/YM_WELLSPRING_2026-12-27",
+      "lines": [
+        "YML"
+      ],
+      "files": [
+        {
+          "name": "YM_WELLSPRING_YML_2026-12-27.xls",
+          "path": "archive/YM_WELLSPRING_2026-12-27/YM_WELLSPRING_YML_2026-12-27.xls",
+          "size": 76288,
+          "sha": "889bb19ab9c2699b5c6b457bdbe8437924f54e8c",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELLSPRING_2026-12-27/YM_WELLSPRING_YML_2026-12-27.xls",
+          "added": "2026-12-28T09:41:39.266Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "YM_WHOLESOME_2026-11-06",
