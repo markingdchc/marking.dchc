@@ -1,9 +1,10 @@
 {
   "shipName": "ADMIRAL_SUN",
   "date": "2026-12-25",
-  "lastUpdate": "2026-12-28T07:15:55.006Z",
+  "lastUpdate": "2026-12-28T07:19:52.969Z",
   "lines": [
-    "ONE"
+    "ONE",
+    "YML"
   ],
   "documents": [],
   "history": {
@@ -17,6 +18,13 @@
     "Storage_Report_ADMIRAL_SUN_ONE_2026-12-25.pdf": [
       {
         "t": "2026-12-28T07:16:22.568Z",
+        "a": "add",
+        "u": "motea"
+      }
+    ],
+    "ADMIRAL_SUN_YML_2026-12-25.xls": [
+      {
+        "t": "2026-12-28T07:19:53.426Z",
         "a": "add",
         "u": "motea"
       }
