@@ -1,0 +1,18 @@
+{
+  "shipName": "ADMIRAL_SUN",
+  "date": "2026-12-25",
+  "lastUpdate": "2026-12-28T07:15:55.006Z",
+  "lines": [
+    "ONE"
+  ],
+  "documents": [],
+  "history": {
+    "ADMIRAL_SUN_ONE_2026-12-25.xls": [
+      {
+        "t": "2026-12-28T07:15:55.461Z",
+        "a": "add",
+        "u": "motea"
+      }
+    ]
+  }
+}
