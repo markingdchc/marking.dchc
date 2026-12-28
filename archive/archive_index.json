@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T07:20:00.396Z",
+  "lastUpdated": "2026-12-28T07:39:34.819Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -452,6 +452,14 @@
       ],
       "files": [
         {
+          "name": "ADMIRAL_SUN.pdf",
+          "path": "archive/ADMIRAL_SUN_2026-12-25/ADMIRAL_SUN.pdf",
+          "size": 268876,
+          "sha": "f278408ff2d0a0313046de4998625ed5240e23dd",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ADMIRAL_SUN_2026-12-25/ADMIRAL_SUN.pdf",
+          "added": "2026-12-28T07:39:30.555Z"
+        },
+        {
           "name": "ADMIRAL_SUN_ONE_2026-12-25.xls",
           "path": "archive/ADMIRAL_SUN_2026-12-25/ADMIRAL_SUN_ONE_2026-12-25.xls",
           "size": 271872,
@@ -476,7 +484,7 @@
           "added": "2026-12-28T07:16:22.568Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 4
     },
     {
       "name": "AL_SEEF_2026-10-10",
