@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T07:39:49.756Z",
+  "lastUpdated": "2026-12-28T08:16:38.492Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -476,6 +476,22 @@
           "added": "2026-12-28T07:19:53.426Z"
         },
         {
+          "name": "DISCH_174.xls",
+          "path": "archive/ADMIRAL_SUN_2026-12-25/DISCH_174.xls",
+          "size": 108544,
+          "sha": "14a38b22aeace5f17ecc0119665e9db0448cb6b1",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ADMIRAL_SUN_2026-12-25/DISCH_174.xls",
+          "added": "2026-12-28T07:39:34.991Z"
+        },
+        {
+          "name": "LOAD_394.xls",
+          "path": "archive/ADMIRAL_SUN_2026-12-25/LOAD_394.xls",
+          "size": 211968,
+          "sha": "357793de187e9ab8d21fe16f6f5841c7d38d20a2",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ADMIRAL_SUN_2026-12-25/LOAD_394.xls",
+          "added": "2026-12-28T07:39:47.551Z"
+        },
+        {
           "name": "Storage_Report_ADMIRAL_SUN_ONE_2026-12-25.pdf",
           "path": "archive/ADMIRAL_SUN_2026-12-25/Storage_Report_ADMIRAL_SUN_ONE_2026-12-25.pdf",
           "size": 28459,
@@ -484,7 +500,7 @@
           "added": "2026-12-28T07:16:22.568Z"
         }
       ],
-      "filesCount": 4
+      "filesCount": 6
     },
     {
       "name": "AL_SEEF_2026-10-10",
@@ -3250,6 +3266,24 @@
         }
       ],
       "filesCount": 7
+    },
+    {
+      "name": "EGY_SKY_2026-12-28",
+      "path": "archive/EGY_SKY_2026-12-28",
+      "lines": [
+        "HMM"
+      ],
+      "files": [
+        {
+          "name": "EGY_SKY_HMM_2026-12-28.xls",
+          "path": "archive/EGY_SKY_2026-12-28/EGY_SKY_HMM_2026-12-28.xls",
+          "size": 53760,
+          "sha": "66dae9b98a1ce41bdf7362c02cd028c5e93663fb",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_SKY_2026-12-28/EGY_SKY_HMM_2026-12-28.xls",
+          "added": "2026-12-28T08:16:34.492Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "ELBELLA_2026-10-04",
