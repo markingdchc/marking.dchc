@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T11:12:59.433Z",
+  "lastUpdated": "2026-12-28T07:13:21.097Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -1914,9 +1914,17 @@
           "sha": "0adf0da1880c42c43ead8e12f6b5785c175328c6",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/CONTSHIP_VOW_2026-12-27/CONTSHIP_VOW_YML_2026-12-27.xls",
           "added": "2026-12-27T11:12:38.832Z"
+        },
+        {
+          "name": "Storage_Report_CONTSHIP_VOW_YML_2026-12-27.pdf",
+          "path": "archive/CONTSHIP_VOW_2026-12-27/Storage_Report_CONTSHIP_VOW_YML_2026-12-27.pdf",
+          "size": 29062,
+          "sha": "dbf0ae35fedf00a6b2f5adf14a3c2d769b8f0285",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/CONTSHIP_VOW_2026-12-27/Storage_Report_CONTSHIP_VOW_YML_2026-12-27.pdf",
+          "added": "2026-12-27T11:12:56.912Z"
         }
       ],
-      "filesCount": 2
+      "filesCount": 3
     },
     {
       "name": "DOJUN_BRAVE_2026-10-23",
@@ -6328,6 +6336,24 @@
         }
       ],
       "filesCount": 2
+    },
+    {
+      "name": "MSC_MARIE_LESLIE_2026-12-24",
+      "path": "archive/MSC_MARIE_LESLIE_2026-12-24",
+      "lines": [
+        "MSC"
+      ],
+      "files": [
+        {
+          "name": "MSC_MARIE_LESLIE_MSC_2026-12-24.xls",
+          "path": "archive/MSC_MARIE_LESLIE_2026-12-24/MSC_MARIE_LESLIE_MSC_2026-12-24.xls",
+          "size": 900608,
+          "sha": "ab51b1615f05d88e5c47e3e3f0ae69fdf86a2c1c",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_MARIE_LESLIE_2026-12-24/MSC_MARIE_LESLIE_MSC_2026-12-24.xls",
+          "added": "2026-12-28T07:13:16.218Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "MSC_MATTINA_2026-10-04",
