@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T09:41:45.124Z",
+  "lastUpdated": "2026-12-28T09:41:56.753Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -7617,6 +7617,14 @@
       ],
       "files": [
         {
+          "name": "COS.pdf",
+          "path": "archive/NORDLUCHS_2026-12-28/COS.pdf",
+          "size": 32398,
+          "sha": "8cfffa5ca7afb43b3c16cfe0a33bed1d0301813c",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/NORDLUCHS_2026-12-28/COS.pdf",
+          "added": "2026-12-28T09:41:49.831Z"
+        },
+        {
           "name": "NORDLUCHS_COS_COE_2026-12-28.xls",
           "path": "archive/NORDLUCHS_2026-12-28/NORDLUCHS_COS_COE_2026-12-28.xls",
           "size": 772608,
@@ -7649,7 +7657,7 @@
           "added": "2026-12-28T08:54:30.493Z"
         }
       ],
-      "filesCount": 4
+      "filesCount": 5
     },
     {
       "name": "OCEAN_LEADER_2026-11-03",
