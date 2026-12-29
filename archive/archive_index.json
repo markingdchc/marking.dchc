@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T07:10:24.405Z",
+  "lastUpdated": "2026-12-29T07:16:40.279Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -5882,14 +5882,6 @@
       ],
       "files": [
         {
-          "name": "MSC_ATHENS_MSC_2026-12-23.xls",
-          "path": "archive/MSC_ATHENS_2026-12-23/MSC_ATHENS_MSC_2026-12-23.xls",
-          "size": 896000,
-          "sha": "d681b730e21764a1954143a67dcde2e051252a17",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_ATHENS_2026-12-23/MSC_ATHENS_MSC_2026-12-23.xls",
-          "added": "2026-12-26T09:27:30.055Z"
-        },
-        {
           "name": "MSC_ATHENS_ZIM_2026-12-23.xls",
           "path": "archive/MSC_ATHENS_2026-12-23/MSC_ATHENS_ZIM_2026-12-23.xls",
           "size": 372736,
@@ -5914,7 +5906,7 @@
           "added": "2026-12-26T09:38:44.059Z"
         }
       ],
-      "filesCount": 4
+      "filesCount": 3
     },
     {
       "name": "MSC_BELLE_2026-07-06",
@@ -9079,6 +9071,22 @@
           "added": "2026-12-29T07:10:01.509Z"
         },
         {
+          "name": "LOAD_1218.xls",
+          "path": "archive/SC_HOUSTON_2026-12-28/LOAD_1218.xls",
+          "size": 548864,
+          "sha": "40cd1e4d075ccfb1c30fce9cb0749a59e2bccc50",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-12-28/LOAD_1218.xls",
+          "added": "2026-12-29T07:10:11.715Z"
+        },
+        {
+          "name": "SC_HOUSTON.pdf",
+          "path": "archive/SC_HOUSTON_2026-12-28/SC_HOUSTON.pdf",
+          "size": 272644,
+          "sha": "738c1141604cad2cc702ac58be8103ff3e538c83",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-12-28/SC_HOUSTON.pdf",
+          "added": "2026-12-29T07:10:22.165Z"
+        },
+        {
           "name": "SC_HOUSTON_ONE_2026-12-28.xls",
           "path": "archive/SC_HOUSTON_2026-12-28/SC_HOUSTON_ONE_2026-12-28.xls",
           "size": 947712,
@@ -9103,7 +9111,7 @@
           "added": "2026-12-29T07:02:58.285Z"
         }
       ],
-      "filesCount": 4
+      "filesCount": 6
     },
     {
       "name": "SFTALP",
