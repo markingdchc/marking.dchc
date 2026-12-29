@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T08:53:03.613Z",
+  "lastUpdated": "2026-12-29T08:53:13.396Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -5827,7 +5827,8 @@
       "name": "MSC_ATHENS_2026-12-23",
       "path": "archive/MSC_ATHENS_2026-12-23",
       "lines": [
-        "MSC"
+        "MSC",
+        "ZIM"
       ],
       "files": [
         {
@@ -5837,9 +5838,33 @@
           "sha": "ecc1096aeb0e7039157237257758eb8374fd0572",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_ATHENS_2026-12-23/MSC_ATHENS_MSC_2026-12-23.xls",
           "added": "2026-12-29T08:52:10.117Z"
+        },
+        {
+          "name": "MSC_ATHENS_ZIM_2026-12-23.xls",
+          "path": "archive/MSC_ATHENS_2026-12-23/MSC_ATHENS_ZIM_2026-12-23.xls",
+          "size": 372736,
+          "sha": "abe49371af709c87a183ae1bc0bd0c9d3f53ed17",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_ATHENS_2026-12-23/MSC_ATHENS_ZIM_2026-12-23.xls",
+          "added": "2026-12-29T08:53:01.243Z"
+        },
+        {
+          "name": "Storage_Report_MSC_ATHENS_MSC_2026-12-23.pdf",
+          "path": "archive/MSC_ATHENS_2026-12-23/Storage_Report_MSC_ATHENS_MSC_2026-12-23.pdf",
+          "size": 528106,
+          "sha": "c68b71f686fba053b528ef284946bcbc68ec4aa7",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_ATHENS_2026-12-23/Storage_Report_MSC_ATHENS_MSC_2026-12-23.pdf",
+          "added": "2026-12-29T08:52:23.584Z"
+        },
+        {
+          "name": "Storage_Report_MSC_ATHENS_ZIM_2026-12-23.pdf",
+          "path": "archive/MSC_ATHENS_2026-12-23/Storage_Report_MSC_ATHENS_ZIM_2026-12-23.pdf",
+          "size": 74860,
+          "sha": "53cdd4e853bb49803e80cbbbb9482fd7b2ad9d0d",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_ATHENS_2026-12-23/Storage_Report_MSC_ATHENS_ZIM_2026-12-23.pdf",
+          "added": "2026-12-29T08:53:10.306Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 4
     },
     {
       "name": "MSC_BELLE_2026-07-06",
