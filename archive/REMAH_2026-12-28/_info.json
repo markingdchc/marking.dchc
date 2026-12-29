@@ -1,0 +1,18 @@
+{
+  "shipName": "REMAH",
+  "date": "2026-12-28",
+  "lastUpdate": "2026-12-29T08:54:45.747Z",
+  "lines": [
+    "ONE"
+  ],
+  "documents": [],
+  "history": {
+    "REMAH_ONE_2026-12-28.xls": [
+      {
+        "t": "2026-12-29T08:54:46.155Z",
+        "a": "add",
+        "u": "motea"
+      }
+    ]
+  }
+}
