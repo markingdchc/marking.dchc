@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T07:37:53.815Z",
+  "lastUpdated": "2026-12-29T08:01:53.497Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -5847,7 +5847,23 @@
           "added": "2026-12-29T07:37:32.648Z"
         }
       ],
-      "filesCount": 2
+      "filesCount": 2,
+      "versions": [
+        {
+          "n": 2,
+          "files": [
+            {
+              "name": "MSC_ATHENS_MSC_2026-12-23.xls",
+              "path": "archive/MSC_ATHENS_2026-12-23/_versions/v2/MSC_ATHENS_MSC_2026-12-23.xls",
+              "size": 3441664,
+              "sha": "bc5790ea4b12d05668da93fce15f231ea829c013",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_ATHENS_2026-12-23/_versions/v2/MSC_ATHENS_MSC_2026-12-23.xls"
+            }
+          ],
+          "t": "2026-12-29T08:01:49.407Z",
+          "u": "المدير العام"
+        }
+      ]
     },
     {
       "name": "MSC_BELLE_2026-07-06",
