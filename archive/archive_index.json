@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T11:16:29.904Z",
+  "lastUpdated": "2026-12-29T12:19:28.142Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -857,9 +857,16 @@
           "sha": "9428e6e8646d2b31d1afc32804fafc4d17b66ac8",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ANITA_A_2026-12-28/ANITA_A_WSHI_2026-12-28.xls",
           "added": "2026-12-29T11:16:11.409Z"
+        },
+        {
+          "name": "Storage_Report_ANITA_A_WSHI_2026-12-28.pdf",
+          "path": "archive/ANITA_A_2026-12-28/Storage_Report_ANITA_A_WSHI_2026-12-28.pdf",
+          "size": 39462,
+          "sha": "80163a191e9266be8687b9ed91fdce05b8c49737",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ANITA_A_2026-12-28/Storage_Report_ANITA_A_WSHI_2026-12-28.pdf"
         }
       ],
-      "filesCount": 1
+      "filesCount": 2
     },
     {
       "name": "APL_SAIPAN_2026-11-04",
@@ -7307,6 +7314,24 @@
         }
       ],
       "filesCount": 4
+    },
+    {
+      "name": "MSC_VICTORIA_2026-12-29",
+      "path": "archive/MSC_VICTORIA_2026-12-29",
+      "lines": [
+        "MSC"
+      ],
+      "files": [
+        {
+          "name": "MSC_VICTORIA_MSC_2026-12-29.xls",
+          "path": "archive/MSC_VICTORIA_2026-12-29/MSC_VICTORIA_MSC_2026-12-29.xls",
+          "size": 878592,
+          "sha": "feac2b6d2b719a07aa93cb17c93d1c63668fad6e",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_VICTORIA_2026-12-29/MSC_VICTORIA_MSC_2026-12-29.xls",
+          "added": "2026-12-29T12:19:22.368Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "MSC_VIRGINIA_2026-10-06",
