@@ -1,0 +1,18 @@
+{
+  "shipName": "JONA_SOPHIE",
+  "date": "2026-12-28",
+  "lastUpdate": "2026-12-29T11:07:02.213Z",
+  "lines": [
+    "HLC"
+  ],
+  "documents": [],
+  "history": {
+    "JONA_SOPHIE_HLC_2026-12-28.xls": [
+      {
+        "t": "2026-12-29T11:07:02.648Z",
+        "a": "add",
+        "u": "Aya Ali"
+      }
+    ]
+  }
+}
