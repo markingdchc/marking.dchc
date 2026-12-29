@@ -1,0 +1,18 @@
+{
+  "shipName": "ANITA_A",
+  "date": "2026-12-28",
+  "lastUpdate": "2026-12-29T11:16:10.995Z",
+  "lines": [
+    "WSHI"
+  ],
+  "documents": [],
+  "history": {
+    "ANITA_A_WSHI_2026-12-28.xls": [
+      {
+        "t": "2026-12-29T11:16:11.409Z",
+        "a": "add",
+        "u": "Aya Ali"
+      }
+    ]
+  }
+}
