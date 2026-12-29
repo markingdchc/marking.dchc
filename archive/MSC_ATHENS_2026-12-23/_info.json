@@ -1,9 +1,10 @@
 {
   "shipName": "MSC_ATHENS",
   "date": "2026-12-23",
-  "lastUpdate": "2026-12-29T08:52:09.684Z",
+  "lastUpdate": "2026-12-29T08:53:00.798Z",
   "lines": [
-    "MSC"
+    "MSC",
+    "ZIM"
   ],
   "documents": [],
   "history": {
@@ -17,6 +18,13 @@
     "Storage_Report_MSC_ATHENS_MSC_2026-12-23.pdf": [
       {
         "t": "2026-12-29T08:52:23.584Z",
+        "a": "add",
+        "u": "المدير العام"
+      }
+    ],
+    "MSC_ATHENS_ZIM_2026-12-23.xls": [
+      {
+        "t": "2026-12-29T08:53:01.243Z",
         "a": "add",
         "u": "المدير العام"
       }
