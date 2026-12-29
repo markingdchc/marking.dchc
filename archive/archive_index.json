@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T08:13:07.143Z",
+  "lastUpdated": "2026-12-29T08:14:34.362Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -5822,55 +5822,6 @@
         }
       ],
       "filesCount": 7
-    },
-    {
-      "name": "MSC_ATHENS_2026-12-23",
-      "path": "archive/MSC_ATHENS_2026-12-23",
-      "lines": [
-        "MSC"
-      ],
-      "files": [
-        {
-          "name": "MSC_ATHENS_MSC_2026-12-23.xls",
-          "path": "archive/MSC_ATHENS_2026-12-23/MSC_ATHENS_MSC_2026-12-23.xls",
-          "size": 159744,
-          "sha": "2a73d426a5eb10aa8485953f84222f7ec543b833",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_ATHENS_2026-12-23/MSC_ATHENS_MSC_2026-12-23.xls",
-          "added": "2026-12-29T07:36:46.447Z"
-        },
-        {
-          "name": "Storage_Report_MSC_ATHENS_MSC_2026-12-23.pdf",
-          "path": "archive/MSC_ATHENS_2026-12-23/Storage_Report_MSC_ATHENS_MSC_2026-12-23.pdf",
-          "size": 12150432,
-          "sha": "7f66db6f1a6b0589ccec7ba67331a380be0fa9d7",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_ATHENS_2026-12-23/Storage_Report_MSC_ATHENS_MSC_2026-12-23.pdf",
-          "added": "2026-12-29T07:37:32.648Z"
-        }
-      ],
-      "filesCount": 2,
-      "versions": [
-        {
-          "n": 2,
-          "files": [
-            {
-              "name": "MSC_ATHENS_MSC_2026-12-23.xls",
-              "path": "archive/MSC_ATHENS_2026-12-23/_versions/v2/MSC_ATHENS_MSC_2026-12-23.xls",
-              "size": 3441664,
-              "sha": "bc5790ea4b12d05668da93fce15f231ea829c013",
-              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_ATHENS_2026-12-23/_versions/v2/MSC_ATHENS_MSC_2026-12-23.xls"
-            },
-            {
-              "name": "Storage_Report_MSC_ATHENS_MSC_2026-12-23.pdf",
-              "path": "archive/MSC_ATHENS_2026-12-23/_versions/v2/Storage_Report_MSC_ATHENS_MSC_2026-12-23.pdf",
-              "size": 528091,
-              "sha": "9bb74f5d5655312dfc36104e7a4f749123baba82",
-              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_ATHENS_2026-12-23/_versions/v2/Storage_Report_MSC_ATHENS_MSC_2026-12-23.pdf"
-            }
-          ],
-          "t": "2026-12-29T08:01:49.407Z",
-          "u": "المدير العام"
-        }
-      ]
     },
     {
       "name": "MSC_BELLE_2026-07-06",
