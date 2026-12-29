@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T07:07:37.281Z",
+  "lastUpdated": "2026-12-29T07:10:11.412Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -9071,6 +9071,14 @@
       ],
       "files": [
         {
+          "name": "DISCH_969.xls",
+          "path": "archive/SC_HOUSTON_2026-12-28/DISCH_969.xls",
+          "size": 375296,
+          "sha": "d84c3d52eafa777f8ad4e4671c7faab66156b908",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/SC_HOUSTON_2026-12-28/DISCH_969.xls",
+          "added": "2026-12-29T07:10:01.509Z"
+        },
+        {
           "name": "SC_HOUSTON_ONE_2026-12-28.xls",
           "path": "archive/SC_HOUSTON_2026-12-28/SC_HOUSTON_ONE_2026-12-28.xls",
           "size": 947712,
@@ -9095,7 +9103,7 @@
           "added": "2026-12-29T07:02:58.285Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 4
     },
     {
       "name": "SFTALP",
