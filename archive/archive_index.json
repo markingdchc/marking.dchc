@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T08:20:24.657Z",
+  "lastUpdated": "2026-12-30T08:50:26.017Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -6548,15 +6548,31 @@
       ],
       "files": [
         {
+          "name": "LOAD_578.xls",
+          "path": "archive/MSC_MARIE_LESLIE_2026-12-30/LOAD_578.xls",
+          "size": 293376,
+          "sha": "ad751bbfd41db89f8792c62d77232f4e017cc110",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_MARIE_LESLIE_2026-12-30/LOAD_578.xls",
+          "added": "2026-12-30T08:50:21.015Z"
+        },
+        {
           "name": "MSC_MARIE_LESLIE_MSC_2026-12-30.xls",
           "path": "archive/MSC_MARIE_LESLIE_2026-12-30/MSC_MARIE_LESLIE_MSC_2026-12-30.xls",
           "size": 1001984,
           "sha": "3e3953c7c15273b0e9e69e824b3346984a78b601",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_MARIE_LESLIE_2026-12-30/MSC_MARIE_LESLIE_MSC_2026-12-30.xls",
           "added": "2026-12-30T08:20:03.734Z"
+        },
+        {
+          "name": "Storage_Report_MSC_MARIE_LESLIE_MSC_2026-12-30.pdf",
+          "path": "archive/MSC_MARIE_LESLIE_2026-12-30/Storage_Report_MSC_MARIE_LESLIE_MSC_2026-12-30.pdf",
+          "size": 167276,
+          "sha": "139550db69bb5465f7e888863d4a3be6d6945450",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/MSC_MARIE_LESLIE_2026-12-30/Storage_Report_MSC_MARIE_LESLIE_MSC_2026-12-30.pdf",
+          "added": "2026-12-30T08:20:22.403Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 3
     },
     {
       "name": "MSC_MATTINA_2026-10-04",
