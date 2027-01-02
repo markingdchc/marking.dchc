@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T08:19:43.717Z",
+  "lastUpdated": "2027-01-02T08:25:50.103Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -3747,7 +3747,8 @@
         "SFT",
         "MSC",
         "YML",
-        "MOH"
+        "MOH",
+        "ADM"
       ],
       "files": [
         {
@@ -3875,6 +3876,14 @@
           "size": 251904,
           "sha": "ebcb6ee71d9e2a9ee244793634adc9304175d16f",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/FINALOUT202610_ZIM.xls"
+        },
+        {
+          "name": "FINALOUT20261112_ADM.xls",
+          "path": "archive/FINALOUT/FINALOUT20261112_ADM.xls",
+          "size": 53248,
+          "sha": "03a831661614f1f18c84f97181443fb22a94b283",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/FINALOUT20261112_ADM.xls",
+          "added": "2027-01-02T08:25:45.642Z"
         },
         {
           "name": "FINALOUT202611_CMA.xls",
@@ -4129,7 +4138,7 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/خروج_بدون_عودة_غير_صريح_شهر_09-2026_1204.xls"
         }
       ],
-      "filesCount": 50,
+      "filesCount": 51,
       "versions": [
         {
           "n": 2,
@@ -4245,6 +4254,13 @@
               "size": 51712,
               "sha": "3005c80b54b05e835775dc8084d202e4d5767897",
               "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/_versions/v7/FINALOUT202612_ONE.xls"
+            },
+            {
+              "name": "Storage_Report_FINALOUT202612_ONE_.pdf",
+              "path": "archive/FINALOUT/_versions/v7/Storage_Report_FINALOUT202612_ONE_.pdf",
+              "size": 25073,
+              "sha": "04e1cb7fcd4ececdb31b0d7f238f5dd6ea15de61",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/_versions/v7/Storage_Report_FINALOUT202612_ONE_.pdf"
             }
           ],
           "t": "2027-01-02T08:19:23.806Z",
