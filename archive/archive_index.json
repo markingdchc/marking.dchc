@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T08:30:26.820Z",
+  "lastUpdated": "2027-01-02T09:06:05.540Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -3911,6 +3911,22 @@
           "added": "2027-01-02T08:29:12.971Z"
         },
         {
+          "name": "FINALOUT20261112_MSC.xls",
+          "path": "archive/FINALOUT/FINALOUT20261112_MSC.xls",
+          "size": 133632,
+          "sha": "bdba909ab810c8748e07880bfdf62668bc9f273e",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/FINALOUT20261112_MSC.xls",
+          "added": "2027-01-02T08:29:34.075Z"
+        },
+        {
+          "name": "FINALOUT20261112_ZIM.xls",
+          "path": "archive/FINALOUT/FINALOUT20261112_ZIM.xls",
+          "size": 54272,
+          "sha": "8d76c18920b2d1b7453bf4fa2a6484b5a93949a5",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/FINALOUT20261112_ZIM.xls",
+          "added": "2027-01-02T08:30:08.829Z"
+        },
+        {
           "name": "FINALOUT202611_CMA.xls",
           "path": "archive/FINALOUT/FINALOUT202611_CMA.xls",
           "size": 63488,
@@ -4117,6 +4133,22 @@
           "added": "2027-01-02T08:29:29.562Z"
         },
         {
+          "name": "Storage_Report_FINALOUT20261112_MSC_.pdf",
+          "path": "archive/FINALOUT/Storage_Report_FINALOUT20261112_MSC_.pdf",
+          "size": 29922,
+          "sha": "f840b75574fefbe179984dce473317add7726af4",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/Storage_Report_FINALOUT20261112_MSC_.pdf",
+          "added": "2027-01-02T08:29:52.939Z"
+        },
+        {
+          "name": "Storage_Report_FINALOUT20261112_ZIM_.pdf",
+          "path": "archive/FINALOUT/Storage_Report_FINALOUT20261112_ZIM_.pdf",
+          "size": 31576,
+          "sha": "78c6d7336c145c9b7f3775d5bedaadf2dbd6cd73",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/Storage_Report_FINALOUT20261112_ZIM_.pdf",
+          "added": "2027-01-02T08:30:24.179Z"
+        },
+        {
           "name": "Storage_Report_FINALOUT202611_CMA_.pdf",
           "path": "archive/FINALOUT/Storage_Report_FINALOUT202611_CMA_.pdf",
           "size": 35429,
@@ -4195,7 +4227,7 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/خروج_بدون_عودة_غير_صريح_شهر_09-2026_1204.xls"
         }
       ],
-      "filesCount": 58,
+      "filesCount": 62,
       "versions": [
         {
           "n": 2,
@@ -11098,6 +11130,24 @@
           "u": "المدير العام"
         }
       ]
+    },
+    {
+      "name": "YM_TRIUMPH_2027-01-01",
+      "path": "archive/YM_TRIUMPH_2027-01-01",
+      "lines": [
+        "YML"
+      ],
+      "files": [
+        {
+          "name": "YM_TRIUMPH_YML_2027-01-01.xls",
+          "path": "archive/YM_TRIUMPH_2027-01-01/YM_TRIUMPH_YML_2027-01-01.xls",
+          "size": 1136128,
+          "sha": "ec6deb6b1fc44583a61de0bafac24c7bf37aea7e",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRIUMPH_2027-01-01/YM_TRIUMPH_YML_2027-01-01.xls",
+          "added": "2027-01-02T09:05:58.490Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "YM_TRUST_2026-12-23",
