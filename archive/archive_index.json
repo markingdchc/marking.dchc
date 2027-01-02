@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T08:29:15.648Z",
+  "lastUpdated": "2027-01-02T08:29:34.221Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -3902,6 +3902,13 @@
           "added": "2027-01-02T08:27:58.736Z"
         },
         {
+          "name": "FINALOUT20261112_HMM.xls",
+          "path": "archive/FINALOUT/FINALOUT20261112_HMM.xls",
+          "size": 51712,
+          "sha": "8864850083ae1d2cb1a5584461b229e4657ddf0c",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/FINALOUT20261112_HMM.xls"
+        },
+        {
           "name": "FINALOUT202611_CMA.xls",
           "path": "archive/FINALOUT/FINALOUT202611_CMA.xls",
           "size": 63488,
@@ -4100,6 +4107,13 @@
           "added": "2027-01-02T08:28:14.809Z"
         },
         {
+          "name": "Storage_Report_FINALOUT20261112_HMM_.pdf",
+          "path": "archive/FINALOUT/Storage_Report_FINALOUT20261112_HMM_.pdf",
+          "size": 25029,
+          "sha": "4e37cca8ac7ef5ce6abf1de3900ccccafd3a111b",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/Storage_Report_FINALOUT20261112_HMM_.pdf"
+        },
+        {
           "name": "Storage_Report_FINALOUT202611_CMA_.pdf",
           "path": "archive/FINALOUT/Storage_Report_FINALOUT202611_CMA_.pdf",
           "size": 35429,
@@ -4178,7 +4192,7 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/خروج_بدون_عودة_غير_صريح_شهر_09-2026_1204.xls"
         }
       ],
-      "filesCount": 56,
+      "filesCount": 58,
       "versions": [
         {
           "n": 2,
@@ -4325,6 +4339,27 @@
             }
           ],
           "t": "2027-01-02T08:27:14.770Z",
+          "u": "Mohamed Basiouny"
+        },
+        {
+          "n": 9,
+          "files": [
+            {
+              "name": "FINALOUT20261112_HLC.xls",
+              "path": "archive/FINALOUT/_versions/v9/FINALOUT20261112_HLC.xls",
+              "size": 334336,
+              "sha": "8ac6e07b2e9da78d0ee13dcfb6bf264c7f2980f0",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/_versions/v9/FINALOUT20261112_HLC.xls"
+            },
+            {
+              "name": "Storage_Report_FINALOUT20261112_HLC_.pdf",
+              "path": "archive/FINALOUT/_versions/v9/Storage_Report_FINALOUT20261112_HLC_.pdf",
+              "size": 152572,
+              "sha": "989a8257a4627d678e78f9e6eefea9fb4e4bccc3",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/_versions/v9/Storage_Report_FINALOUT20261112_HLC_.pdf"
+            }
+          ],
+          "t": "2027-01-02T08:28:32.753Z",
           "u": "Mohamed Basiouny"
         }
       ]
