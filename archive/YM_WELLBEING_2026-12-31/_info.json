@@ -1,9 +1,10 @@
 {
   "shipName": "YM_WELLBEING",
   "date": "2026-12-31",
-  "lastUpdate": "2027-01-02T06:32:52.408Z",
+  "lastUpdate": "2027-01-02T06:34:22.502Z",
   "lines": [
-    "HMM"
+    "HMM",
+    "ONE"
   ],
   "documents": [],
   "history": {
@@ -17,6 +18,13 @@
     "Storage_Report_YM_WELLBEING_HMM_2026-12-31.pdf": [
       {
         "t": "2027-01-02T06:33:27.290Z",
+        "a": "add",
+        "u": "Hazem Eid"
+      }
+    ],
+    "YM_WELLBEING_ONE_2026-12-31.xls": [
+      {
+        "t": "2027-01-02T06:34:23.133Z",
         "a": "add",
         "u": "Hazem Eid"
       }
