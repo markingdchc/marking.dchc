@@ -303,6 +303,13 @@
         "a": "add",
         "u": "Mohamed Basiouny"
       }
+    ],
+    "_versions/v7/Storage_Report_FINALOUT202612_ONE_.pdf": [
+      {
+        "t": "2027-01-02T08:19:41.315Z",
+        "a": "add",
+        "u": "Mohamed Basiouny"
+      }
     ]
   },
   "versions": [
@@ -356,7 +363,8 @@
       "t": "2027-01-02T08:19:23.806Z",
       "u": "Mohamed Basiouny",
       "files": [
-        "FINALOUT202612_ONE.xls"
+        "FINALOUT202612_ONE.xls",
+        "Storage_Report_FINALOUT202612_ONE_.pdf"
       ]
     }
   ]
