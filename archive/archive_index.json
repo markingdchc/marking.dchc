@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T11:41:41.439Z",
+  "lastUpdated": "2027-01-02T11:45:32.016Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -11138,7 +11138,8 @@
         "YML",
         "HMM",
         "MOH",
-        "MSC"
+        "MSC",
+        "ONE"
       ],
       "files": [
         {
@@ -11156,6 +11157,14 @@
           "sha": "bdd8d5ab6b9a11ae067853f56859df3e3c9f7fe4",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRIUMPH_2027-01-01/Storage_Report_YM_TRIUMPH_MOH_2027-01-01.pdf",
           "added": "2027-01-02T11:37:05.466Z"
+        },
+        {
+          "name": "Storage_Report_YM_TRIUMPH_MSC_2027-01-01.pdf",
+          "path": "archive/YM_TRIUMPH_2027-01-01/Storage_Report_YM_TRIUMPH_MSC_2027-01-01.pdf",
+          "size": 43050,
+          "sha": "ba677c195db520e6ba8a86a82e651f1ccc10cb8c",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRIUMPH_2027-01-01/Storage_Report_YM_TRIUMPH_MSC_2027-01-01.pdf",
+          "added": "2027-01-02T11:41:38.854Z"
         },
         {
           "name": "Storage_Report_YM_TRIUMPH_YML_2027-01-01.pdf",
@@ -11190,6 +11199,14 @@
           "added": "2027-01-02T11:41:18.753Z"
         },
         {
+          "name": "YM_TRIUMPH_ONE_2027-01-01.xls",
+          "path": "archive/YM_TRIUMPH_2027-01-01/YM_TRIUMPH_ONE_2027-01-01.xls",
+          "size": 1132544,
+          "sha": "329525f58915b52c199cebccdb1d44857689129e",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRIUMPH_2027-01-01/YM_TRIUMPH_ONE_2027-01-01.xls",
+          "added": "2027-01-02T11:45:26.068Z"
+        },
+        {
           "name": "YM_TRIUMPH_YML_2027-01-01.xls",
           "path": "archive/YM_TRIUMPH_2027-01-01/YM_TRIUMPH_YML_2027-01-01.xls",
           "size": 1136128,
@@ -11198,7 +11215,7 @@
           "added": "2027-01-02T09:05:58.490Z"
         }
       ],
-      "filesCount": 7
+      "filesCount": 9
     },
     {
       "name": "YM_TRUST_2026-12-23",
