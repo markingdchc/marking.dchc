@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T08:15:17.672Z",
+  "lastUpdated": "2027-01-02T08:16:04.013Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -3940,6 +3940,14 @@
           "added": "2027-01-02T08:14:01.953Z"
         },
         {
+          "name": "FINALOUT202612_ONE.xls",
+          "path": "archive/FINALOUT/FINALOUT202612_ONE.xls",
+          "size": 72704,
+          "sha": "82dc8adb52d9377dcba36ff677400bcb0c8eabd5",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/FINALOUT202612_ONE.xls",
+          "added": "2027-01-02T08:15:10.860Z"
+        },
+        {
           "name": "Storage_Report_FINALOUT20260910_CMA_.pdf",
           "path": "archive/FINALOUT/Storage_Report_FINALOUT20260910_CMA_.pdf",
           "size": 35423,
@@ -4099,6 +4107,13 @@
           "added": "2027-01-02T08:14:38.773Z"
         },
         {
+          "name": "Storage_Report_FINALOUT202612_ONE_.pdf",
+          "path": "archive/FINALOUT/Storage_Report_FINALOUT202612_ONE_.pdf",
+          "size": 116852,
+          "sha": "d7b1d20f332f43d7819da34c9bf03e6375a7957a",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/Storage_Report_FINALOUT202612_ONE_.pdf"
+        },
+        {
           "name": "خروج_بدون_عودة_صريح_شهر_10-2026_1203.xls",
           "path": "archive/FINALOUT/خروج_بدون_عودة_صريح_شهر_10-2026_1203.xls",
           "size": 660480,
@@ -4113,7 +4128,7 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/خروج_بدون_عودة_غير_صريح_شهر_09-2026_1204.xls"
         }
       ],
-      "filesCount": 48,
+      "filesCount": 50,
       "versions": [
         {
           "n": 2,
