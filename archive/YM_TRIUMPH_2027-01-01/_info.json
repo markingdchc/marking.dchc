@@ -1,0 +1,18 @@
+{
+  "shipName": "YM_TRIUMPH",
+  "date": "2027-01-01",
+  "lastUpdate": "2027-01-02T09:05:58.067Z",
+  "lines": [
+    "YML"
+  ],
+  "documents": [],
+  "history": {
+    "YM_TRIUMPH_YML_2027-01-01.xls": [
+      {
+        "t": "2027-01-02T09:05:58.490Z",
+        "a": "add",
+        "u": "motea"
+      }
+    ]
+  }
+}
