@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T11:19:05.266Z",
+  "lastUpdated": "2027-01-02T11:22:38.133Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -14375,6 +14375,14 @@
           "added": "2027-01-02T10:18:12.021Z"
         },
         {
+          "name": "Storage_Report_ZIM_VIETNAM_ZIM_2027-01-01.pdf",
+          "path": "archive/ZIM_VIETNAM_2027-01-01/Storage_Report_ZIM_VIETNAM_ZIM_2027-01-01.pdf",
+          "size": 94704,
+          "sha": "31b53a1c45942880f6011f8b25b60cbcf02cf77b",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_VIETNAM_2027-01-01/Storage_Report_ZIM_VIETNAM_ZIM_2027-01-01.pdf",
+          "added": "2027-01-02T11:18:52.307Z"
+        },
+        {
           "name": "ZIM_VIETNAM_MSC_2027-01-01.xls",
           "path": "archive/ZIM_VIETNAM_2027-01-01/ZIM_VIETNAM_MSC_2027-01-01.xls",
           "size": 1949696,
@@ -14391,7 +14399,23 @@
           "added": "2027-01-02T11:18:05.407Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 4,
+      "versions": [
+        {
+          "n": 2,
+          "files": [
+            {
+              "name": "ZIM_VIETNAM_MSC_2027-01-01.xls",
+              "path": "archive/ZIM_VIETNAM_2027-01-01/_versions/v2/ZIM_VIETNAM_MSC_2027-01-01.xls",
+              "size": 1948672,
+              "sha": "0d6e0d8fdd1d6a97ac4cee5cd0b49b8b62a646b3",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_VIETNAM_2027-01-01/_versions/v2/ZIM_VIETNAM_MSC_2027-01-01.xls"
+            }
+          ],
+          "t": "2027-01-02T11:22:26.267Z",
+          "u": "Hazem Eid"
+        }
+      ]
     },
     {
       "name": "ZIM_VIRGINIA_2026-11-10",
