@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T06:37:12.997Z",
+  "lastUpdated": "2027-01-02T06:49:28.962Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -2771,6 +2771,24 @@
         }
       ],
       "filesCount": 10
+    },
+    {
+      "name": "EGY_FUTURE_2026-12-30",
+      "path": "archive/EGY_FUTURE_2026-12-30",
+      "lines": [
+        "HLC"
+      ],
+      "files": [
+        {
+          "name": "EGY_FUTURE_HLC_2026-12-30.xls",
+          "path": "archive/EGY_FUTURE_2026-12-30/EGY_FUTURE_HLC_2026-12-30.xls",
+          "size": 53248,
+          "sha": "3a240fa056b4412da884b40cbb821bd17e9c0655",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_FUTURE_2026-12-30/EGY_FUTURE_HLC_2026-12-30.xls",
+          "added": "2027-01-02T06:49:24.475Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "EGY_SKY_2026-10-13",
@@ -11638,6 +11656,14 @@
           "added": "2027-01-02T06:34:41.891Z"
         },
         {
+          "name": "Storage_Report_YM_WELLBEING_YML_2026-12-31.pdf",
+          "path": "archive/YM_WELLBEING_2026-12-31/Storage_Report_YM_WELLBEING_YML_2026-12-31.pdf",
+          "size": 50035,
+          "sha": "96e2f301a119674a9566fe8bc49323b75401c4b0",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_WELLBEING_2026-12-31/Storage_Report_YM_WELLBEING_YML_2026-12-31.pdf",
+          "added": "2027-01-02T06:37:05.492Z"
+        },
+        {
           "name": "YM_WELLBEING_HMM_2026-12-31.xls",
           "path": "archive/YM_WELLBEING_2026-12-31/YM_WELLBEING_HMM_2026-12-31.xls",
           "size": 106496,
@@ -11662,7 +11688,7 @@
           "added": "2027-01-02T06:36:31.813Z"
         }
       ],
-      "filesCount": 5
+      "filesCount": 6
     },
     {
       "name": "YM_WELLNESS_2026-10-10",
