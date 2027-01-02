@@ -1,12 +1,13 @@
 {
   "shipName": "YM_TRIUMPH",
   "date": "2027-01-01",
-  "lastUpdate": "2027-01-02T11:41:18.304Z",
+  "lastUpdate": "2027-01-02T11:45:25.606Z",
   "lines": [
     "YML",
     "HMM",
     "MOH",
-    "MSC"
+    "MSC",
+    "ONE"
   ],
   "documents": [],
   "history": {
@@ -62,6 +63,13 @@
     "Storage_Report_YM_TRIUMPH_MSC_2027-01-01.pdf": [
       {
         "t": "2027-01-02T11:41:38.854Z",
+        "a": "add",
+        "u": "motea"
+      }
+    ],
+    "YM_TRIUMPH_ONE_2027-01-01.xls": [
+      {
+        "t": "2027-01-02T11:45:26.068Z",
         "a": "add",
         "u": "motea"
       }
