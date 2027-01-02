@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T10:18:14.404Z",
+  "lastUpdated": "2027-01-02T11:18:22.910Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -14362,9 +14362,18 @@
       "name": "ZIM_VIETNAM_2027-01-01",
       "path": "archive/ZIM_VIETNAM_2027-01-01",
       "lines": [
-        "MSC"
+        "MSC",
+        "ZIM"
       ],
       "files": [
+        {
+          "name": "Storage_Report_ZIM_VIETNAM_MSC_2027-01-01.pdf",
+          "path": "archive/ZIM_VIETNAM_2027-01-01/Storage_Report_ZIM_VIETNAM_MSC_2027-01-01.pdf",
+          "size": 271921,
+          "sha": "f2a969ce859cf1e5f706b26ef8fa8bba4b056374",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_VIETNAM_2027-01-01/Storage_Report_ZIM_VIETNAM_MSC_2027-01-01.pdf",
+          "added": "2027-01-02T10:18:12.021Z"
+        },
         {
           "name": "ZIM_VIETNAM_MSC_2027-01-01.xls",
           "path": "archive/ZIM_VIETNAM_2027-01-01/ZIM_VIETNAM_MSC_2027-01-01.xls",
@@ -14372,9 +14381,17 @@
           "sha": "ccbfdaa57c9124b503a25b036690d9485fb3baf5",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_VIETNAM_2027-01-01/ZIM_VIETNAM_MSC_2027-01-01.xls",
           "added": "2027-01-02T10:17:33.834Z"
+        },
+        {
+          "name": "ZIM_VIETNAM_ZIM_2027-01-01.xls",
+          "path": "archive/ZIM_VIETNAM_2027-01-01/ZIM_VIETNAM_ZIM_2027-01-01.xls",
+          "size": 520192,
+          "sha": "084c87f2f40fe3b7a94c6929bcd67144719142de",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_VIETNAM_2027-01-01/ZIM_VIETNAM_ZIM_2027-01-01.xls",
+          "added": "2027-01-02T11:18:05.407Z"
         }
       ],
-      "filesCount": 1
+      "filesCount": 3
     },
     {
       "name": "ZIM_VIRGINIA_2026-11-10",
