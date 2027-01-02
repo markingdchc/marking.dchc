@@ -374,6 +374,13 @@
         "a": "add",
         "u": "Mohamed Basiouny"
       }
+    ],
+    "_versions/v9/Storage_Report_FINALOUT20261112_HLC_.pdf": [
+      {
+        "t": "2027-01-02T08:28:50.893Z",
+        "a": "add",
+        "u": "Mohamed Basiouny"
+      }
     ]
   },
   "versions": [
@@ -445,7 +452,8 @@
       "t": "2027-01-02T08:28:32.753Z",
       "u": "Mohamed Basiouny",
       "files": [
-        "FINALOUT20261112_HLC.xls"
+        "FINALOUT20261112_HLC.xls",
+        "Storage_Report_FINALOUT20261112_HLC_.pdf"
       ]
     }
   ]
