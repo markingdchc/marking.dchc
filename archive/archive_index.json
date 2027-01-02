@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T07:52:45.012Z",
+  "lastUpdated": "2027-01-02T08:11:18.932Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -4058,6 +4058,14 @@
           "added": "2026-12-01T07:23:43.741Z"
         },
         {
+          "name": "Storage_Report_FINALOUT202612_CMA_.pdf",
+          "path": "archive/FINALOUT/Storage_Report_FINALOUT202612_CMA_.pdf",
+          "size": 205103,
+          "sha": "56d3aa2d08638c28e76ed428f3d603c7b2fb214a",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/Storage_Report_FINALOUT202612_CMA_.pdf",
+          "added": "2027-01-02T07:52:41.884Z"
+        },
+        {
           "name": "خروج_بدون_عودة_صريح_شهر_10-2026_1203.xls",
           "path": "archive/FINALOUT/خروج_بدون_عودة_صريح_شهر_10-2026_1203.xls",
           "size": 660480,
@@ -4072,7 +4080,7 @@
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/خروج_بدون_عودة_غير_صريح_شهر_09-2026_1204.xls"
         }
       ],
-      "filesCount": 43,
+      "filesCount": 44,
       "versions": [
         {
           "n": 2,
@@ -4157,6 +4165,20 @@
           ],
           "t": "2026-12-01T08:02:47.815Z",
           "u": "Hazem Eid"
+        },
+        {
+          "n": 6,
+          "files": [
+            {
+              "name": "FINALOUT202612_CMA.xls",
+              "path": "archive/FINALOUT/_versions/v6/FINALOUT202612_CMA.xls",
+              "size": 62464,
+              "sha": "0db2fa0a8238a2eb8f07b540bb34a92ec86255fb",
+              "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/_versions/v6/FINALOUT202612_CMA.xls"
+            }
+          ],
+          "t": "2027-01-02T08:11:14.174Z",
+          "u": "Mohamed Basiouny"
         }
       ]
     },
