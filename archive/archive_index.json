@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T08:28:18.666Z",
+  "lastUpdated": "2027-01-02T08:28:37.118Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -3898,7 +3898,8 @@
           "path": "archive/FINALOUT/FINALOUT20261112_HLC.xls",
           "size": 54272,
           "sha": "5193d135ad2b7d50e2208648088ca3439472494d",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/FINALOUT20261112_HLC.xls"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/FINALOUT20261112_HLC.xls",
+          "added": "2027-01-02T08:27:58.736Z"
         },
         {
           "name": "FINALOUT202611_CMA.xls",
@@ -4095,7 +4096,8 @@
           "path": "archive/FINALOUT/Storage_Report_FINALOUT20261112_HLC_.pdf",
           "size": 26353,
           "sha": "7dc0dd86f228f90a36fcdbb3f3fa7b698be98cb9",
-          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/Storage_Report_FINALOUT20261112_HLC_.pdf"
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/FINALOUT/Storage_Report_FINALOUT20261112_HLC_.pdf",
+          "added": "2027-01-02T08:28:14.809Z"
         },
         {
           "name": "Storage_Report_FINALOUT202611_CMA_.pdf",
