@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T06:54:24.719Z",
+  "lastUpdated": "2027-01-02T06:54:48.740Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -501,6 +501,24 @@
         }
       ],
       "filesCount": 6
+    },
+    {
+      "name": "ADMIRAL_SUN_2026-12-31",
+      "path": "archive/ADMIRAL_SUN_2026-12-31",
+      "lines": [
+        "ONE"
+      ],
+      "files": [
+        {
+          "name": "ADMIRAL_SUN_ONE_2026-12-31.xls",
+          "path": "archive/ADMIRAL_SUN_2026-12-31/ADMIRAL_SUN_ONE_2026-12-31.xls",
+          "size": 292864,
+          "sha": "825cc8c9566382781db930683d4b6ccaac79761c",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ADMIRAL_SUN_2026-12-31/ADMIRAL_SUN_ONE_2026-12-31.xls",
+          "added": "2027-01-02T06:54:44.438Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "AL_SEEF_2026-10-10",
@@ -2784,6 +2802,22 @@
       ],
       "files": [
         {
+          "name": "DISCH_273.xls",
+          "path": "archive/EGY_FUTURE_2026-12-30/DISCH_273.xls",
+          "size": 142848,
+          "sha": "e762b4d3398746fc686d6b1cef45ff4d939c6e92",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_FUTURE_2026-12-30/DISCH_273.xls",
+          "added": "2027-01-02T06:54:06.635Z"
+        },
+        {
+          "name": "EGY_FUTURE.pdf",
+          "path": "archive/EGY_FUTURE_2026-12-30/EGY_FUTURE.pdf",
+          "size": 361650,
+          "sha": "0a9746191bdd6c332ef537028a52df2a351525f2",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_FUTURE_2026-12-30/EGY_FUTURE.pdf",
+          "added": "2027-01-02T06:54:14.380Z"
+        },
+        {
           "name": "EGY_FUTURE_HLC_2026-12-30.xls",
           "path": "archive/EGY_FUTURE_2026-12-30/EGY_FUTURE_HLC_2026-12-30.xls",
           "size": 53248,
@@ -2824,6 +2858,14 @@
           "added": "2027-01-02T06:52:55.088Z"
         },
         {
+          "name": "LOAD_318.xls",
+          "path": "archive/EGY_FUTURE_2026-12-30/LOAD_318.xls",
+          "size": 180736,
+          "sha": "1558c5aea83aa1be97befa1150b028becfef4aba",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/EGY_FUTURE_2026-12-30/LOAD_318.xls",
+          "added": "2027-01-02T06:54:21.635Z"
+        },
+        {
           "name": "Storage_Report_EGY_FUTURE_ONE_2026-12-30.pdf",
           "path": "archive/EGY_FUTURE_2026-12-30/Storage_Report_EGY_FUTURE_ONE_2026-12-30.pdf",
           "size": 26937,
@@ -2848,7 +2890,7 @@
           "added": "2027-01-02T06:53:32.998Z"
         }
       ],
-      "filesCount": 8
+      "filesCount": 11
     },
     {
       "name": "EGY_SKY_2026-10-13",
