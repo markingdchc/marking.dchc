@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T09:45:08.868Z",
+  "lastUpdated": "2027-01-02T10:17:41.412Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -11140,6 +11140,14 @@
       ],
       "files": [
         {
+          "name": "Storage_Report_YM_TRIUMPH_HMM_2027-01-01.pdf",
+          "path": "archive/YM_TRIUMPH_2027-01-01/Storage_Report_YM_TRIUMPH_HMM_2027-01-01.pdf",
+          "size": 26807,
+          "sha": "e677350d922c03762c0efb9024d9735de23b632d",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRIUMPH_2027-01-01/Storage_Report_YM_TRIUMPH_HMM_2027-01-01.pdf",
+          "added": "2027-01-02T09:45:06.002Z"
+        },
+        {
           "name": "Storage_Report_YM_TRIUMPH_YML_2027-01-01.pdf",
           "path": "archive/YM_TRIUMPH_2027-01-01/Storage_Report_YM_TRIUMPH_YML_2027-01-01.pdf",
           "size": 185244,
@@ -11164,7 +11172,7 @@
           "added": "2027-01-02T09:05:58.490Z"
         }
       ],
-      "filesCount": 3
+      "filesCount": 4
     },
     {
       "name": "YM_TRUST_2026-12-23",
@@ -14349,6 +14357,24 @@
         }
       ],
       "filesCount": 7
+    },
+    {
+      "name": "ZIM_VIETNAM_2027-01-01",
+      "path": "archive/ZIM_VIETNAM_2027-01-01",
+      "lines": [
+        "MSC"
+      ],
+      "files": [
+        {
+          "name": "ZIM_VIETNAM_MSC_2027-01-01.xls",
+          "path": "archive/ZIM_VIETNAM_2027-01-01/ZIM_VIETNAM_MSC_2027-01-01.xls",
+          "size": 1949696,
+          "sha": "ccbfdaa57c9124b503a25b036690d9485fb3baf5",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ZIM_VIETNAM_2027-01-01/ZIM_VIETNAM_MSC_2027-01-01.xls",
+          "added": "2027-01-02T10:17:33.834Z"
+        }
+      ],
+      "filesCount": 1
     },
     {
       "name": "ZIM_VIRGINIA_2026-11-10",
