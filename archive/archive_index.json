@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T11:45:48.268Z",
+  "lastUpdated": "2027-01-02T12:16:57.295Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -11143,6 +11143,14 @@
       ],
       "files": [
         {
+          "name": "DISCH_477.xls",
+          "path": "archive/YM_TRIUMPH_2027-01-01/DISCH_477.xls",
+          "size": 210432,
+          "sha": "22c27ebca25324cd700d8d29f9728bcd81220a28",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRIUMPH_2027-01-01/DISCH_477.xls",
+          "added": "2027-01-02T12:16:44.002Z"
+        },
+        {
           "name": "Storage_Report_YM_TRIUMPH_HMM_2027-01-01.pdf",
           "path": "archive/YM_TRIUMPH_2027-01-01/Storage_Report_YM_TRIUMPH_HMM_2027-01-01.pdf",
           "size": 26807,
@@ -11165,6 +11173,14 @@
           "sha": "ba677c195db520e6ba8a86a82e651f1ccc10cb8c",
           "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRIUMPH_2027-01-01/Storage_Report_YM_TRIUMPH_MSC_2027-01-01.pdf",
           "added": "2027-01-02T11:41:38.854Z"
+        },
+        {
+          "name": "Storage_Report_YM_TRIUMPH_ONE_2027-01-01.pdf",
+          "path": "archive/YM_TRIUMPH_2027-01-01/Storage_Report_YM_TRIUMPH_ONE_2027-01-01.pdf",
+          "size": 213354,
+          "sha": "65469ce0b31b4cbd4c61afff8ac937b631d299c1",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/YM_TRIUMPH_2027-01-01/Storage_Report_YM_TRIUMPH_ONE_2027-01-01.pdf",
+          "added": "2027-01-02T11:45:45.803Z"
         },
         {
           "name": "Storage_Report_YM_TRIUMPH_YML_2027-01-01.pdf",
@@ -11215,7 +11231,7 @@
           "added": "2027-01-02T09:05:58.490Z"
         }
       ],
-      "filesCount": 9
+      "filesCount": 11
     },
     {
       "name": "YM_TRUST_2026-12-23",
