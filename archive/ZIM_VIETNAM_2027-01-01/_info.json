@@ -1,9 +1,10 @@
 {
   "shipName": "ZIM_VIETNAM",
   "date": "2027-01-01",
-  "lastUpdate": "2027-01-02T10:17:33.388Z",
+  "lastUpdate": "2027-01-02T11:18:04.138Z",
   "lines": [
-    "MSC"
+    "MSC",
+    "ZIM"
   ],
   "documents": [],
   "history": {
@@ -17,6 +18,13 @@
     "Storage_Report_ZIM_VIETNAM_MSC_2027-01-01.pdf": [
       {
         "t": "2027-01-02T10:18:12.021Z",
+        "a": "add",
+        "u": "Hazem Eid"
+      }
+    ],
+    "ZIM_VIETNAM_ZIM_2027-01-01.xls": [
+      {
+        "t": "2027-01-02T11:18:05.407Z",
         "a": "add",
         "u": "Hazem Eid"
       }
