@@ -1,7 +1,7 @@
 {
   "shipName": "FINALOUT20261112",
   "date": "",
-  "lastUpdate": "2027-01-02T08:26:25.960Z",
+  "lastUpdate": "2027-01-02T08:27:14.305Z",
   "lines": [
     "CMA",
     "HLC",
@@ -339,6 +339,13 @@
         "a": "add",
         "u": "Mohamed Basiouny"
       }
+    ],
+    "_versions/v8/FINALOUT20261112_CMA.xls": [
+      {
+        "t": "2027-01-02T08:27:14.770Z",
+        "a": "add",
+        "u": "Mohamed Basiouny"
+      }
     ]
   },
   "versions": [
@@ -394,6 +401,14 @@
       "files": [
         "FINALOUT202612_ONE.xls",
         "Storage_Report_FINALOUT202612_ONE_.pdf"
+      ]
+    },
+    {
+      "n": 8,
+      "t": "2027-01-02T08:27:14.770Z",
+      "u": "Mohamed Basiouny",
+      "files": [
+        "FINALOUT20261112_CMA.xls"
       ]
     }
   ]
