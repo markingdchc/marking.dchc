@@ -1,15 +1,23 @@
 {
   "shipName": "EGY_FUTURE",
   "date": "2026-12-30",
-  "lastUpdate": "2027-01-02T06:49:24.074Z",
+  "lastUpdate": "2027-01-02T06:50:04.175Z",
   "lines": [
-    "HLC"
+    "HLC",
+    "HMM"
   ],
   "documents": [],
   "history": {
     "EGY_FUTURE_HLC_2026-12-30.xls": [
       {
         "t": "2027-01-02T06:49:24.475Z",
+        "a": "add",
+        "u": "Hazem Eid"
+      }
+    ],
+    "EGY_FUTURE_HMM_2026-12-30.xls": [
+      {
+        "t": "2027-01-02T06:50:04.614Z",
         "a": "add",
         "u": "Hazem Eid"
       }
