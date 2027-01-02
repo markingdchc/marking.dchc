@@ -1,11 +1,12 @@
 {
   "shipName": "EGY_FUTURE",
   "date": "2026-12-30",
-  "lastUpdate": "2027-01-02T06:50:50.372Z",
+  "lastUpdate": "2027-01-02T06:52:01.347Z",
   "lines": [
     "HLC",
     "HMM",
-    "ONE"
+    "ONE",
+    "OOCL"
   ],
   "documents": [],
   "history": {
@@ -33,6 +34,13 @@
     "Storage_Report_EGY_FUTURE_ONE_2026-12-30.pdf": [
       {
         "t": "2027-01-02T06:51:09.962Z",
+        "a": "add",
+        "u": "Hazem Eid"
+      }
+    ],
+    "EGY_FUTURE_OOCL_2026-12-30.xls": [
+      {
+        "t": "2027-01-02T06:52:01.786Z",
         "a": "add",
         "u": "Hazem Eid"
       }
