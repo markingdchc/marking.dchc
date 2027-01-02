@@ -1,0 +1,18 @@
+{
+  "shipName": "ADMIRAL_SUN",
+  "date": "2026-12-31",
+  "lastUpdate": "2027-01-02T06:54:44.022Z",
+  "lines": [
+    "ONE"
+  ],
+  "documents": [],
+  "history": {
+    "ADMIRAL_SUN_ONE_2026-12-31.xls": [
+      {
+        "t": "2027-01-02T06:54:44.438Z",
+        "a": "add",
+        "u": "Aya Ali"
+      }
+    ]
+  }
+}
