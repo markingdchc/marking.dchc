@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T07:21:55.847Z",
+  "lastUpdated": "2027-01-02T07:32:25.243Z",
   "folders": [
     {
       "name": "ADELINA_2026-10-05",
@@ -506,7 +506,8 @@
       "name": "ADMIRAL_SUN_2026-12-31",
       "path": "archive/ADMIRAL_SUN_2026-12-31",
       "lines": [
-        "ONE"
+        "ONE",
+        "YML"
       ],
       "files": [
         {
@@ -518,6 +519,14 @@
           "added": "2027-01-02T06:54:44.438Z"
         },
         {
+          "name": "ADMIRAL_SUN_YML_2026-12-31.xls",
+          "path": "archive/ADMIRAL_SUN_2026-12-31/ADMIRAL_SUN_YML_2026-12-31.xls",
+          "size": 168448,
+          "sha": "9762916560ad0e95d461799ed56ae0b0b16048bd",
+          "download_url": "https://raw.githubusercontent.com/markingdchc/marking.dchc/main/archive/ADMIRAL_SUN_2026-12-31/ADMIRAL_SUN_YML_2026-12-31.xls",
+          "added": "2027-01-02T07:32:15.419Z"
+        },
+        {
           "name": "Storage_Report_ADMIRAL_SUN_ONE_2026-12-31.pdf",
           "path": "archive/ADMIRAL_SUN_2026-12-31/Storage_Report_ADMIRAL_SUN_ONE_2026-12-31.pdf",
           "size": 29738,
@@ -526,7 +535,7 @@
           "added": "2027-01-02T06:55:05.443Z"
         }
       ],
-      "filesCount": 2
+      "filesCount": 3
     },
     {
       "name": "AL_SEEF_2026-10-10",
